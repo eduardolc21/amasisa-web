@@ -1,0 +1,1298 @@
+<!DOCTYPE html><html lang="fr-FR"><head ><meta charset="UTF-8" /><script>if(navigator.userAgent.match(/MSIE|Internet Explorer/i)||navigator.userAgent.match(/Trident\/7\..*?rv:11/i)){var href=document.location.href;if(!href.match(/[?&]nowprocket/)){if(href.indexOf("?")==-1){if(href.indexOf("#")==-1){document.location.href=href+"?nowprocket=1"}else{document.location.href=href.replace("#","?nowprocket=1#")}}else{if(href.indexOf("#")==-1){document.location.href=href+"&nowprocket=1"}else{document.location.href=href.replace("#","&nowprocket=1#")}}}}</script><script>class RocketLazyLoadScripts{constructor(){this.triggerEvents=["keydown","mousedown","mousemove","touchmove","touchstart","touchend","wheel"],this.userEventHandler=this._triggerListener.bind(this),this.touchStartHandler=this._onTouchStart.bind(this),this.touchMoveHandler=this._onTouchMove.bind(this),this.touchEndHandler=this._onTouchEnd.bind(this),this.clickHandler=this._onClick.bind(this),this.interceptedClicks=[],window.addEventListener("pageshow",(e=>{this.persisted=e.persisted})),window.addEventListener("DOMContentLoaded",(()=>{this._preconnect3rdParties()})),this.delayedScripts={normal:[],async:[],defer:[]},this.allJQueries=[]}_addUserInteractionListener(e){document.hidden?e._triggerListener():(this.triggerEvents.forEach((t=>window.addEventListener(t,e.userEventHandler,{passive:!0}))),window.addEventListener("touchstart",e.touchStartHandler,{passive:!0}),window.addEventListener("mousedown",e.touchStartHandler),document.addEventListener("visibilitychange",e.userEventHandler))}_removeUserInteractionListener(){this.triggerEvents.forEach((e=>window.removeEventListener(e,this.userEventHandler,{passive:!0}))),document.removeEventListener("visibilitychange",this.userEventHandler)}_onTouchStart(e){"HTML"!==e.target.tagName&&(window.addEventListener("touchend",this.touchEndHandler),window.addEventListener("mouseup",this.touchEndHandler),window.addEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.addEventListener("mousemove",this.touchMoveHandler),e.target.addEventListener("click",this.clickHandler),this._renameDOMAttribute(e.target,"onclick","rocket-onclick"))}_onTouchMove(e){window.removeEventListener("touchend",this.touchEndHandler),window.removeEventListener("mouseup",this.touchEndHandler),window.removeEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.removeEventListener("mousemove",this.touchMoveHandler),e.target.removeEventListener("click",this.clickHandler),this._renameDOMAttribute(e.target,"rocket-onclick","onclick")}_onTouchEnd(e){window.removeEventListener("touchend",this.touchEndHandler),window.removeEventListener("mouseup",this.touchEndHandler),window.removeEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.removeEventListener("mousemove",this.touchMoveHandler)}_onClick(e){e.target.removeEventListener("click",this.clickHandler),this._renameDOMAttribute(e.target,"rocket-onclick","onclick"),this.interceptedClicks.push(e),e.preventDefault(),e.stopPropagation(),e.stopImmediatePropagation()}_replayClicks(){window.removeEventListener("touchstart",this.touchStartHandler,{passive:!0}),window.removeEventListener("mousedown",this.touchStartHandler),this.interceptedClicks.forEach((e=>{e.target.dispatchEvent(new MouseEvent("click",{view:e.view,bubbles:!0,cancelable:!0}))}))}_renameDOMAttribute(e,t,n){e.hasAttribute&&e.hasAttribute(t)&&(event.target.setAttribute(n,event.target.getAttribute(t)),event.target.removeAttribute(t))}_triggerListener(){this._removeUserInteractionListener(this),"loading"===document.readyState?document.addEventListener("DOMContentLoaded",this._loadEverythingNow.bind(this)):this._loadEverythingNow()}_preconnect3rdParties(){let e=[];document.querySelectorAll("script[type=rocketlazyloadscript]").forEach((t=>{if(t.hasAttribute("src")){const n=new URL(t.src).origin;n!==location.origin&&e.push({src:n,crossOrigin:t.crossOrigin||"module"===t.getAttribute("data-rocket-type")})}})),e=[...new Map(e.map((e=>[JSON.stringify(e),e]))).values()],this._batchInjectResourceHints(e,"preconnect")}async _loadEverythingNow(){this.lastBreath=Date.now(),this._delayEventListeners(),this._delayJQueryReady(this),this._handleDocumentWrite(),this._registerAllDelayedScripts(),this._preloadAllScripts(),await this._loadScriptsFromList(this.delayedScripts.normal),await this._loadScriptsFromList(this.delayedScripts.defer),await this._loadScriptsFromList(this.delayedScripts.async);try{await this._triggerDOMContentLoaded(),await this._triggerWindowLoad()}catch(e){}window.dispatchEvent(new Event("rocket-allScriptsLoaded")),this._replayClicks()}_registerAllDelayedScripts(){document.querySelectorAll("script[type=rocketlazyloadscript]").forEach((e=>{e.hasAttribute("src")?e.hasAttribute("async")&&!1!==e.async?this.delayedScripts.async.push(e):e.hasAttribute("defer")&&!1!==e.defer||"module"===e.getAttribute("data-rocket-type")?this.delayedScripts.defer.push(e):this.delayedScripts.normal.push(e):this.delayedScripts.normal.push(e)}))}async _transformScript(e){return await this._littleBreath(),new Promise((t=>{const n=document.createElement("script");[...e.attributes].forEach((e=>{let t=e.nodeName;"type"!==t&&("data-rocket-type"===t&&(t="type"),n.setAttribute(t,e.nodeValue))})),e.hasAttribute("src")?(n.addEventListener("load",t),n.addEventListener("error",t)):(n.text=e.text,t());try{e.parentNode.replaceChild(n,e)}catch(e){t()}}))}async _loadScriptsFromList(e){const t=e.shift();return t?(await this._transformScript(t),this._loadScriptsFromList(e)):Promise.resolve()}_preloadAllScripts(){this._batchInjectResourceHints([...this.delayedScripts.normal,...this.delayedScripts.defer,...this.delayedScripts.async],"preload")}_batchInjectResourceHints(e,t){var n=document.createDocumentFragment();e.forEach((e=>{if(e.src){const i=document.createElement("link");i.href=e.src,i.rel=t,"preconnect"!==t&&(i.as="script"),e.getAttribute&&"module"===e.getAttribute("data-rocket-type")&&(i.crossOrigin=!0),e.crossOrigin&&(i.crossOrigin=e.crossOrigin),n.appendChild(i)}})),document.head.appendChild(n)}_delayEventListeners(){let e={};function t(t,n){!function(t){function n(n){return e[t].eventsToRewrite.indexOf(n)>=0?"rocket-"+n:n}e[t]||(e[t]={originalFunctions:{add:t.addEventListener,remove:t.removeEventListener},eventsToRewrite:[]},t.addEventListener=function(){arguments[0]=n(arguments[0]),e[t].originalFunctions.add.apply(t,arguments)},t.removeEventListener=function(){arguments[0]=n(arguments[0]),e[t].originalFunctions.remove.apply(t,arguments)})}(t),e[t].eventsToRewrite.push(n)}function n(e,t){let n=e[t];Object.defineProperty(e,t,{get:()=>n||function(){},set(i){e["rocket"+t]=n=i}})}t(document,"DOMContentLoaded"),t(window,"DOMContentLoaded"),t(window,"load"),t(window,"pageshow"),t(document,"readystatechange"),n(document,"onreadystatechange"),n(window,"onload"),n(window,"onpageshow")}_delayJQueryReady(e){let t=window.jQuery;Object.defineProperty(window,"jQuery",{get:()=>t,set(n){if(n&&n.fn&&!e.allJQueries.includes(n)){n.fn.ready=n.fn.init.prototype.ready=function(t){e.domReadyFired?t.bind(document)(n):document.addEventListener("rocket-DOMContentLoaded",(()=>t.bind(document)(n)))};const t=n.fn.on;n.fn.on=n.fn.init.prototype.on=function(){if(this[0]===window){function e(e){return e.split(" ").map((e=>"load"===e||0===e.indexOf("load.")?"rocket-jquery-load":e)).join(" ")}"string"==typeof arguments[0]||arguments[0]instanceof String?arguments[0]=e(arguments[0]):"object"==typeof arguments[0]&&Object.keys(arguments[0]).forEach((t=>{delete Object.assign(arguments[0],{[e(t)]:arguments[0][t]})[t]}))}return t.apply(this,arguments),this},e.allJQueries.push(n)}t=n}})}async _triggerDOMContentLoaded(){this.domReadyFired=!0,await this._littleBreath(),document.dispatchEvent(new Event("rocket-DOMContentLoaded")),await this._littleBreath(),window.dispatchEvent(new Event("rocket-DOMContentLoaded")),await this._littleBreath(),document.dispatchEvent(new Event("rocket-readystatechange")),await this._littleBreath(),document.rocketonreadystatechange&&document.rocketonreadystatechange()}async _triggerWindowLoad(){await this._littleBreath(),window.dispatchEvent(new Event("rocket-load")),await this._littleBreath(),window.rocketonload&&window.rocketonload(),await this._littleBreath(),this.allJQueries.forEach((e=>e(window).trigger("rocket-jquery-load"))),await this._littleBreath();const e=new Event("rocket-pageshow");e.persisted=this.persisted,window.dispatchEvent(e),await this._littleBreath(),window.rocketonpageshow&&window.rocketonpageshow({persisted:this.persisted})}_handleDocumentWrite(){const e=new Map;document.write=document.writeln=function(t){const n=document.currentScript,i=document.createRange(),r=n.parentElement;let o=e.get(n);void 0===o&&(o=n.nextSibling,e.set(n,o));const s=document.createDocumentFragment();i.setStart(s,0),s.appendChild(i.createContextualFragment(t)),r.insertBefore(s,o)}}async _littleBreath(){Date.now()-this.lastBreath>45&&(await this._requestAnimFrame(),this.lastBreath=Date.now())}async _requestAnimFrame(){return document.hidden?new Promise((e=>setTimeout(e))):new Promise((e=>requestAnimationFrame(e)))}static run(){const e=new RocketLazyLoadScripts;e._addUserInteractionListener(e)}}RocketLazyLoadScripts.run();</script>	
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+<link rel="alternate" hreflang="fr" href="https://www.amasisa.com/fr/arbre-fruitier-formes-libres-et-formes-jardinees/" />
+
+	<!-- This site is optimized with the Yoast SEO plugin v28.4 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>Arbre fruitier : formes libres et formes jardinées - Amasisa</title><link rel="preload" as="style" href="https://fonts.googleapis.com/css?family=Roboto%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CRoboto%20Slab%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CLato%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic&#038;display=swap" /><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CRoboto%20Slab%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CLato%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic&#038;display=swap" media="print" onload="this.media='all'" /><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CRoboto%20Slab%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CLato%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic&#038;display=swap" /></noscript>
+	<link rel="canonical" href="https://www.amasisa.com/arbre-fruitier-formes-libres-et-formes-jardinees/" />
+	<meta property="og:locale" content="fr_FR" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Arbre fruitier : formes libres et formes jardinées - Amasisa" />
+	<meta property="og:description" content="Qui n’a pas en tête l’image d’un vieux pommier ou un vieux cerisier croisé au détour d’un jardin ou d’un pré ? Ils dégagent souvent une grande beauté avec leur ramure en bataille et désordonnée. Et puis il y a aussi ces poiriers dont les branches se déploient le long des murs et des palisses [&hellip;]" />
+	<meta property="og:url" content="https://www.amasisa.com/arbre-fruitier-formes-libres-et-formes-jardinees/" />
+	<meta property="og:site_name" content="Amasisa" />
+	<meta property="article:publisher" content="https://www.facebook.com/Forest-Finance-France-109550594134753" />
+	<meta property="article:published_time" content="2020-08-12T12:06:49+00:00" />
+	<meta property="article:modified_time" content="2021-03-11T11:24:10+00:00" />
+	<meta property="og:image" content="https://www.amasisa.com/wp-content/uploads/image5.png" />
+	<meta property="og:image:width" content="604" />
+	<meta property="og:image:height" content="340" />
+	<meta property="og:image:type" content="image/png" />
+	<meta name="author" content="aMjf7n4t" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:creator" content="@AMASISAbyFFF" />
+	<meta name="twitter:site" content="@AMASISAbyFFF" />
+	<meta name="twitter:label1" content="Écrit par" />
+	<meta name="twitter:data1" content="aMjf7n4t" />
+	<meta name="twitter:label2" content="Durée de lecture estimée" />
+	<meta name="twitter:data2" content="5 minutes" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"Article","@id":"https:\/\/www.amasisa.com\/arbre-fruitier-formes-libres-et-formes-jardinees\/#article","isPartOf":{"@id":"https:\/\/www.amasisa.com\/arbre-fruitier-formes-libres-et-formes-jardinees\/"},"author":{"name":"aMjf7n4t","@id":"https:\/\/www.amasisa.com\/#\/schema\/person\/8b10941855bd31c6840dfd645dbf5404"},"headline":"Arbre fruitier : formes libres et formes jardinées","datePublished":"2020-08-12T12:06:49+00:00","dateModified":"2021-03-11T11:24:10+00:00","mainEntityOfPage":{"@id":"https:\/\/www.amasisa.com\/arbre-fruitier-formes-libres-et-formes-jardinees\/"},"wordCount":1068,"commentCount":0,"publisher":{"@id":"https:\/\/www.amasisa.com\/#organization"},"image":{"@id":"https:\/\/www.amasisa.com\/arbre-fruitier-formes-libres-et-formes-jardinees\/#primaryimage"},"thumbnailUrl":"https:\/\/www.amasisa.com\/wp-content\/uploads\/image5.png","articleSection":["News"],"inLanguage":"fr-FR","potentialAction":[{"@type":"CommentAction","name":"Comment","target":["https:\/\/www.amasisa.com\/arbre-fruitier-formes-libres-et-formes-jardinees\/#respond"]}]},{"@type":"WebPage","@id":"https:\/\/www.amasisa.com\/arbre-fruitier-formes-libres-et-formes-jardinees\/","url":"https:\/\/www.amasisa.com\/arbre-fruitier-formes-libres-et-formes-jardinees\/","name":"Arbre fruitier : formes libres et formes jardinées - Amasisa","isPartOf":{"@id":"https:\/\/www.amasisa.com\/#website"},"primaryImageOfPage":{"@id":"https:\/\/www.amasisa.com\/arbre-fruitier-formes-libres-et-formes-jardinees\/#primaryimage"},"image":{"@id":"https:\/\/www.amasisa.com\/arbre-fruitier-formes-libres-et-formes-jardinees\/#primaryimage"},"thumbnailUrl":"https:\/\/www.amasisa.com\/wp-content\/uploads\/image5.png","datePublished":"2020-08-12T12:06:49+00:00","dateModified":"2021-03-11T11:24:10+00:00","breadcrumb":{"@id":"https:\/\/www.amasisa.com\/arbre-fruitier-formes-libres-et-formes-jardinees\/#breadcrumb"},"inLanguage":"fr-FR","potentialAction":[{"@type":"ReadAction","target":["https:\/\/www.amasisa.com\/arbre-fruitier-formes-libres-et-formes-jardinees\/"]}]},{"@type":"ImageObject","inLanguage":"fr-FR","@id":"https:\/\/www.amasisa.com\/arbre-fruitier-formes-libres-et-formes-jardinees\/#primaryimage","url":"https:\/\/www.amasisa.com\/wp-content\/uploads\/image5.png","contentUrl":"https:\/\/www.amasisa.com\/wp-content\/uploads\/image5.png","width":604,"height":340,"caption":"Taille de fructification du pommier"},{"@type":"BreadcrumbList","@id":"https:\/\/www.amasisa.com\/arbre-fruitier-formes-libres-et-formes-jardinees\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https:\/\/www.amasisa.com\/"},{"@type":"ListItem","position":2,"name":"Arbre fruitier : formes libres et formes jardinées"}]},{"@type":"WebSite","@id":"https:\/\/www.amasisa.com\/#website","url":"https:\/\/www.amasisa.com\/","name":"Amasisa","description":"Développeur de projets agro-écologiques","publisher":{"@id":"https:\/\/www.amasisa.com\/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/www.amasisa.com\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"fr-FR"},{"@type":"Organization","@id":"https:\/\/www.amasisa.com\/#organization","name":"AMASISA","url":"https:\/\/www.amasisa.com\/","logo":{"@type":"ImageObject","inLanguage":"fr-FR","@id":"https:\/\/www.amasisa.com\/#\/schema\/logo\/image\/","url":"https:\/\/www.amasisa.com\/wp-content\/uploads\/AmasisaLogoColoUpdate.svg","contentUrl":"https:\/\/www.amasisa.com\/wp-content\/uploads\/AmasisaLogoColoUpdate.svg","width":566.9,"height":453.5,"caption":"AMASISA"},"image":{"@id":"https:\/\/www.amasisa.com\/#\/schema\/logo\/image\/"},"sameAs":["https:\/\/www.facebook.com\/Forest-Finance-France-109550594134753","https:\/\/x.com\/AMASISAbyFFF","https:\/\/www.instagram.com\/forestfinancefrance\/","https:\/\/www.linkedin.com\/company\/54324384\/"]},{"@type":"Person","@id":"https:\/\/www.amasisa.com\/#\/schema\/person\/8b10941855bd31c6840dfd645dbf5404","name":"aMjf7n4t","image":{"@type":"ImageObject","inLanguage":"fr-FR","@id":"https:\/\/secure.gravatar.com\/avatar\/183fc9f1af314e263742faf7d157acfe5c3592bdd8e5570b997a0acd85ad484b?s=96&d=mm&r=g","url":"https:\/\/secure.gravatar.com\/avatar\/183fc9f1af314e263742faf7d157acfe5c3592bdd8e5570b997a0acd85ad484b?s=96&d=mm&r=g","contentUrl":"https:\/\/secure.gravatar.com\/avatar\/183fc9f1af314e263742faf7d157acfe5c3592bdd8e5570b997a0acd85ad484b?s=96&d=mm&r=g","caption":"aMjf7n4t"},"sameAs":["http:\/\/www.amasisa.com"]}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link href='https://fonts.gstatic.com' crossorigin rel='preconnect' />
+<link rel="alternate" type="application/rss+xml" title="Amasisa &raquo; Flux" href="https://www.amasisa.com/fr/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Amasisa &raquo; Flux des commentaires" href="https://www.amasisa.com/fr/comments/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Amasisa &raquo; Arbre fruitier : formes libres et formes jardinées Flux des commentaires" href="https://www.amasisa.com/fr/arbre-fruitier-formes-libres-et-formes-jardinees/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.amasisa.com/fr/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.amasisa.com%2Ffr%2Farbre-fruitier-formes-libres-et-formes-jardinees%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.amasisa.com/fr/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.amasisa.com%2Ffr%2Farbre-fruitier-formes-libres-et-formes-jardinees%2F&#038;format=xml" />
+		<!-- This site uses the Google Analytics by MonsterInsights plugin v11.3.0 - Using Analytics tracking - https://www.monsterinsights.com/ -->
+							<script type="rocketlazyloadscript" src="//www.googletagmanager.com/gtag/js?id=G-22ZVKW77BR"  data-cfasync="false" data-wpfc-render="false" data-rocket-type="text/javascript" async></script>
+			<script type="rocketlazyloadscript" data-cfasync="false" data-wpfc-render="false" data-rocket-type="text/javascript">
+				var mi_version = '11.3.0';
+				var mi_track_user = true;
+				var mi_no_track_reason = '';
+								var MonsterInsightsDefaultLocations = {"page_location":"https:\/\/www.amasisa.com\/fr\/arbre-fruitier-formes-libres-et-formes-jardinees\/"};
+								if ( typeof MonsterInsightsPrivacyGuardFilter === 'function' ) {
+					var MonsterInsightsLocations = (typeof MonsterInsightsExcludeQuery === 'object') ? MonsterInsightsPrivacyGuardFilter( MonsterInsightsExcludeQuery ) : MonsterInsightsPrivacyGuardFilter( MonsterInsightsDefaultLocations );
+				} else {
+					var MonsterInsightsLocations = (typeof MonsterInsightsExcludeQuery === 'object') ? MonsterInsightsExcludeQuery : MonsterInsightsDefaultLocations;
+				}
+
+								var disableStrs = [
+										'ga-disable-G-22ZVKW77BR',
+									];
+
+				/* Function to detect opted out users */
+				function __gtagTrackerIsOptedOut() {
+					for (var index = 0; index < disableStrs.length; index++) {
+						if (document.cookie.indexOf(disableStrs[index] + '=true') > -1) {
+							return true;
+						}
+					}
+
+					return false;
+				}
+
+				/* Disable tracking if the opt-out cookie exists. */
+				if (__gtagTrackerIsOptedOut()) {
+					for (var index = 0; index < disableStrs.length; index++) {
+						window[disableStrs[index]] = true;
+					}
+				}
+
+				/* Opt-out function */
+				function __gtagTrackerOptout() {
+					for (var index = 0; index < disableStrs.length; index++) {
+						document.cookie = disableStrs[index] + '=true; expires=Thu, 31 Dec 2099 23:59:59 UTC; path=/';
+						window[disableStrs[index]] = true;
+					}
+				}
+
+				if ('undefined' === typeof gaOptout) {
+					function gaOptout() {
+						__gtagTrackerOptout();
+					}
+				}
+								window.dataLayer = window.dataLayer || [];
+
+				window.MonsterInsightsDualTracker = {
+					helpers: {},
+					trackers: {},
+				};
+				if (mi_track_user) {
+					function __gtagDataLayer() {
+						dataLayer.push(arguments);
+					}
+
+					function __gtagTracker(type, name, parameters) {
+						if (!parameters) {
+							parameters = {};
+						}
+
+						if (parameters.send_to) {
+							__gtagDataLayer.apply(null, arguments);
+							return;
+						}
+
+						if (type === 'event') {
+														parameters.send_to = monsterinsights_frontend.v4_id;
+							var hookName = name;
+							if (typeof parameters['event_category'] !== 'undefined') {
+								hookName = parameters['event_category'] + ':' + name;
+							}
+
+							if (typeof MonsterInsightsDualTracker.trackers[hookName] !== 'undefined') {
+								MonsterInsightsDualTracker.trackers[hookName](parameters);
+							} else {
+								__gtagDataLayer('event', name, parameters);
+							}
+							
+						} else {
+							__gtagDataLayer.apply(null, arguments);
+						}
+					}
+
+					__gtagTracker('js', new Date());
+					__gtagTracker('set', {
+						'developer_id.dZGIzZG': true,
+											});
+					if ( MonsterInsightsLocations.page_location ) {
+						__gtagTracker('set', MonsterInsightsLocations);
+					}
+										__gtagTracker('config', 'G-22ZVKW77BR', {"forceSSL":"true","link_attribution":"true"} );
+										window.gtag = __gtagTracker;										(function () {
+						/* https://developers.google.com/analytics/devguides/collection/analyticsjs/ */
+						/* ga and __gaTracker compatibility shim. */
+						var noopfn = function () {
+							return null;
+						};
+						var newtracker = function () {
+							return new Tracker();
+						};
+						var Tracker = function () {
+							return null;
+						};
+						var p = Tracker.prototype;
+						p.get = noopfn;
+						p.set = noopfn;
+						p.send = function () {
+							var args = Array.prototype.slice.call(arguments);
+							args.unshift('send');
+							__gaTracker.apply(null, args);
+						};
+						var __gaTracker = function () {
+							var len = arguments.length;
+							if (len === 0) {
+								return;
+							}
+							var f = arguments[len - 1];
+							if (typeof f !== 'object' || f === null || typeof f.hitCallback !== 'function') {
+								if ('send' === arguments[0]) {
+									var hitConverted, hitObject = false, action;
+									if ('event' === arguments[1]) {
+										if ('undefined' !== typeof arguments[3]) {
+											hitObject = {
+												'eventAction': arguments[3],
+												'eventCategory': arguments[2],
+												'eventLabel': arguments[4],
+												'value': arguments[5] ? arguments[5] : 1,
+											}
+										}
+									}
+									if ('pageview' === arguments[1]) {
+										if ('undefined' !== typeof arguments[2]) {
+											hitObject = {
+												'eventAction': 'page_view',
+												'page_path': arguments[2],
+											}
+										}
+									}
+									if (typeof arguments[2] === 'object') {
+										hitObject = arguments[2];
+									}
+									if (typeof arguments[5] === 'object') {
+										Object.assign(hitObject, arguments[5]);
+									}
+									if ('undefined' !== typeof arguments[1].hitType) {
+										hitObject = arguments[1];
+										if ('pageview' === hitObject.hitType) {
+											hitObject.eventAction = 'page_view';
+										}
+									}
+									if (hitObject) {
+										action = 'timing' === arguments[1].hitType ? 'timing_complete' : hitObject.eventAction;
+										hitConverted = mapArgs(hitObject);
+										__gtagTracker('event', action, hitConverted);
+									}
+								}
+								return;
+							}
+
+							function mapArgs(args) {
+								var arg, hit = {};
+								var gaMap = {
+									'eventCategory': 'event_category',
+									'eventAction': 'event_action',
+									'eventLabel': 'event_label',
+									'eventValue': 'event_value',
+									'nonInteraction': 'non_interaction',
+									'timingCategory': 'event_category',
+									'timingVar': 'name',
+									'timingValue': 'value',
+									'timingLabel': 'event_label',
+									'page': 'page_path',
+									'location': 'page_location',
+									'title': 'page_title',
+									'referrer' : 'page_referrer',
+								};
+								for (arg in args) {
+																		if (!(!args.hasOwnProperty(arg) || !gaMap.hasOwnProperty(arg))) {
+										hit[gaMap[arg]] = args[arg];
+									} else {
+										hit[arg] = args[arg];
+									}
+								}
+								return hit;
+							}
+
+							try {
+								f.hitCallback();
+							} catch (ex) {
+							}
+						};
+						__gaTracker.create = newtracker;
+						__gaTracker.getByName = newtracker;
+						__gaTracker.getAll = function () {
+							return [];
+						};
+						__gaTracker.remove = noopfn;
+						__gaTracker.loaded = true;
+						window['__gaTracker'] = __gaTracker;
+					})();
+									} else {
+										console.log("");
+					(function () {
+						function __gtagTracker() {
+							return null;
+						}
+
+						window['__gtagTracker'] = __gtagTracker;
+						window['gtag'] = __gtagTracker;
+					})();
+									}
+			</script>
+							<!-- / Google Analytics by MonsterInsights -->
+		<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link rel='stylesheet' id='font-awesome-5-all-css' href='https://www.amasisa.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/all.css?ver=4.2.4' media='all' />
+<link rel='stylesheet' id='font-awesome-4-shim-css' href='https://www.amasisa.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/v4-shims.css?ver=4.2.4' media='all' />
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<link rel='stylesheet' id='cookie-notice-front-css' href='https://www.amasisa.com/wp-content/plugins/cookie-notice/css/front.css?ver=3.1.8' media='all' />
+<link rel='stylesheet' id='wpml-legacy-horizontal-list-0-css' href='https://www.amasisa.com/wp-content/plugins/sitepress-multilingual-cms/templates/language-switchers/legacy-list-horizontal/style.min.css?ver=1' media='all' />
+<link rel='stylesheet' id='jupiterx-popups-animation-css' href='https://www.amasisa.com/wp-content/plugins/jupiterx-core/includes/extensions/raven/assets/lib/animate/animate.css?ver=4.60.0' media='all' />
+<link rel='stylesheet' id='jupiterx-css' href='https://www.amasisa.com/wp-content/uploads/jupiterx/compiler/jupiterx/69645d7.css?ver=4.60.0' media='all' />
+<link rel='stylesheet' id='font-awesome-all-css' href='https://www.amasisa.com/wp-content/plugins/jet-menu/assets/public/lib/font-awesome/css/all.min.css?ver=5.12.0' media='all' />
+<link rel='stylesheet' id='font-awesome-v4-shims-css' href='https://www.amasisa.com/wp-content/plugins/jet-menu/assets/public/lib/font-awesome/css/v4-shims.min.css?ver=5.12.0' media='all' />
+<link rel='stylesheet' id='jet-menu-public-styles-css' href='https://www.amasisa.com/wp-content/plugins/jet-menu/assets/public/css/public.css?ver=2.2.0' media='all' />
+<link rel='stylesheet' id='jupiterx-elements-dynamic-styles-css' href='https://www.amasisa.com/wp-content/uploads/jupiterx/compiler/jupiterx-elements-dynamic-styles/0a2e1f1.css?ver=4.60.0' media='all' />
+<link rel='stylesheet' id='elementor-icons-css' href='https://www.amasisa.com/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.css?ver=5.53.0' media='all' />
+<link rel='stylesheet' id='elementor-frontend-css' href='https://www.amasisa.com/wp-content/plugins/elementor/assets/css/frontend.css?ver=4.2.4' media='all' />
+<link rel='stylesheet' id='font-awesome-css' href='https://www.amasisa.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/font-awesome.css?ver=4.7.0' media='all' />
+<link rel='stylesheet' id='jupiterx-core-raven-frontend-css' href='https://www.amasisa.com/wp-content/plugins/jupiterx-core/includes/extensions/raven/assets/css/frontend.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='elementor-post-142-css' href='https://www.amasisa.com/wp-content/uploads/elementor/css/post-142.css?ver=1795069116' media='all' />
+<link rel='stylesheet' id='flatpickr-css' href='https://www.amasisa.com/wp-content/plugins/elementor/assets/lib/flatpickr/flatpickr.css?ver=4.6.13' media='all' />
+<link rel='stylesheet' id='widget-image-css' href='https://www.amasisa.com/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.2.4' media='all' />
+<link rel='stylesheet' id='widget-testimonial-css' href='https://www.amasisa.com/wp-content/plugins/elementor/assets/css/widget-testimonial.min.css?ver=4.2.4' media='all' />
+<link rel='stylesheet' id='elementor-post-824-css' href='https://www.amasisa.com/wp-content/uploads/elementor/css/post-824.css?ver=1795102906' media='all' />
+<link rel='stylesheet' id='elementor-post-1718-css' href='https://www.amasisa.com/wp-content/uploads/elementor/css/post-1718.css?ver=1795069116' media='all' />
+<link rel='stylesheet' id='elementor-post-1722-css' href='https://www.amasisa.com/wp-content/uploads/elementor/css/post-1722.css?ver=1795069116' media='all' />
+<link rel='stylesheet' id='elementor-post-208-css' href='https://www.amasisa.com/wp-content/uploads/elementor/css/post-208.css?ver=1795069116' media='all' />
+
+
+
+<link rel='stylesheet' id='elementor-icons-shared-0-css' href='https://www.amasisa.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.css?ver=5.15.3' media='all' />
+<link rel='stylesheet' id='elementor-icons-fa-brands-css' href='https://www.amasisa.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.css?ver=5.15.3' media='all' />
+<script id="wpml-cookie-js-extra">
+var wpml_cookies = {"wp-wpml_current_language":{"value":"fr","expires":1,"path":"/"}};
+var wpml_cookies = {"wp-wpml_current_language":{"value":"fr","expires":1,"path":"/"}};
+//# sourceURL=wpml-cookie-js-extra
+</script>
+<script type="rocketlazyloadscript" data-wp-strategy="defer" defer id="wpml-cookie-js" src="https://www.amasisa.com/wp-content/plugins/sitepress-multilingual-cms/res/js/cookies/language-cookie.js?ver=497000"></script>
+<script type="rocketlazyloadscript" id="font-awesome-4-shim-js" src="https://www.amasisa.com/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.js?ver=4.2.4"></script>
+<script type="rocketlazyloadscript" async data-wp-strategy="async" id="monsterinsights-frontend-script-js" src="https://www.amasisa.com/wp-content/plugins/google-analytics-for-wordpress/assets/js/frontend-gtag.js?ver=1796206746"></script>
+<script data-cfasync="false" data-wpfc-render="false" type="text/javascript" id='monsterinsights-frontend-script-js-extra'>/* <![CDATA[ */
+var monsterinsights_frontend = {"js_events_tracking":"true","download_extensions":"doc,pdf,ppt,zip,xls,docx,pptx,xlsx","inbound_paths":"[{\"path\":\"\\\/go\\\/\",\"label\":\"affiliate\"},{\"path\":\"\\\/recommend\\\/\",\"label\":\"affiliate\"}]","home_url":"https:\/\/www.amasisa.com\/fr\/","hash_tracking":"false","v4_id":"G-22ZVKW77BR"};/* ]]> */
+</script>
+<script type="rocketlazyloadscript" id="cookie-notice-front-js-before">
+var cnArgs = {"ajaxUrl":"https:\/\/www.amasisa.com\/wp-admin\/admin-ajax.php","nonce":"1f262b8877","hideEffect":"fade","position":"bottom","onScroll":false,"onScrollOffset":100,"onClick":false,"cookieName":"cookie_notice_accepted","cookieTime":2592000,"cookieTimeRejected":2592000,"globalCookie":false,"redirection":false,"cache":true,"revokeCookies":false,"revokeCookiesOpt":"automatic"};
+
+//# sourceURL=cookie-notice-front-js-before
+</script>
+<script type="rocketlazyloadscript" id="cookie-notice-front-js" src="https://www.amasisa.com/wp-content/plugins/cookie-notice/js/front.js?ver=3.1.8"></script>
+<script type="rocketlazyloadscript" id="jquery-core-js" src="https://www.amasisa.com/wp-includes/js/jquery/jquery.js?ver=3.7.1"></script>
+<script type="rocketlazyloadscript" id="jquery-migrate-js" src="https://www.amasisa.com/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1"></script>
+<script type="rocketlazyloadscript" id="jupiterx-webfont-js" src="https://www.amasisa.com/wp-content/themes/jupiterx/lib/admin/assets/lib/webfont/webfont.js?ver=1.6.26"></script>
+<script type="rocketlazyloadscript" id="jupiterx-webfont-js-after">
+WebFont.load({
+				google: {
+					families: ['Lato:100,200,300,400,500,600,700,800,900,100italic,200italic,300italic,400italic,500italic,600italic,700italic,800italic,900italic']
+				}
+			});
+//# sourceURL=jupiterx-webfont-js-after
+</script>
+<script type="rocketlazyloadscript" id="jupiterx-utils-js" src="https://www.amasisa.com/wp-content/themes/jupiterx/lib/assets/dist/js/utils.js?ver=4.60.0"></script>
+<link rel="https://api.w.org/" href="https://www.amasisa.com/fr/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.amasisa.com/fr/wp-json/wp/v2/posts/824" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.amasisa.com/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.1.5" />
+<link rel='shortlink' href='https://www.amasisa.com/fr/?p=824' />
+<meta name="generator" content="WPML ver:4.9.7 stt:1,4,2;" />
+<meta name="generator" content="Elementor 4.2.4; features: additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-auto">
+<style>.recentcomments a{display:inline !important;padding:0 !important;margin:0 !important;}</style>			<style>
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+			</style>
+					<link rel="pingback" href="https://www.amasisa.com/xmlrpc.php">
+		<link rel="icon" href="https://www.amasisa.com/wp-content/uploads/cropped-amasisa-icone-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://www.amasisa.com/wp-content/uploads/cropped-amasisa-icone-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://www.amasisa.com/wp-content/uploads/cropped-amasisa-icone-180x180.png" />
+<meta name="msapplication-TileImage" content="https://www.amasisa.com/wp-content/uploads/cropped-amasisa-icone-270x270.png" />
+<style id="wp-custom-css">
+.jupiterx-header-stick .jupiterx-site-navbar .jupiterx-navbar-brand-img {
+	max-width: 80px;}
+.jupiterx-footer a {color:#F2E4D8;}
+</style>
+</head><body class="wp-singular post-template-default single single-post postid-824 single-format-standard wp-theme-jupiterx no-js cookies-not-set jet-desktop-menu-active elementor-default elementor-kit-142 elementor-page elementor-page-824 jupiterx-post-template-1 jupiterx-header-sticky jupiterx-header-overlapped-tablet jupiterx-header-overlapped" itemscope="itemscope" itemtype="http://schema.org/WebPage"><a class="jupiterx-a11y jupiterx-a11y-skip-navigation-link" href="#jupiterx-main">Skip to content</a><div class="jupiterx-site"><header data-jupiterx-settings="{&quot;breakpoint&quot;:&quot;767.98&quot;,&quot;template&quot;:&quot;1718&quot;,&quot;stickyTemplate&quot;:&quot;1722&quot;,&quot;behavior&quot;:&quot;sticky&quot;,&quot;offset&quot;:&quot;500&quot;,&quot;overlap&quot;:&quot;tablet,desktop&quot;}" class="jupiterx-header jupiterx-header-custom jupiterx-header-sticky-custom" role="banner" itemscope="itemscope" itemtype="http://schema.org/WPHeader">		<div data-elementor-type="header" data-elementor-id="1718" class="elementor elementor-1718">
+						<section class="elementor-section elementor-top-section elementor-element elementor-element-b72ca47 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="b72ca47" data-element_type="section" data-e-type="section" data-settings="{&quot;jet_parallax_layout_list&quot;:[],&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-5f7da5c raven-column-flex-horizontal" data-id="5f7da5c" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-525229b elementor-widget elementor-widget-raven-site-logo" data-id="525229b" data-element_type="widget" data-e-type="widget" data-widget_type="raven-site-logo.default">
+				<div class="elementor-widget-container">
+							<div class="raven-widget-wrapper">
+			<div class="raven-site-logo raven-site-logo-customizer">
+									<a class="raven-site-logo-link" href="https://www.amasisa.com/fr/">
+								<picture><img src="https://www.amasisa.com/wp-content/uploads/AmasisaLogoColoUpdate.svg" alt="Amasisa" data-no-lazy="1" /></picture>									</a>
+							</div>
+		</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-d7e0558 elementor-widget elementor-widget-raven-flex-spacer" data-id="d7e0558" data-element_type="widget" data-e-type="widget" data-widget_type="raven-flex-spacer.default">
+				<div class="elementor-widget-container">
+								<div class="raven-spacer">&nbsp;</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-7118d32 raven-nav-menu-stretch raven-breakpoint-mobile raven-nav-menu-align-left elementor-widget elementor-widget-raven-nav-menu" data-id="7118d32" data-element_type="widget" data-e-type="widget" data-settings="{&quot;submenu_icon&quot;:&quot;&lt;svg 0=\&quot;fas fa-chevron-down\&quot; class=\&quot;e-font-icon-svg e-fas-chevron-down\&quot;&gt;\n\t\t\t\t\t&lt;use xlink:href=\&quot;#fas-chevron-down\&quot;&gt;\n\t\t\t\t\t\t&lt;symbol id=\&quot;fas-chevron-down\&quot; viewBox=\&quot;0 0 448 512\&quot;&gt;\n\t\t\t\t\t\t\t&lt;path d=\&quot;M207.029 381.476L12.686 187.132c-9.373-9.373-9.373-24.569 0-33.941l22.667-22.667c9.357-9.357 24.522-9.375 33.901-.04L224 284.505l154.745-154.021c9.379-9.335 24.544-9.317 33.901.04l22.667 22.667c9.373 9.373 9.373 24.569 0 33.941L240.971 381.476c-9.373 9.372-24.569 9.372-33.942 0z\&quot;&gt;&lt;\/path&gt;\n\t\t\t\t\t\t&lt;\/symbol&gt;\n\t\t\t\t\t&lt;\/use&gt;\n\t\t\t\t&lt;\/svg&gt;&quot;,&quot;full_width&quot;:&quot;stretch&quot;,&quot;mobile_layout&quot;:&quot;dropdown&quot;,&quot;submenu_space_between&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;submenu_opening_position&quot;:&quot;bottom&quot;}" data-widget_type="raven-nav-menu.default">
+				<div class="elementor-widget-container">
+							<nav class="raven-nav-menu-main raven-nav-menu-horizontal raven-nav-menu-tablet- raven-nav-menu-mobile- raven-nav-icons-hidden-tablet raven-nav-icons-hidden-mobile">
+			<ul id="menu-7118d32" class="raven-nav-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-371"><a href="https://www.amasisa.com/fr/" class="raven-menu-item raven-link-item ">Accueil</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-448"><a href="https://www.amasisa.com/fr/philosophie/" class="raven-menu-item raven-link-item ">Amasisa</a>
+<ul class="0 sub-menu raven-submenu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-400"><a href="https://www.amasisa.com/fr/philosophie/" class="raven-submenu-item raven-link-item ">Philosophie</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-501"><a href="https://www.amasisa.com/fr/savoir-faire/" class="raven-submenu-item raven-link-item ">Savoir-faire</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-511"><a href="https://www.amasisa.com/fr/equipe/" class="raven-submenu-item raven-link-item ">Équipe</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-585"><a href="https://www.amasisa.com/fr/perou/" class="raven-menu-item raven-link-item ">Projets</a>
+<ul class="0 sub-menu raven-submenu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-584"><a href="https://www.amasisa.com/fr/perou/" class="raven-submenu-item raven-link-item ">Pérou</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-583"><a href="https://www.amasisa.com/fr/france-metropolitaine/" class="raven-submenu-item raven-link-item ">France Métropolitaine</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-624"><a href="https://www.amasisa.com/fr/guyane-francaise/" class="raven-submenu-item raven-link-item ">Guyane Française</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-996"><a href="#" class="raven-menu-item raven-link-item ">Services</a>
+<ul class="0 sub-menu raven-submenu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-995"><a href="https://www.amasisa.com/fr/creation-de-filieres/" class="raven-submenu-item raven-link-item ">Création de filières</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-994"><a href="https://www.amasisa.com/fr/services-agroecologiques/" class="raven-submenu-item raven-link-item ">Services agroécologiques</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-993"><a href="https://www.amasisa.com/fr/innovation/" class="raven-submenu-item raven-link-item ">Innovation</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-992"><a href="https://www.amasisa.com/fr/commerce/" class="raven-submenu-item raven-link-item ">Commerce</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-1074"><a href="#" class="raven-menu-item raven-link-item ">Produits</a>
+<ul class="0 sub-menu raven-submenu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-708"><a href="https://www.amasisa.com/fr/amande/" class="raven-submenu-item raven-link-item ">Amande</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1065"><a href="https://www.amasisa.com/fr/noisette/" class="raven-submenu-item raven-link-item ">Noisette</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-693"><a href="https://www.amasisa.com/fr/cacao/" class="raven-submenu-item raven-link-item ">Cacao</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-has-children menu-item-709"><a href="https://www.amasisa.com/fr/category/news/" class="raven-menu-item raven-link-item ">News</a>
+<ul class="0 sub-menu raven-submenu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-549"><a href="https://www.amasisa.com/fr/revue-de-presse/" class="raven-submenu-item raven-link-item ">Revue de presse</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1322"><a href="https://www.amasisa.com/fr/emploi/" class="raven-submenu-item raven-link-item ">Emploi</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1206"><a href="https://www.amasisa.com/fr/contact/" class="raven-menu-item raven-link-item ">Contact</a></li>
+</ul>		</nav>
+
+		<div class="raven-nav-menu-toggle">
+
+						<div class="raven-nav-menu-toggle-button ">
+								<span class="fa fa-bars"></span>
+								</div>
+
+		</div>
+		<nav class="raven-nav-icons-hidden-tablet raven-nav-icons-hidden-mobile raven-nav-menu-mobile raven-nav-menu-dropdown">
+									<div class="raven-container">
+				<ul id="menu-mobile-7118d32" class="raven-nav-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-371"><a href="https://www.amasisa.com/fr/" class="raven-menu-item raven-link-item ">Accueil</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-448"><a href="https://www.amasisa.com/fr/philosophie/" class="raven-menu-item raven-link-item ">Amasisa</a>
+<ul class="0 sub-menu raven-submenu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-400"><a href="https://www.amasisa.com/fr/philosophie/" class="raven-submenu-item raven-link-item ">Philosophie</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-501"><a href="https://www.amasisa.com/fr/savoir-faire/" class="raven-submenu-item raven-link-item ">Savoir-faire</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-511"><a href="https://www.amasisa.com/fr/equipe/" class="raven-submenu-item raven-link-item ">Équipe</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-585"><a href="https://www.amasisa.com/fr/perou/" class="raven-menu-item raven-link-item ">Projets</a>
+<ul class="0 sub-menu raven-submenu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-584"><a href="https://www.amasisa.com/fr/perou/" class="raven-submenu-item raven-link-item ">Pérou</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-583"><a href="https://www.amasisa.com/fr/france-metropolitaine/" class="raven-submenu-item raven-link-item ">France Métropolitaine</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-624"><a href="https://www.amasisa.com/fr/guyane-francaise/" class="raven-submenu-item raven-link-item ">Guyane Française</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-996"><a href="#" class="raven-menu-item raven-link-item ">Services</a>
+<ul class="0 sub-menu raven-submenu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-995"><a href="https://www.amasisa.com/fr/creation-de-filieres/" class="raven-submenu-item raven-link-item ">Création de filières</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-994"><a href="https://www.amasisa.com/fr/services-agroecologiques/" class="raven-submenu-item raven-link-item ">Services agroécologiques</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-993"><a href="https://www.amasisa.com/fr/innovation/" class="raven-submenu-item raven-link-item ">Innovation</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-992"><a href="https://www.amasisa.com/fr/commerce/" class="raven-submenu-item raven-link-item ">Commerce</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-1074"><a href="#" class="raven-menu-item raven-link-item ">Produits</a>
+<ul class="0 sub-menu raven-submenu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-708"><a href="https://www.amasisa.com/fr/amande/" class="raven-submenu-item raven-link-item ">Amande</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1065"><a href="https://www.amasisa.com/fr/noisette/" class="raven-submenu-item raven-link-item ">Noisette</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-693"><a href="https://www.amasisa.com/fr/cacao/" class="raven-submenu-item raven-link-item ">Cacao</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-has-children menu-item-709"><a href="https://www.amasisa.com/fr/category/news/" class="raven-menu-item raven-link-item ">News</a>
+<ul class="0 sub-menu raven-submenu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-549"><a href="https://www.amasisa.com/fr/revue-de-presse/" class="raven-submenu-item raven-link-item ">Revue de presse</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1322"><a href="https://www.amasisa.com/fr/emploi/" class="raven-submenu-item raven-link-item ">Emploi</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1206"><a href="https://www.amasisa.com/fr/contact/" class="raven-menu-item raven-link-item ">Contact</a></li>
+</ul>			</div>
+		</nav>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-6a8b7af elementor-widget elementor-widget-wpml-language-switcher" data-id="6a8b7af" data-element_type="widget" data-e-type="widget" data-widget_type="wpml-language-switcher.default">
+				<div class="elementor-widget-container">
+					<div class="wpml-elementor-ls">
+<div role="navigation" aria-label="Sélecteur de langue" class="wpml-ls-statics-shortcode_actions wpml-ls wpml-ls-legacy-list-horizontal">
+	<ul><li class="wpml-ls-slot-shortcode_actions wpml-ls-item wpml-ls-item-fr wpml-ls-current-language wpml-ls-first-item wpml-ls-last-item wpml-ls-item-legacy-list-horizontal">
+				<a href="https://www.amasisa.com/fr/arbre-fruitier-formes-libres-et-formes-jardinees/" hreflang="fr" lang="fr" class="wpml-ls-link" aria-current="page" aria-label="Passer à Français" title="Passer à Français">
+					                                    <img
+            class="wpml-ls-flag"
+            src="https://www.amasisa.com/wp-content/plugins/sitepress-multilingual-cms/res/flags/fr.png"
+            alt="Français"
+            loading="lazy"
+            width=18
+            height=12
+    /></a>
+			</li></ul>
+</div>
+</div>				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div>
+				<div data-elementor-type="header" data-elementor-id="1722" class="elementor elementor-1722">
+						<section class="elementor-section elementor-top-section elementor-element elementor-element-57eef882 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="57eef882" data-element_type="section" data-e-type="section" data-settings="{&quot;jet_parallax_layout_list&quot;:[],&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-3f1213ae raven-column-flex-horizontal" data-id="3f1213ae" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-3604b2a1 elementor-widget elementor-widget-raven-site-logo" data-id="3604b2a1" data-element_type="widget" data-e-type="widget" data-widget_type="raven-site-logo.default">
+				<div class="elementor-widget-container">
+							<div class="raven-widget-wrapper">
+			<div class="raven-site-logo raven-site-logo-customizer">
+									<a class="raven-site-logo-link" href="https://www.amasisa.com/fr/">
+								<picture><img src="https://www.amasisa.com/wp-content/uploads/AmasisaLogoColoUpdate.svg" alt="Amasisa" data-no-lazy="1" /></picture>									</a>
+							</div>
+		</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-4e11367c elementor-widget elementor-widget-raven-flex-spacer" data-id="4e11367c" data-element_type="widget" data-e-type="widget" data-widget_type="raven-flex-spacer.default">
+				<div class="elementor-widget-container">
+								<div class="raven-spacer">&nbsp;</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-225943b5 raven-nav-menu-stretch raven-breakpoint-mobile raven-nav-menu-align-left elementor-widget elementor-widget-raven-nav-menu" data-id="225943b5" data-element_type="widget" data-e-type="widget" data-settings="{&quot;submenu_icon&quot;:&quot;&lt;svg 0=\&quot;fas fa-chevron-down\&quot; class=\&quot;e-font-icon-svg e-fas-chevron-down\&quot;&gt;\n\t\t\t\t\t&lt;use xlink:href=\&quot;#fas-chevron-down\&quot;&gt;\n\t\t\t\t\t\t&lt;symbol id=\&quot;fas-chevron-down\&quot; viewBox=\&quot;0 0 448 512\&quot;&gt;\n\t\t\t\t\t\t\t&lt;path d=\&quot;M207.029 381.476L12.686 187.132c-9.373-9.373-9.373-24.569 0-33.941l22.667-22.667c9.357-9.357 24.522-9.375 33.901-.04L224 284.505l154.745-154.021c9.379-9.335 24.544-9.317 33.901.04l22.667 22.667c9.373 9.373 9.373 24.569 0 33.941L240.971 381.476c-9.373 9.372-24.569 9.372-33.942 0z\&quot;&gt;&lt;\/path&gt;\n\t\t\t\t\t\t&lt;\/symbol&gt;\n\t\t\t\t\t&lt;\/use&gt;\n\t\t\t\t&lt;\/svg&gt;&quot;,&quot;full_width&quot;:&quot;stretch&quot;,&quot;mobile_layout&quot;:&quot;dropdown&quot;,&quot;submenu_space_between&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;submenu_opening_position&quot;:&quot;bottom&quot;}" data-widget_type="raven-nav-menu.default">
+				<div class="elementor-widget-container">
+							<nav class="raven-nav-menu-main raven-nav-menu-horizontal raven-nav-menu-tablet- raven-nav-menu-mobile- raven-nav-icons-hidden-tablet raven-nav-icons-hidden-mobile">
+			<ul id="menu-225943b5" class="raven-nav-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-371"><a href="https://www.amasisa.com/fr/" class="raven-menu-item raven-link-item ">Accueil</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-448"><a href="https://www.amasisa.com/fr/philosophie/" class="raven-menu-item raven-link-item ">Amasisa</a>
+<ul class="0 sub-menu raven-submenu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-400"><a href="https://www.amasisa.com/fr/philosophie/" class="raven-submenu-item raven-link-item ">Philosophie</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-501"><a href="https://www.amasisa.com/fr/savoir-faire/" class="raven-submenu-item raven-link-item ">Savoir-faire</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-511"><a href="https://www.amasisa.com/fr/equipe/" class="raven-submenu-item raven-link-item ">Équipe</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-585"><a href="https://www.amasisa.com/fr/perou/" class="raven-menu-item raven-link-item ">Projets</a>
+<ul class="0 sub-menu raven-submenu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-584"><a href="https://www.amasisa.com/fr/perou/" class="raven-submenu-item raven-link-item ">Pérou</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-583"><a href="https://www.amasisa.com/fr/france-metropolitaine/" class="raven-submenu-item raven-link-item ">France Métropolitaine</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-624"><a href="https://www.amasisa.com/fr/guyane-francaise/" class="raven-submenu-item raven-link-item ">Guyane Française</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-996"><a href="#" class="raven-menu-item raven-link-item ">Services</a>
+<ul class="0 sub-menu raven-submenu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-995"><a href="https://www.amasisa.com/fr/creation-de-filieres/" class="raven-submenu-item raven-link-item ">Création de filières</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-994"><a href="https://www.amasisa.com/fr/services-agroecologiques/" class="raven-submenu-item raven-link-item ">Services agroécologiques</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-993"><a href="https://www.amasisa.com/fr/innovation/" class="raven-submenu-item raven-link-item ">Innovation</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-992"><a href="https://www.amasisa.com/fr/commerce/" class="raven-submenu-item raven-link-item ">Commerce</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-1074"><a href="#" class="raven-menu-item raven-link-item ">Produits</a>
+<ul class="0 sub-menu raven-submenu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-708"><a href="https://www.amasisa.com/fr/amande/" class="raven-submenu-item raven-link-item ">Amande</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1065"><a href="https://www.amasisa.com/fr/noisette/" class="raven-submenu-item raven-link-item ">Noisette</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-693"><a href="https://www.amasisa.com/fr/cacao/" class="raven-submenu-item raven-link-item ">Cacao</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-has-children menu-item-709"><a href="https://www.amasisa.com/fr/category/news/" class="raven-menu-item raven-link-item ">News</a>
+<ul class="0 sub-menu raven-submenu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-549"><a href="https://www.amasisa.com/fr/revue-de-presse/" class="raven-submenu-item raven-link-item ">Revue de presse</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1322"><a href="https://www.amasisa.com/fr/emploi/" class="raven-submenu-item raven-link-item ">Emploi</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1206"><a href="https://www.amasisa.com/fr/contact/" class="raven-menu-item raven-link-item ">Contact</a></li>
+</ul>		</nav>
+
+		<div class="raven-nav-menu-toggle">
+
+						<div class="raven-nav-menu-toggle-button ">
+								<span class="fa fa-bars"></span>
+								</div>
+
+		</div>
+		<nav class="raven-nav-icons-hidden-tablet raven-nav-icons-hidden-mobile raven-nav-menu-mobile raven-nav-menu-dropdown">
+									<div class="raven-container">
+				<ul id="menu-mobile-225943b5" class="raven-nav-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-371"><a href="https://www.amasisa.com/fr/" class="raven-menu-item raven-link-item ">Accueil</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-448"><a href="https://www.amasisa.com/fr/philosophie/" class="raven-menu-item raven-link-item ">Amasisa</a>
+<ul class="0 sub-menu raven-submenu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-400"><a href="https://www.amasisa.com/fr/philosophie/" class="raven-submenu-item raven-link-item ">Philosophie</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-501"><a href="https://www.amasisa.com/fr/savoir-faire/" class="raven-submenu-item raven-link-item ">Savoir-faire</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-511"><a href="https://www.amasisa.com/fr/equipe/" class="raven-submenu-item raven-link-item ">Équipe</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-585"><a href="https://www.amasisa.com/fr/perou/" class="raven-menu-item raven-link-item ">Projets</a>
+<ul class="0 sub-menu raven-submenu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-584"><a href="https://www.amasisa.com/fr/perou/" class="raven-submenu-item raven-link-item ">Pérou</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-583"><a href="https://www.amasisa.com/fr/france-metropolitaine/" class="raven-submenu-item raven-link-item ">France Métropolitaine</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-624"><a href="https://www.amasisa.com/fr/guyane-francaise/" class="raven-submenu-item raven-link-item ">Guyane Française</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-996"><a href="#" class="raven-menu-item raven-link-item ">Services</a>
+<ul class="0 sub-menu raven-submenu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-995"><a href="https://www.amasisa.com/fr/creation-de-filieres/" class="raven-submenu-item raven-link-item ">Création de filières</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-994"><a href="https://www.amasisa.com/fr/services-agroecologiques/" class="raven-submenu-item raven-link-item ">Services agroécologiques</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-993"><a href="https://www.amasisa.com/fr/innovation/" class="raven-submenu-item raven-link-item ">Innovation</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-992"><a href="https://www.amasisa.com/fr/commerce/" class="raven-submenu-item raven-link-item ">Commerce</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-1074"><a href="#" class="raven-menu-item raven-link-item ">Produits</a>
+<ul class="0 sub-menu raven-submenu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-708"><a href="https://www.amasisa.com/fr/amande/" class="raven-submenu-item raven-link-item ">Amande</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1065"><a href="https://www.amasisa.com/fr/noisette/" class="raven-submenu-item raven-link-item ">Noisette</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-693"><a href="https://www.amasisa.com/fr/cacao/" class="raven-submenu-item raven-link-item ">Cacao</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-has-children menu-item-709"><a href="https://www.amasisa.com/fr/category/news/" class="raven-menu-item raven-link-item ">News</a>
+<ul class="0 sub-menu raven-submenu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-549"><a href="https://www.amasisa.com/fr/revue-de-presse/" class="raven-submenu-item raven-link-item ">Revue de presse</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1322"><a href="https://www.amasisa.com/fr/emploi/" class="raven-submenu-item raven-link-item ">Emploi</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1206"><a href="https://www.amasisa.com/fr/contact/" class="raven-menu-item raven-link-item ">Contact</a></li>
+</ul>			</div>
+		</nav>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-7b17c6d elementor-widget elementor-widget-wpml-language-switcher" data-id="7b17c6d" data-element_type="widget" data-e-type="widget" data-widget_type="wpml-language-switcher.default">
+				<div class="elementor-widget-container">
+					<div class="wpml-elementor-ls">
+<div role="navigation" aria-label="Sélecteur de langue" class="wpml-ls-statics-shortcode_actions wpml-ls wpml-ls-legacy-list-horizontal">
+	<ul><li class="wpml-ls-slot-shortcode_actions wpml-ls-item wpml-ls-item-fr wpml-ls-current-language wpml-ls-first-item wpml-ls-last-item wpml-ls-item-legacy-list-horizontal">
+				<a href="https://www.amasisa.com/fr/arbre-fruitier-formes-libres-et-formes-jardinees/" hreflang="fr" lang="fr" class="wpml-ls-link" aria-current="page" aria-label="Passer à Français" title="Passer à Français">
+					                                    <img
+            class="wpml-ls-flag"
+            src="https://www.amasisa.com/wp-content/plugins/sitepress-multilingual-cms/res/flags/fr.png"
+            alt="Français"
+            loading="lazy"
+            width=18
+            height=12
+    /></a>
+			</li></ul>
+</div>
+</div>				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div>
+		</header><main id="jupiterx-main" class="jupiterx-main"><div class="jupiterx-main-content"><div class="container"><div class="row"><div id="jupiterx-primary" class="jupiterx-primary col-lg-12"><div class="jupiterx-content" role="main" itemprop="mainEntityOfPage" itemscope="itemscope" itemtype="http://schema.org/Blog"><article id="824" class="jupiterx-post post-824 post type-post status-publish format-standard has-post-thumbnail hentry category-news" itemscope="itemscope" itemtype="http://schema.org/BlogPosting" itemprop="blogPost"><header class="jupiterx-post-header"><h1 class="jupiterx-post-title" itemprop="headline">Arbre fruitier : formes libres et formes jardinées</h1><ul class="jupiterx-post-meta list-inline"><li class="jupiterx-post-meta-date list-inline-item"><span >Posted on </span><time datetime="2020-08-12T14:06:49+02:00" itemprop="datePublished">12 août 2020</time></li></ul></header><div class="jupiterx-post-body" itemprop="articleBody"><div class="jupiterx-post-image"><picture ><source media="(max-width: 480px)" srcset="https://www.amasisa.com/wp-content/uploads/jupiterx/images/image5-3c4923b.png"/><source media="(max-width: 604px)" srcset="https://www.amasisa.com/wp-content/uploads/jupiterx/images/image5-5d75a3d.png"/><img width="604" height="340" src="https://www.amasisa.com/wp-content/uploads/image5.png" alt="Taille de fructification du pommier" itemprop="image"/></picture></div><div class="jupiterx-post-content clearfix" itemprop="text">		<div data-elementor-type="wp-post" data-elementor-id="824" class="elementor elementor-824">
+						<section class="elementor-section elementor-top-section elementor-element elementor-element-21de884b elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="21de884b" data-element_type="section" data-e-type="section" data-settings="{&quot;jet_parallax_layout_list&quot;:[{&quot;jet_parallax_layout_image&quot;:{&quot;url&quot;:&quot;&quot;,&quot;id&quot;:&quot;&quot;,&quot;size&quot;:&quot;&quot;},&quot;_id&quot;:&quot;5c88df6&quot;,&quot;jet_parallax_layout_image_tablet&quot;:{&quot;url&quot;:&quot;&quot;,&quot;id&quot;:&quot;&quot;,&quot;size&quot;:&quot;&quot;},&quot;jet_parallax_layout_image_mobile&quot;:{&quot;url&quot;:&quot;&quot;,&quot;id&quot;:&quot;&quot;,&quot;size&quot;:&quot;&quot;},&quot;jet_parallax_layout_speed&quot;:{&quot;unit&quot;:&quot;%&quot;,&quot;size&quot;:50,&quot;sizes&quot;:[]},&quot;jet_parallax_layout_type&quot;:&quot;scroll&quot;,&quot;jet_parallax_layout_direction&quot;:&quot;1&quot;,&quot;jet_parallax_layout_fx_direction&quot;:null,&quot;jet_parallax_layout_z_index&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_x&quot;:50,&quot;jet_parallax_layout_bg_x_tablet&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_x_mobile&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_y&quot;:50,&quot;jet_parallax_layout_bg_y_tablet&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_y_mobile&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_size&quot;:&quot;auto&quot;,&quot;jet_parallax_layout_bg_size_tablet&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_size_mobile&quot;:&quot;&quot;,&quot;jet_parallax_layout_animation_prop&quot;:&quot;transform&quot;,&quot;jet_parallax_layout_on&quot;:[&quot;desktop&quot;,&quot;tablet&quot;]}]}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-1d3d5e97" data-id="1d3d5e97" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<section class="elementor-section elementor-inner-section elementor-element elementor-element-2e7e4db elementor-section-content-middle elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="2e7e4db" data-element_type="section" data-e-type="section" data-settings="{&quot;jet_parallax_layout_list&quot;:[{&quot;jet_parallax_layout_image&quot;:{&quot;url&quot;:&quot;&quot;,&quot;id&quot;:&quot;&quot;,&quot;size&quot;:&quot;&quot;},&quot;_id&quot;:&quot;cca98e6&quot;,&quot;jet_parallax_layout_image_tablet&quot;:{&quot;url&quot;:&quot;&quot;,&quot;id&quot;:&quot;&quot;,&quot;size&quot;:&quot;&quot;},&quot;jet_parallax_layout_image_mobile&quot;:{&quot;url&quot;:&quot;&quot;,&quot;id&quot;:&quot;&quot;,&quot;size&quot;:&quot;&quot;},&quot;jet_parallax_layout_speed&quot;:{&quot;unit&quot;:&quot;%&quot;,&quot;size&quot;:50,&quot;sizes&quot;:[]},&quot;jet_parallax_layout_type&quot;:&quot;scroll&quot;,&quot;jet_parallax_layout_direction&quot;:&quot;1&quot;,&quot;jet_parallax_layout_fx_direction&quot;:null,&quot;jet_parallax_layout_z_index&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_x&quot;:50,&quot;jet_parallax_layout_bg_x_tablet&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_x_mobile&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_y&quot;:50,&quot;jet_parallax_layout_bg_y_tablet&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_y_mobile&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_size&quot;:&quot;auto&quot;,&quot;jet_parallax_layout_bg_size_tablet&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_size_mobile&quot;:&quot;&quot;,&quot;jet_parallax_layout_animation_prop&quot;:&quot;transform&quot;,&quot;jet_parallax_layout_on&quot;:[&quot;desktop&quot;,&quot;tablet&quot;]}]}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-b5b29c8" data-id="b5b29c8" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-c043d0c elementor-widget elementor-widget-text-editor" data-id="c043d0c" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Qui n’a pas en tête l’image d’un vieux pommier ou un vieux cerisier croisé au détour d’un jardin ou d’un pré ? Ils dégagent souvent une grande beauté avec leur ramure en bataille et désordonnée. Et puis il y a aussi ces poiriers dont les branches se déploient le long des murs et des palisses selon une géométrie parfaite et calculée, ces formes que l’on appelle « jardinées » rencontrées dans les jardins patrimoniaux « à la Française ».<br />Comment conduire un arbre fruitier ? Pourquoi certains sont laissés pratiquement sans intervention pour acquérir une forme dite libre, et pourquoi d’autres sont menés par la taille vers des formes choisies ?</p>								</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-491de44" data-id="491de44" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-5dbc111 elementor-widget elementor-widget-image" data-id="5dbc111" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+												<figure class="wp-caption">
+										<img fetchpriority="high" decoding="async" width="604" height="453" src="https://www.amasisa.com/wp-content/uploads/image4.png" class="attachment-large size-large wp-image-827" alt="Poiriers menés en croisillons au Potager du Roi à Versailles" srcset="https://www.amasisa.com/wp-content/uploads/image4.png 604w, https://www.amasisa.com/wp-content/uploads/image4-300x225.png 300w" sizes="(max-width: 604px) 100vw, 604px" />											<figcaption class="widget-image-caption wp-caption-text">Poiriers menés en croisillons au Potager du Roi à Versailles</figcaption>
+										</figure>
+									</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-inner-section elementor-element elementor-element-2f8566f elementor-section-content-middle elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="2f8566f" data-element_type="section" data-e-type="section" data-settings="{&quot;jet_parallax_layout_list&quot;:[{&quot;jet_parallax_layout_image&quot;:{&quot;url&quot;:&quot;&quot;,&quot;id&quot;:&quot;&quot;,&quot;size&quot;:&quot;&quot;},&quot;_id&quot;:&quot;427f139&quot;,&quot;jet_parallax_layout_image_tablet&quot;:{&quot;url&quot;:&quot;&quot;,&quot;id&quot;:&quot;&quot;,&quot;size&quot;:&quot;&quot;},&quot;jet_parallax_layout_image_mobile&quot;:{&quot;url&quot;:&quot;&quot;,&quot;id&quot;:&quot;&quot;,&quot;size&quot;:&quot;&quot;},&quot;jet_parallax_layout_speed&quot;:{&quot;unit&quot;:&quot;%&quot;,&quot;size&quot;:50,&quot;sizes&quot;:[]},&quot;jet_parallax_layout_type&quot;:&quot;scroll&quot;,&quot;jet_parallax_layout_direction&quot;:&quot;1&quot;,&quot;jet_parallax_layout_fx_direction&quot;:null,&quot;jet_parallax_layout_z_index&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_x&quot;:50,&quot;jet_parallax_layout_bg_x_tablet&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_x_mobile&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_y&quot;:50,&quot;jet_parallax_layout_bg_y_tablet&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_y_mobile&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_size&quot;:&quot;auto&quot;,&quot;jet_parallax_layout_bg_size_tablet&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_size_mobile&quot;:&quot;&quot;,&quot;jet_parallax_layout_animation_prop&quot;:&quot;transform&quot;,&quot;jet_parallax_layout_on&quot;:[&quot;desktop&quot;,&quot;tablet&quot;]}]}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-193cb7a" data-id="193cb7a" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-dadb926 elementor-widget elementor-widget-image" data-id="dadb926" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+												<figure class="wp-caption">
+										<img decoding="async" width="513" height="684" src="https://www.amasisa.com/wp-content/uploads/image2.png" class="attachment-large size-large wp-image-825" alt="Pommier de plein vent en bordure de pré" srcset="https://www.amasisa.com/wp-content/uploads/image2.png 513w, https://www.amasisa.com/wp-content/uploads/image2-225x300.png 225w" sizes="(max-width: 513px) 100vw, 513px" />											<figcaption class="widget-image-caption wp-caption-text">Pommier de plein vent en bordure de pré</figcaption>
+										</figure>
+									</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-8d5def2" data-id="8d5def2" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-4b13992 elementor-widget elementor-widget-text-editor" data-id="4b13992" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p><strong>Arbre champêtre, verger ancien, verger moderne, jardin</strong></p><p>L’arbre fruitier trouve sa place dans la plupart de nos espaces verts, y compris urbains. Cependant, certaines attentes ou contraintes peuvent conditionner le choix de la forme de l’arbre : place disponible, objectif de production, densité de plantation, recherche esthétique, etc.<br />L’arbre champêtre est la forme la plus libre et la plus ancienne qu’un arbre fruitier puisse avoir : sans voisins, il peut grandir, prendre de l’espace, se déployer pour donner des formes dites « de plein vent ». Il est planté depuis des centaines d’années dans les prés, dans les champs, dans les haies, il fait partie de notre histoire et est un élément indispensable de nos paysages. Aujourd’hui, son rôle est plus patrimonial et écologique (rôle majeur !) qu’économique, la récolte ne pouvant se faire que manuellement.<br />Dans un verger, il n’y a pas un mais de multiples arbres fruitiers, et l’objectif reste une certaine productivité. Les arbres sont conduits vers des formes moins volumineuses pour éviter que les arbres ne se gênent, et permettre un entretien et une récolte facilités. Dans les vergers anciens, ce sont des formes dites « basses et moyennes tiges », et dans les vergers modernes les arbres sont formés en gobelet, en fuseau, en vase, et de plus en plus souvent en formes jardinées comme les cordons (verticaux et horizontaux) ou les palmettes (au sein de haies fruitières). Ces formes permettent de densifier les vergers, tout en optimisant la lumière, nécessaire au bon développement des arbres, et tout en permettant une certaine mécanisation.<br />Dans un jardin ou un espace urbain, la contrainte principale est l’espace limité. Depuis le XVIIe siècle, les jardiniers exploitent les surfaces verticales et les espaces étroits pour implanter des arbres fruitiers menés selon des formes dirigées complexes, souvent planes. Les noms de ces formes sont aussi divers que poétiques : Palmette à la diable, U simple, U double, Trident, Arcure, Candélabre, Croisillon. Chaque taille a ses avantages et ses inconvénients, mais le point commun est une grande nécessité d’entretien. Les conditions particulières offertes par les murs (lumière, protection contre le vent, chaleur rayonnante) permettent d’implanter certaines variétés dans des régions où le climat ne leur est normalement pas propice (pêchers à Montreuil, abricotiers à Versailles, etc.).</p>								</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-inner-section elementor-element elementor-element-df006ac elementor-section-content-middle elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="df006ac" data-element_type="section" data-e-type="section" data-settings="{&quot;jet_parallax_layout_list&quot;:[{&quot;jet_parallax_layout_image&quot;:{&quot;url&quot;:&quot;&quot;,&quot;id&quot;:&quot;&quot;,&quot;size&quot;:&quot;&quot;},&quot;_id&quot;:&quot;cca98e6&quot;,&quot;jet_parallax_layout_image_tablet&quot;:{&quot;url&quot;:&quot;&quot;,&quot;id&quot;:&quot;&quot;,&quot;size&quot;:&quot;&quot;},&quot;jet_parallax_layout_image_mobile&quot;:{&quot;url&quot;:&quot;&quot;,&quot;id&quot;:&quot;&quot;,&quot;size&quot;:&quot;&quot;},&quot;jet_parallax_layout_speed&quot;:{&quot;unit&quot;:&quot;%&quot;,&quot;size&quot;:50,&quot;sizes&quot;:[]},&quot;jet_parallax_layout_type&quot;:&quot;scroll&quot;,&quot;jet_parallax_layout_direction&quot;:&quot;1&quot;,&quot;jet_parallax_layout_fx_direction&quot;:null,&quot;jet_parallax_layout_z_index&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_x&quot;:50,&quot;jet_parallax_layout_bg_x_tablet&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_x_mobile&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_y&quot;:50,&quot;jet_parallax_layout_bg_y_tablet&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_y_mobile&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_size&quot;:&quot;auto&quot;,&quot;jet_parallax_layout_bg_size_tablet&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_size_mobile&quot;:&quot;&quot;,&quot;jet_parallax_layout_animation_prop&quot;:&quot;transform&quot;,&quot;jet_parallax_layout_on&quot;:[&quot;desktop&quot;,&quot;tablet&quot;]}]}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-f91ddba" data-id="f91ddba" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-bfcb5df elementor-widget elementor-widget-text-editor" data-id="bfcb5df" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p><strong>Variétés et porte-greffe</strong></p><p>Les arbres fruitiers que nous connaissons sont le résultat de centaines voire milliers d’années de patiente sélection. Ainsi, nous comptons plus de 20 000 variétés de pommiers, il y en a pour tous les goûts et pour tous les usages !<br />Chaque variété d’arbre fruitier présente des caractéristiques particulières, de fruit bien entendu, mais aussi de vigueur, d’adaptabilité à certains paramètres du sol, à certaines conditions climatiques, etc. Toute les formes ne sont pas envisageables ! Certains cultivars se mènent bien en formes jardinées, d’autres sont adaptés au plein vent.<br />Par ailleurs, ces variétés, pour être préservées, sont greffées, c’est-à-dire intimement soudée à une autre plante qui fournira les racines adaptées au terrain d’implantation, appelée « Porte-greffe ». La nature de ce porte-greffe détermine notamment la vigueur de l’arbre à venir. Certains sont dits « nanifiants », ayant pour but de diminuer la taille des arbres fruitiers et de les adapter à une forme palissée. D’autres sont au contraire très vigoureux, et permettent d’obtenir des arbres de plein vent, rustiques et résistants.</p>								</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-f3a8592" data-id="f3a8592" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-31c5dc0 elementor-widget elementor-widget-image" data-id="31c5dc0" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+												<figure class="wp-caption">
+										<img decoding="async" width="604" height="453" src="https://www.amasisa.com/wp-content/uploads/image3.png" class="attachment-large size-large wp-image-826" alt="Amandier sur porte-greffe nanifiant Rootpac 40" srcset="https://www.amasisa.com/wp-content/uploads/image3.png 604w, https://www.amasisa.com/wp-content/uploads/image3-300x225.png 300w" sizes="(max-width: 604px) 100vw, 604px" />											<figcaption class="widget-image-caption wp-caption-text">Amandier sur porte-greffe nanifiant Rootpac 40</figcaption>
+										</figure>
+									</div>
+				</div>
+				<div class="elementor-element elementor-element-f64005b elementor-widget elementor-widget-image" data-id="f64005b" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+												<figure class="wp-caption">
+										<img loading="lazy" decoding="async" width="536" height="400" src="https://www.amasisa.com/wp-content/uploads/image7.png" class="attachment-large size-large wp-image-829" alt="Amandiers haute-tige sur porte-greffe GF 677" srcset="https://www.amasisa.com/wp-content/uploads/image7.png 536w, https://www.amasisa.com/wp-content/uploads/image7-300x224.png 300w" sizes="(max-width: 536px) 100vw, 536px" />											<figcaption class="widget-image-caption wp-caption-text">Amandiers haute-tige sur porte-greffe GF 677</figcaption>
+										</figure>
+									</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-inner-section elementor-element elementor-element-d9de6f8 elementor-section-content-middle elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="d9de6f8" data-element_type="section" data-e-type="section" data-settings="{&quot;jet_parallax_layout_list&quot;:[{&quot;jet_parallax_layout_image&quot;:{&quot;url&quot;:&quot;&quot;,&quot;id&quot;:&quot;&quot;,&quot;size&quot;:&quot;&quot;},&quot;_id&quot;:&quot;427f139&quot;,&quot;jet_parallax_layout_image_tablet&quot;:{&quot;url&quot;:&quot;&quot;,&quot;id&quot;:&quot;&quot;,&quot;size&quot;:&quot;&quot;},&quot;jet_parallax_layout_image_mobile&quot;:{&quot;url&quot;:&quot;&quot;,&quot;id&quot;:&quot;&quot;,&quot;size&quot;:&quot;&quot;},&quot;jet_parallax_layout_speed&quot;:{&quot;unit&quot;:&quot;%&quot;,&quot;size&quot;:50,&quot;sizes&quot;:[]},&quot;jet_parallax_layout_type&quot;:&quot;scroll&quot;,&quot;jet_parallax_layout_direction&quot;:&quot;1&quot;,&quot;jet_parallax_layout_fx_direction&quot;:null,&quot;jet_parallax_layout_z_index&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_x&quot;:50,&quot;jet_parallax_layout_bg_x_tablet&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_x_mobile&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_y&quot;:50,&quot;jet_parallax_layout_bg_y_tablet&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_y_mobile&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_size&quot;:&quot;auto&quot;,&quot;jet_parallax_layout_bg_size_tablet&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_size_mobile&quot;:&quot;&quot;,&quot;jet_parallax_layout_animation_prop&quot;:&quot;transform&quot;,&quot;jet_parallax_layout_on&quot;:[&quot;desktop&quot;,&quot;tablet&quot;]}]}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-fe343a2" data-id="fe343a2" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-606f100 elementor-widget elementor-widget-image" data-id="606f100" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+												<figure class="wp-caption">
+										<img loading="lazy" decoding="async" width="604" height="340" src="https://www.amasisa.com/wp-content/uploads/image5.png" class="attachment-large size-large wp-image-828" alt="Taille de fructification du pommier" srcset="https://www.amasisa.com/wp-content/uploads/image5.png 604w, https://www.amasisa.com/wp-content/uploads/image5-300x169.png 300w" sizes="(max-width: 604px) 100vw, 604px" />											<figcaption class="widget-image-caption wp-caption-text">Taille de fructification du pommier</figcaption>
+										</figure>
+									</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-8a7b2d9" data-id="8a7b2d9" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-3183db2 elementor-widget elementor-widget-text-editor" data-id="3183db2" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p><strong>Les différentes tailles</strong></p><p>Il existe quatre grands types de taille : (1) la taille de formation, durant les premières années de l’arbre, qui consiste à donner à l’arbre en devenir la forme voulue. Cette taille est très légère pour des arbres de plein vent, elle doit être très précise pour les formes jardinées ; (2) La taille d’entretien, réalisée chaque année l’hiver, consiste à éclaircir la ramure, empêcher que trop de branches ne se croisent (ce qui peut blesser l’arbre), maintenir la forme voulue ; (3) la taille de fructification, qui comme sont nom l’indique stimule la floraison et la mise à fruit de l’arbre (par suppression de certains rameaux) ; Et enfin (4) la taille sanitaire, lorsqu’un arbre est malade ou attaqué par un ravageur, et que certaines branches touchées menacent de le faire mourir.</p>								</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<div class="elementor-element elementor-element-2a4dc06e elementor-widget elementor-widget-text-editor" data-id="2a4dc06e" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>La forme des arbres, élément de paysages et expression de cultures</p><p>La diversité des formes données aux arbres fruitiers est aussi l’expression de l’histoire de nos campagnes. Ce sont les traditions, le climat, la géographie et certains évènements historiques qui ont orientés certaines pratiques et modes de conduite. Ainsi retrouve-t-on des noyers en haute-tige en Isère, des cerisiers en vase à six branches dans le Lubéron, des amandiers en gobelet sur le plateau de Valensole dans les Alpes de Haute-Provence, ou encore des pommiers en cordon dans la vallée du Rhône. Diversité des cultures humaines, diversité des cultures agricoles, cela fait partie d’une Bio-diversité qu’il est nécessaire de préserver, car constitutive de la richesse de nos paysages.</p><p>Rejoignez nous sur le lien suivant: <a href="https://bit.ly/3khrhMO" target="_blank" rel="noopener">https://bit.ly/3khrhMO</a></p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-32135b9 elementor-widget elementor-widget-testimonial" data-id="32135b9" data-element_type="widget" data-e-type="widget" data-widget_type="testimonial.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-testimonial-wrapper">
+			
+						<div class="elementor-testimonial-meta elementor-has-image elementor-testimonial-image-position-aside">
+				<div class="elementor-testimonial-meta-inner">
+											<div class="elementor-testimonial-image">
+							<img loading="lazy" decoding="async" width="200" height="200" src="https://www.amasisa.com/wp-content/uploads/augustin.jpg" class="attachment-full size-full wp-image-515" alt="" srcset="https://www.amasisa.com/wp-content/uploads/augustin.jpg 200w, https://www.amasisa.com/wp-content/uploads/augustin-150x150.jpg 150w" sizes="(max-width: 200px) 100vw, 200px" />						</div>
+					
+										<div class="elementor-testimonial-details">
+														<div class="elementor-testimonial-name">Augustin Fromageot</div>
+																						<div class="elementor-testimonial-job">Forest Finance/Amandera</div>
+													</div>
+									</div>
+			</div>
+					</div>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div>
+		<!--<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+			xmlns:dc="http://purl.org/dc/elements/1.1/"
+			xmlns:trackback="http://madskills.com/public/xml/rss/module/trackback/">
+		<rdf:Description rdf:about="https://www.amasisa.com/fr/arbre-fruitier-formes-libres-et-formes-jardinees/"
+    dc:identifier="https://www.amasisa.com/fr/arbre-fruitier-formes-libres-et-formes-jardinees/"
+    dc:title="Arbre fruitier : formes libres et formes jardinées"
+    trackback:ping="https://www.amasisa.com/fr/arbre-fruitier-formes-libres-et-formes-jardinees/trackback/" />
+</rdf:RDF>-->
+</div></div></article><div class="jupiterx-post-related"><h2 class="jupiterx-post-related-label">Recommended Posts</h2><div class="row"><div class="col-md-6 col-lg-3"><a class="card" href="https://www.amasisa.com/fr/amandera-une-filiere-francaise-damandes-bio/"><img width="300" height="200" src="https://www.amasisa.com/wp-content/uploads/amandes-300x200.jpg" class="attachment-medium size-medium wp-post-image" alt="" data-object-fit="cover" decoding="async" srcset="https://www.amasisa.com/wp-content/uploads/amandes-300x200.jpg 300w, https://www.amasisa.com/wp-content/uploads/amandes-768x511.jpg 768w, https://www.amasisa.com/wp-content/uploads/amandes.jpg 1000w" sizes="(max-width: 300px) 100vw, 300px" /><div class="card-body"><h6 class="card-title">Amandera, une filière française d&rsquo;amandes bio</h6></div></a></div><div class="col-md-6 col-lg-3"><a class="card" href="https://www.amasisa.com/fr/la-permaentreprise/"><img width="300" height="200" src="https://www.amasisa.com/wp-content/uploads/permaculture-300x200.jpg" class="attachment-medium size-medium wp-post-image" alt="permaculture" data-object-fit="cover" decoding="async" srcset="https://www.amasisa.com/wp-content/uploads/permaculture-300x200.jpg 300w, https://www.amasisa.com/wp-content/uploads/permaculture-768x511.jpg 768w, https://www.amasisa.com/wp-content/uploads/permaculture.jpg 1000w" sizes="(max-width: 300px) 100vw, 300px" /><div class="card-body"><h6 class="card-title">La permaentreprise</h6></div></a></div><div class="col-md-6 col-lg-3"><a class="card" href="https://www.amasisa.com/fr/repenser-lagriculture-et-agir/"><img width="300" height="200" src="https://www.amasisa.com/wp-content/uploads/amande-300x200.jpg" class="attachment-medium size-medium wp-post-image" alt="Amandes" data-object-fit="cover" decoding="async" srcset="https://www.amasisa.com/wp-content/uploads/amande-300x200.jpg 300w, https://www.amasisa.com/wp-content/uploads/amande-768x512.jpg 768w, https://www.amasisa.com/wp-content/uploads/amande.jpg 800w" sizes="(max-width: 300px) 100vw, 300px" /><div class="card-body"><h6 class="card-title">Repenser l’agriculture et agir</h6></div></a></div><div class="col-md-6 col-lg-3"><a class="card" href="https://www.amasisa.com/fr/amandera-leve-1me-aupres-de-partenaires-financiers-engages-pour-developper-ses-filieres-amandes-et-noisettes-bio-francaises/"><img width="225" height="300" src="https://www.amasisa.com/wp-content/uploads/20200311_120858-225x300.jpg" class="attachment-medium size-medium wp-post-image" alt="Amandiers Aix En Provence" data-object-fit="cover" decoding="async" srcset="https://www.amasisa.com/wp-content/uploads/20200311_120858-225x300.jpg 225w, https://www.amasisa.com/wp-content/uploads/20200311_120858.jpg 600w" sizes="(max-width: 225px) 100vw, 225px" /><div class="card-body"><h6 class="card-title">Amandera lève 1M€ auprès de partenaires financiers engagés pour développer ses filières amandes et noisettes bio françaises</h6></div></a></div></div></div></div></div></div></div></div></main><footer class="jupiterx-footer" role="contentinfo" itemscope="itemscope" itemtype="http://schema.org/WPFooter">		<div data-elementor-type="footer" data-elementor-id="208" class="elementor elementor-208">
+						<footer class="elementor-section elementor-top-section elementor-element elementor-element-5e7645c5 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="5e7645c5" data-element_type="section" data-e-type="section" data-settings="{&quot;jet_parallax_layout_list&quot;:[{&quot;jet_parallax_layout_image&quot;:{&quot;url&quot;:&quot;&quot;,&quot;id&quot;:&quot;&quot;,&quot;size&quot;:&quot;&quot;},&quot;_id&quot;:&quot;52a4333&quot;,&quot;jet_parallax_layout_image_tablet&quot;:{&quot;url&quot;:&quot;&quot;,&quot;id&quot;:&quot;&quot;,&quot;size&quot;:&quot;&quot;},&quot;jet_parallax_layout_image_mobile&quot;:{&quot;url&quot;:&quot;&quot;,&quot;id&quot;:&quot;&quot;,&quot;size&quot;:&quot;&quot;},&quot;jet_parallax_layout_speed&quot;:{&quot;unit&quot;:&quot;%&quot;,&quot;size&quot;:50,&quot;sizes&quot;:[]},&quot;jet_parallax_layout_type&quot;:&quot;scroll&quot;,&quot;jet_parallax_layout_direction&quot;:&quot;1&quot;,&quot;jet_parallax_layout_fx_direction&quot;:null,&quot;jet_parallax_layout_z_index&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_x&quot;:50,&quot;jet_parallax_layout_bg_x_tablet&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_x_mobile&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_y&quot;:50,&quot;jet_parallax_layout_bg_y_tablet&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_y_mobile&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_size&quot;:&quot;auto&quot;,&quot;jet_parallax_layout_bg_size_tablet&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_size_mobile&quot;:&quot;&quot;,&quot;jet_parallax_layout_animation_prop&quot;:&quot;transform&quot;,&quot;jet_parallax_layout_on&quot;:[&quot;desktop&quot;,&quot;tablet&quot;]}],&quot;background_background&quot;:&quot;classic&quot;}">
+							<div class="elementor-background-overlay"></div>
+							<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-ec6c92d" data-id="ec6c92d" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-1d6f98eb elementor-widget elementor-widget-image" data-id="1d6f98eb" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+																<a href="/">
+							<img src="https://www.amasisa.com/wp-content/uploads/elementor/thumbs/AmasisaLogoWhiteUpdate-p2dcywtjunyhfcr2fvf8pxt3up300x7ys2lnv5k3k0.png" title="Amasisa logo white" alt="Amasisa logo white" loading="lazy" />								</a>
+															</div>
+				</div>
+				<div class="elementor-element elementor-element-79ccce58 elementor-widget elementor-widget-text-editor" data-id="79ccce58" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									Développeur de projets agroécologiques, acteur de l’économie sociale et solidaire œuvrant pour la restauration des sols et de la biodiversité.								</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-1dae0586" data-id="1dae0586" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-63b66f36 elementor-widget elementor-widget-heading" data-id="63b66f36" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h4 class="elementor-heading-title elementor-size-default">Navigation</h4>				</div>
+				</div>
+				<div class="elementor-element elementor-element-b4969d2 elementor-mobile-align-center elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="b4969d2" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<a href="/philosophie">
+
+											<span class="elementor-icon-list-text">Amasisa</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="/perou/">
+
+											<span class="elementor-icon-list-text">Projets</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="/creation-de-filieres/">
+
+											<span class="elementor-icon-list-text">Services</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="/amande/">
+
+											<span class="elementor-icon-list-text">Produits</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="/category/news/">
+
+											<span class="elementor-icon-list-text">News</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="/contact/">
+
+											<span class="elementor-icon-list-text">Contact</span>
+											</a>
+									</li>
+						</ul>
+						</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-75bccc56" data-id="75bccc56" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-17096ed elementor-widget elementor-widget-heading" data-id="17096ed" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h4 class="elementor-heading-title elementor-size-default">Derniers articles</h4>				</div>
+				</div>
+				<div class="elementor-element elementor-element-e4ab5ae elementor-widget elementor-widget-raven-posts" data-id="e4ab5ae" data-element_type="widget" data-e-type="widget" data-settings="{&quot;classic_columns&quot;:&quot;2&quot;,&quot;classic_columns_mobile&quot;:&quot;2&quot;,&quot;query_posts_per_page&quot;:4,&quot;_skin&quot;:&quot;classic&quot;,&quot;classic_layout&quot;:&quot;grid&quot;,&quot;classic_columns_tablet&quot;:&quot;2&quot;,&quot;query_offset&quot;:0}" data-widget_type="raven-posts.classic">
+				<div class="elementor-widget-container">
+							<div class="raven-posts raven-grid raven-grid-2 raven-grid-mobile-2 raven-grid-tablet-2" data-post-id="208" data-archive-query="" data-lang="fr">
+				<div class="raven-grid-item raven-post-item post-1291 post type-post status-publish format-standard has-post-thumbnail hentry category-news">
+			<div class="raven-post elementor-animation-grow">
+						<div class="raven-post-image-wrap">
+			<a class="raven-post-image raven-image-fit" href="https://www.amasisa.com/fr/amandera-une-filiere-francaise-damandes-bio/"><img width="1000" height="666" src="https://www.amasisa.com/wp-content/uploads/amandes.jpg" class="attachment-large size-large wp-image-1293" alt="" /> <span class="raven-post-image-overlay"></span></a>		</div>
+						<div class="raven-post-content">
+									</div>
+			</div>
+		</div>
+				<div class="raven-grid-item raven-post-item post-1287 post type-post status-publish format-standard has-post-thumbnail hentry category-news">
+			<div class="raven-post elementor-animation-grow">
+						<div class="raven-post-image-wrap">
+			<a class="raven-post-image raven-image-fit" href="https://www.amasisa.com/fr/la-permaentreprise/"><img width="1000" height="666" src="https://www.amasisa.com/wp-content/uploads/permaculture.jpg" class="attachment-large size-large wp-image-1288" alt="permaculture" /> <span class="raven-post-image-overlay"></span></a>		</div>
+						<div class="raven-post-content">
+									</div>
+			</div>
+		</div>
+				<div class="raven-grid-item raven-post-item post-1228 post type-post status-publish format-standard has-post-thumbnail hentry category-news">
+			<div class="raven-post elementor-animation-grow">
+						<div class="raven-post-image-wrap">
+			<a class="raven-post-image raven-image-fit" href="https://www.amasisa.com/fr/repenser-lagriculture-et-agir/"><img width="800" height="533" src="https://www.amasisa.com/wp-content/uploads/amande.jpg" class="attachment-large size-large wp-image-700" alt="Amandes" /> <span class="raven-post-image-overlay"></span></a>		</div>
+						<div class="raven-post-content">
+									</div>
+			</div>
+		</div>
+				<div class="raven-grid-item raven-post-item post-1238 post type-post status-publish format-standard has-post-thumbnail hentry category-news">
+			<div class="raven-post elementor-animation-grow">
+						<div class="raven-post-image-wrap">
+			<a class="raven-post-image raven-image-fit" href="https://www.amasisa.com/fr/amandera-leve-1me-aupres-de-partenaires-financiers-engages-pour-developper-ses-filieres-amandes-et-noisettes-bio-francaises/"><img width="600" height="800" src="https://www.amasisa.com/wp-content/uploads/20200311_120858.jpg" class="attachment-large size-large wp-image-696" alt="Amandiers Aix En Provence" /> <span class="raven-post-image-overlay"></span></a>		</div>
+						<div class="raven-post-content">
+									</div>
+			</div>
+		</div>
+				</div>
+						</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-2d7bf22d" data-id="2d7bf22d" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-45388e6c elementor-widget elementor-widget-heading" data-id="45388e6c" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h4 class="elementor-heading-title elementor-size-default">Restons connectés !</h4>				</div>
+				</div>
+				<div class="elementor-element elementor-element-15f6cb7c e-grid-align-left e-grid-align-mobile-center elementor-grid-tablet-2 e-grid-align-tablet-center elementor-shape-rounded elementor-grid-0 elementor-widget elementor-widget-social-icons" data-id="15f6cb7c" data-element_type="widget" data-e-type="widget" data-widget_type="social-icons.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-social-icons-wrapper elementor-grid" role="list">
+							<span class="elementor-grid-item" role="listitem">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-facebook-f elementor-animation-pulse-shrink elementor-repeater-item-a895c42" href="https://www.facebook.com/Forest-Finance-France-109550594134753" target="_blank">
+						<span class="elementor-screen-only">Facebook-f</span>
+						<i aria-hidden="true" class="fab fa-facebook-f"></i>					</a>
+				</span>
+							<span class="elementor-grid-item" role="listitem">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-twitter elementor-animation-pulse-shrink elementor-repeater-item-0280f14" href="https://twitter.com/AMASISAbyFFF" target="_blank">
+						<span class="elementor-screen-only">Twitter</span>
+						<i aria-hidden="true" class="fab fa-twitter"></i>					</a>
+				</span>
+							<span class="elementor-grid-item" role="listitem">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-instagram elementor-animation-pulse-shrink elementor-repeater-item-490d410" href="https://www.instagram.com/amasisafrance/" target="_blank">
+						<span class="elementor-screen-only">Instagram</span>
+						<i aria-hidden="true" class="fab fa-instagram"></i>					</a>
+				</span>
+							<span class="elementor-grid-item" role="listitem">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-linkedin elementor-animation-pulse-shrink elementor-repeater-item-af418e6" href="https://www.linkedin.com/company/54324384/" target="_blank">
+						<span class="elementor-screen-only">Linkedin</span>
+						<i aria-hidden="true" class="fab fa-linkedin"></i>					</a>
+				</span>
+					</div>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</footer>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-4785249 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="4785249" data-element_type="section" data-e-type="section" data-settings="{&quot;jet_parallax_layout_list&quot;:[{&quot;jet_parallax_layout_image&quot;:{&quot;url&quot;:&quot;&quot;,&quot;id&quot;:&quot;&quot;,&quot;size&quot;:&quot;&quot;},&quot;_id&quot;:&quot;18fa415&quot;,&quot;jet_parallax_layout_image_tablet&quot;:{&quot;url&quot;:&quot;&quot;,&quot;id&quot;:&quot;&quot;,&quot;size&quot;:&quot;&quot;},&quot;jet_parallax_layout_image_mobile&quot;:{&quot;url&quot;:&quot;&quot;,&quot;id&quot;:&quot;&quot;,&quot;size&quot;:&quot;&quot;},&quot;jet_parallax_layout_speed&quot;:{&quot;unit&quot;:&quot;%&quot;,&quot;size&quot;:50,&quot;sizes&quot;:[]},&quot;jet_parallax_layout_type&quot;:&quot;scroll&quot;,&quot;jet_parallax_layout_direction&quot;:&quot;1&quot;,&quot;jet_parallax_layout_fx_direction&quot;:null,&quot;jet_parallax_layout_z_index&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_x&quot;:50,&quot;jet_parallax_layout_bg_x_tablet&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_x_mobile&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_y&quot;:50,&quot;jet_parallax_layout_bg_y_tablet&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_y_mobile&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_size&quot;:&quot;auto&quot;,&quot;jet_parallax_layout_bg_size_tablet&quot;:&quot;&quot;,&quot;jet_parallax_layout_bg_size_mobile&quot;:&quot;&quot;,&quot;jet_parallax_layout_animation_prop&quot;:&quot;transform&quot;,&quot;jet_parallax_layout_on&quot;:[&quot;desktop&quot;,&quot;tablet&quot;]}]}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-674355f" data-id="674355f" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-999dd85 elementor-widget elementor-widget-text-editor" data-id="999dd85" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									© AMASISA 2021 &#8211; Tous droits réservés &#8211; Site Internet réalisé par <a href="https://www.devcom-guyane.fr/" target="_blank" rel="noopener">DEV.COM</a> &#8211; <a href="/mentions-legales/">Mentions légales</a> &#8211; <a href="/cookies/">Cookies</a>								</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div>
+		</footer><div class="jupiterx-corner-buttons" data-jupiterx-scroll="{&quot;offset&quot;:1000}"><button class="jupiterx-scroll-top jupiterx-icon-angle-up" data-jupiterx-scroll-target="0" aria-label="Scroll to top"></button></div></div><script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/fr/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/jupiterx/*","/fr/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+					<script type="text/x-template" id="mobile-menu-item-template"><li
+	:id="'jet-mobile-menu-item-'+itemDataObject.itemId"
+	:class="itemClasses"
+>
+	<div
+		class="jet-mobile-menu__item-inner"
+		tabindex="1"
+		:aria-label="itemDataObject.name"
+		v-on:click="itemSubHandler"
+		v-on:keyup.enter="itemSubHandler"
+	>
+		<a
+			:class="itemLinkClasses"
+			:href="itemDataObject.url"
+			:rel="itemDataObject.xfn"
+			:title="itemDataObject.attrTitle"
+			:target="itemDataObject.target"
+		>
+			<div class="jet-menu-item-wrapper">
+				<div
+					class="jet-menu-icon"
+					v-if="isIconVisible"
+					v-html="itemIconHtml"
+				></div>
+				<div class="jet-menu-name">
+					<span
+						class="jet-menu-label"
+						v-html="itemDataObject.name"
+					></span>
+					<small
+						class="jet-menu-desc"
+						v-if="isDescVisible"
+						v-html="itemDataObject.description"
+					></small>
+				</div>
+				<div
+					class="jet-menu-badge"
+					v-if="isBadgeVisible"
+				>
+					<div class="jet-menu-badge__inner" v-html="itemDataObject.badgeContent"></div>
+				</div>
+			</div>
+		</a>
+		<span
+			class="jet-dropdown-arrow"
+			v-if="isSub && !templateLoadStatus"
+			v-html="dropdownIconHtml"
+			v-on:click="markerSubHandler"
+		>
+		</span>
+		<div
+			class="jet-mobile-menu__template-loader"
+			v-if="templateLoadStatus"
+		>
+			<svg xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.0" width="24px" height="25px" viewBox="0 0 128 128" xml:space="preserve">
+				<g>
+					<linearGradient id="linear-gradient">
+						<stop offset="0%" :stop-color="loaderColor" stop-opacity="0"/>
+						<stop offset="100%" :stop-color="loaderColor" stop-opacity="1"/>
+					</linearGradient>
+				<path d="M63.85 0A63.85 63.85 0 1 1 0 63.85 63.85 63.85 0 0 1 63.85 0zm.65 19.5a44 44 0 1 1-44 44 44 44 0 0 1 44-44z" fill="url(#linear-gradient)" fill-rule="evenodd"/>
+				<animateTransform attributeName="transform" type="rotate" from="0 64 64" to="360 64 64" dur="1080ms" repeatCount="indefinite"></animateTransform>
+				</g>
+			</svg>
+		</div>
+	</div>
+
+	<transition name="menu-container-expand-animation">
+		<mobile-menu-list
+			v-if="isDropdownLayout && subDropdownVisible"
+			:depth="depth+1"
+			:children-object="itemDataObject.children"
+		></mobile-menu-list>
+	</transition>
+
+</li>
+					</script>					<script type="text/x-template" id="mobile-menu-list-template"><div
+	class="jet-mobile-menu__list"
+	role="navigation"
+>
+	<ul class="jet-mobile-menu__items">
+		<mobile-menu-item
+			v-for="(item, index) in childrenObject"
+			:key="item.id"
+			:item-data-object="item"
+			:depth="depth"
+		></mobile-menu-item>
+	</ul>
+</div>
+					</script>					<script type="text/x-template" id="mobile-menu-template"><div
+	:class="instanceClass"
+	v-on:keyup.esc="escapeKeyHandler"
+>
+	<div
+		class="jet-mobile-menu__toggle"
+		ref="toggle"
+		tabindex="1"
+		aria-label="Open/Close Menu"
+		v-on:click="menuToggle"
+		v-on:keyup.enter="menuToggle"
+	>
+		<div
+			class="jet-mobile-menu__template-loader"
+			v-if="toggleLoaderVisible"
+		>
+			<svg xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.0" width="24px" height="25px" viewBox="0 0 128 128" xml:space="preserve">
+				<g>
+					<linearGradient id="linear-gradient">
+						<stop offset="0%" :stop-color="loaderColor" stop-opacity="0"/>
+						<stop offset="100%" :stop-color="loaderColor" stop-opacity="1"/>
+					</linearGradient>
+				<path d="M63.85 0A63.85 63.85 0 1 1 0 63.85 63.85 63.85 0 0 1 63.85 0zm.65 19.5a44 44 0 1 1-44 44 44 44 0 0 1 44-44z" fill="url(#linear-gradient)" fill-rule="evenodd"/>
+				<animateTransform attributeName="transform" type="rotate" from="0 64 64" to="360 64 64" dur="1080ms" repeatCount="indefinite"></animateTransform>
+				</g>
+			</svg>
+		</div>
+
+		<div
+			class="jet-mobile-menu__toggle-icon"
+			v-if="!menuOpen && !toggleLoaderVisible"
+			v-html="toggleClosedIcon"
+		></div>
+		<div
+			class="jet-mobile-menu__toggle-icon"
+			v-if="menuOpen && !toggleLoaderVisible"
+			v-html="toggleOpenedIcon"
+		></div>
+		<span
+			class="jet-mobile-menu__toggle-text"
+			v-if="toggleText"
+			v-html="toggleText"
+		></span>
+
+	</div>
+
+	<transition name="cover-animation">
+		<div
+			class="jet-mobile-menu-cover"
+			v-if="menuContainerVisible && coverVisible"
+			v-on:click="closeMenu"
+		></div>
+	</transition>
+
+	<transition :name="showAnimation">
+		<div
+			class="jet-mobile-menu__container"
+			v-if="menuContainerVisible"
+		>
+			<div
+				class="jet-mobile-menu__container-inner"
+			>
+				<div
+					class="jet-mobile-menu__header-template"
+					v-if="headerTemplateVisible"
+				>
+					<div
+						class="jet-mobile-menu__header-template-content"
+						ref="header-template-content"
+						v-html="headerContent"
+					></div>
+				</div>
+
+				<div
+					class="jet-mobile-menu__controls"
+				>
+					<div
+						class="jet-mobile-menu__breadcrumbs"
+						v-if="isBreadcrumbs"
+					>
+						<div
+							class="jet-mobile-menu__breadcrumb"
+							v-for="(item, index) in breadcrumbsPathData"
+							:key="index"
+						>
+							<div
+								class="breadcrumb-label"
+								v-on:click="breadcrumbHandle(index+1)"
+								v-html="item"
+							></div>
+							<div
+								class="breadcrumb-divider"
+								v-html="breadcrumbIcon"
+								v-if="(breadcrumbIcon && index !== breadcrumbsPathData.length-1)"
+							></div>
+						</div>
+					</div>
+					<div
+						class="jet-mobile-menu__back"
+						ref="back"
+						tabindex="1"
+						aria-label="Close Menu"
+						v-if="!isBack && isClose"
+						v-html="closeIcon"
+						v-on:click="menuToggle"
+						v-on:keyup.enter="menuToggle"
+					></div>
+					<div
+						class="jet-mobile-menu__back"
+						ref="back"
+						tabindex="1"
+						aria-label="Back to Prev Items"
+						v-if="isBack"
+						v-html="backIcon"
+						v-on:click="goBack"
+						v-on:keyup.enter="goBack"
+					></div>
+				</div>
+
+				<div
+					class="jet-mobile-menu__before-template"
+					v-if="beforeTemplateVisible"
+				>
+					<div
+						class="jet-mobile-menu__before-template-content"
+						ref="before-template-content"
+						v-html="beforeContent"
+					></div>
+				</div>
+
+				<div
+					class="jet-mobile-menu__body"
+				>
+					<transition :name="animation">
+						<mobile-menu-list
+							v-if="!templateVisible"
+							:key="depth"
+							:depth="depth"
+							:children-object="itemsList"
+						></mobile-menu-list>
+						<div
+							class="jet-mobile-menu__template"
+							ref="template-content"
+							v-if="templateVisible"
+						>
+							<div
+								class="jet-mobile-menu__template-content"
+								v-html="itemTemplateContent"
+							></div>
+						</div>
+					</transition>
+				</div>
+
+				<div
+					class="jet-mobile-menu__after-template"
+					v-if="afterTemplateVisible"
+				>
+					<div
+						class="jet-mobile-menu__after-template-content"
+						ref="after-template-content"
+						v-html="afterContent"
+					></div>
+				</div>
+
+			</div>
+		</div>
+	</transition>
+</div>
+					</script>			<script type="rocketlazyloadscript">
+				( () => {
+					const lazyloadRunObserver = () => {
+						const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
+						const lazyloadBackgroundObserver = new IntersectionObserver( ( entries ) => {
+							entries.forEach( ( entry ) => {
+								if ( entry.isIntersecting ) {
+									let lazyloadBackground = entry.target;
+									if( lazyloadBackground ) {
+										lazyloadBackground.classList.add( 'e-lazyloaded' );
+									}
+									lazyloadBackgroundObserver.unobserve( entry.target );
+								}
+							});
+						}, { rootMargin: '200px 0px 200px 0px' } );
+						lazyloadBackgrounds.forEach( ( lazyloadBackground ) => {
+							lazyloadBackgroundObserver.observe( lazyloadBackground );
+						} );
+					};
+					const events = [
+						'DOMContentLoaded',
+						'elementor/lazyload/observe',
+					];
+					events.forEach( ( event ) => {
+						document.addEventListener( event, lazyloadRunObserver );
+					} );
+				} )();
+			</script>
+			<link rel='stylesheet' id='widget-icon-list-css' href='https://www.amasisa.com/wp-content/plugins/elementor/assets/css/widget-icon-list.min.css?ver=4.2.4' media='all' />
+<link rel='stylesheet' id='e-animation-pulse-shrink-css' href='https://www.amasisa.com/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-pulse-shrink.css?ver=4.2.4' media='all' />
+<link rel='stylesheet' id='widget-social-icons-css' href='https://www.amasisa.com/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=4.2.4' media='all' />
+<link rel='stylesheet' id='e-apple-webkit-css' href='https://www.amasisa.com/wp-content/plugins/elementor/assets/css/conditionals/apple-webkit.min.css?ver=4.2.4' media='all' />
+<link rel='stylesheet' id='dashicons-css' href='https://www.amasisa.com/wp-includes/css/dashicons.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='jet-elements-css' href='https://www.amasisa.com/wp-content/plugins/jet-elements/assets/css/jet-elements.css?ver=2.9.2' media='all' />
+<script type="rocketlazyloadscript" async data-wp-strategy="async" fetchpriority="low" id="comment-reply-js" data-cfasync="false" src="https://www.amasisa.com/wp-includes/js/comment-reply.js?ver=7.1.5"></script>
+<script type="rocketlazyloadscript" id="jupiterx-wc-quickview-js" src="https://www.amasisa.com/wp-content/plugins/jupiterx-core/includes/woocommerce/wc-quick-view.js?ver=4.60.0"></script>
+<script type="rocketlazyloadscript" id="underscore-js" src="https://www.amasisa.com/wp-includes/js/underscore.min.js?ver=1.13.8"></script>
+<script id="jupiterx-js-extra">
+var jupiterxOptions = {"smoothScroll":"0","videMedia":"0","quantityFieldSwitch":"undefined"};
+//# sourceURL=jupiterx-js-extra
+</script>
+<script type="rocketlazyloadscript" id="jupiterx-js" src="https://www.amasisa.com/wp-content/themes/jupiterx/lib/assets/dist/js/frontend.js?ver=4.60.0"></script>
+<script type="rocketlazyloadscript" id="jet-vue-js" src="https://www.amasisa.com/wp-content/plugins/jet-menu/assets/public/lib/vue/vue.js?ver=2.6.11"></script>
+<script id="jet-menu-public-scripts-js-extra">
+var jetMenuPublicSettings = {"version":"2.2.0","ajaxUrl":"https://www.amasisa.com/wp-admin/admin-ajax.php","isMobile":"false","getElementorTemplateApiUrl":"https://www.amasisa.com/fr/wp-json/jet-menu-api/v2/get-elementor-template-content","getBlocksTemplateApiUrl":"https://www.amasisa.com/fr/wp-json/jet-menu-api/v2/get-blocks-template-content","menuItemsApiUrl":"https://www.amasisa.com/fr/wp-json/jet-menu-api/v2/get-menu-items","restNonce":"0bd539e7f2","devMode":"false","wpmlLanguageCode":"fr","menuSettings":{"jetMenuRollUp":"true","jetMenuMouseleaveDelay":500,"jetMenuMegaWidthType":"container","jetMenuMegaWidthSelector":"","jetMenuMegaOpenSubType":"hover","jetMenuMegaAjax":"false"}};
+//# sourceURL=jet-menu-public-scripts-js-extra
+</script>
+<script type="rocketlazyloadscript" id="jet-menu-public-scripts-js" src="https://www.amasisa.com/wp-content/plugins/jet-menu/assets/public/js/legacy/jet-menu-public-scripts.js?ver=2.2.0"></script>
+<script type="rocketlazyloadscript" id="jet-menu-public-scripts-js-after">
+function CxCSSCollector(){"use strict";var t,e=window.CxCollectedCSS;void 0!==e&&((t=document.createElement("style")).setAttribute("title",e.title),t.setAttribute("type",e.type),t.textContent=e.css,document.head.appendChild(t))}CxCSSCollector();
+//# sourceURL=jet-menu-public-scripts-js-after
+</script>
+<script type="rocketlazyloadscript" id="elementor-webpack-runtime-js" src="https://www.amasisa.com/wp-content/plugins/elementor/assets/js/webpack.runtime.js?ver=4.2.4"></script>
+<script type="rocketlazyloadscript" id="elementor-frontend-modules-js" src="https://www.amasisa.com/wp-content/plugins/elementor/assets/js/frontend-modules.js?ver=4.2.4"></script>
+<script type="rocketlazyloadscript" id="jquery-ui-core-js-before">
+jQuery.uiBackCompat = true;
+//# sourceURL=jquery-ui-core-js-before
+</script>
+<script type="rocketlazyloadscript" id="jquery-ui-core-js" src="https://www.amasisa.com/wp-includes/js/jquery/ui/core.js?ver=1.14.2"></script>
+<script type="rocketlazyloadscript" id="elementor-frontend-js-before">
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":true},"i18n":{"shareOnFacebook":"Partager sur Facebook","shareOnX":"Share on X","pinIt":"L\u2019\u00e9pingler","download":"T\u00e9l\u00e9charger","downloadImage":"T\u00e9l\u00e9charger une image","fullscreen":"Plein \u00e9cran","zoom":"Zoom","share":"Partager","playVideo":"Lire la vid\u00e9o","previous":"Pr\u00e9c\u00e9dent","next":"Suivant","close":"Fermer","a11yCarouselPrevSlideMessage":"Diapositive pr\u00e9c\u00e9dente","a11yCarouselNextSlideMessage":"Diapositive suivante","a11yCarouselFirstSlideMessage":"Ceci est la premi\u00e8re diapositive","a11yCarouselLastSlideMessage":"Ceci est la derni\u00e8re diapositive","a11yCarouselPaginationBulletMessage":"Aller \u00e0 la diapositive"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Portrait mobile","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Paysage","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablette en mode portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablette en mode paysage","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Portable","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"\u00c9cran large","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"4.2.4","is_static":false,"experimentalFeatures":{"additional_custom_breakpoints":true,"e_panel_promotions":true,"global_classes_should_enforce_capabilities":true,"e_variables":true,"e_opt_in_v4_page":true,"e_components":true,"e_interactions":true,"e_widget_creation":true,"import-export-customization":true},"urls":{"assets":"https:\/\/www.amasisa.com\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/www.amasisa.com\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/www.amasisa.com\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"1291ccd083","atomicFormsSendForm":"092bc912f5"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description"},"post":{"id":824,"title":"Arbre%20fruitier%20%3A%20formes%20libres%20et%20formes%20jardin%C3%A9es%20-%20Amasisa","excerpt":"","featuredImage":"https:\/\/www.amasisa.com\/wp-content\/uploads\/image5.png"}};
+//# sourceURL=elementor-frontend-js-before
+</script>
+<script type="rocketlazyloadscript" id="elementor-frontend-js" src="https://www.amasisa.com/wp-content/plugins/elementor/assets/js/frontend.js?ver=4.2.4"></script>
+<script type="rocketlazyloadscript" id="jupiterx-core-raven-smartmenus-js" src="https://www.amasisa.com/wp-content/plugins/jupiterx-core/includes/extensions/raven/assets/lib/smartmenus/jquery.smartmenus.js?ver=1.1.0"></script>
+<script type="rocketlazyloadscript" id="jupiterx-core-raven-url-polyfill-js" src="https://www.amasisa.com/wp-content/plugins/jupiterx-core/includes/extensions/raven/assets/lib/url-polyfill/jupiterx-raven-url-polyfill.js?ver=1.1.7"></script>
+<script type="rocketlazyloadscript" id="imagesloaded-js" src="https://www.amasisa.com/wp-includes/js/imagesloaded.min.js?ver=5.0.0"></script>
+<script type="rocketlazyloadscript" id="jupiterx-core-raven-enquire-js" src="https://www.amasisa.com/wp-content/plugins/jupiterx-core/includes/extensions/raven/assets/lib/enquire/enquire.js?ver=2.1.2"></script>
+<script type="rocketlazyloadscript" id="jupiterx-core-raven-savvior-js" src="https://www.amasisa.com/wp-content/plugins/jupiterx-core/includes/extensions/raven/assets/lib/savvior/savvior.js?ver=0.6.0"></script>
+<script type="rocketlazyloadscript" id="jupiterx-core-raven-object-fit-js" src="https://www.amasisa.com/wp-content/plugins/jupiterx-core/includes/extensions/raven/assets/lib/object-fit/object-fit.js?ver=2.1.1"></script>
+<script type="rocketlazyloadscript" id="jet-tween-js-js" src="https://www.amasisa.com/wp-content/plugins/jet-elements/assets/js/lib/tweenjs/tweenjs.min.js?ver=2.0.2"></script>
+<script id="jet-elements-js-extra">
+var jetElements = {"ajaxUrl":"https://www.amasisa.com/wp-admin/admin-ajax.php","isMobile":"false","templateApiUrl":"https://www.amasisa.com/fr/wp-json/jet-elements-api/v1/elementor-template","devMode":"false","mapboxToken":"","messages":{"invalidMail":"Please specify a valid e-mail"}};
+//# sourceURL=jet-elements-js-extra
+</script>
+<script type="rocketlazyloadscript" id="jet-elements-js" src="https://www.amasisa.com/wp-content/plugins/jet-elements/assets/js/jet-elements.js?ver=2.9.2"></script>
+<script type="rocketlazyloadscript" id="jet-menu-elementor-widgets-scripts-js" src="https://www.amasisa.com/wp-content/plugins/jet-menu/includes/elementor/assets/public/js/legacy/widgets-scripts.js?ver=2.2.0"></script>
+<script id="wp-util-js-extra">
+var _wpUtilSettings = {"ajax":{"url":"/wp-admin/admin-ajax.php"}};
+//# sourceURL=wp-util-js-extra
+</script>
+<script type="rocketlazyloadscript" id="wp-util-js" src="https://www.amasisa.com/wp-includes/js/wp-util.js?ver=7.1.5"></script>
+<script id="jupiterx-core-raven-frontend-js-extra">
+var ravenFormsTranslations = {"validation":{"required":"Please fill in this field","invalidEmail":"The value is not a valid email address","invalidPhone":"The value should only consist numbers and phone characters (-, +, (), etc)","invalidNumber":"The value is not a valid number","invalidMaxValue":"Value must be less than or equal to MAX_VALUE","invalidMinValue":"Value must be greater than or equal to MIN_VALUE"},"itiValidation":{"invalidCountryCode":"Invalid country code","tooShort":"Phone number is too short","tooLong":"Phone number is too long","areaCodeMissing":"Area code is required.","invalidLength":"Phone number has an invalid length","invalidGeneral":"Invalid phone number","forceMinLength":"Phone number must be more than X digits","typeMismatch":["Phone number must be of type: Fixed Line","Phone number must be of type: Mobile","Phone number must be of type: Fixed Line or Mobile","Phone number must be of type: Toll Free","Phone number must be of type: Premium Rate","Phone number must be of type: Shared Cost","Phone number must be of type: VOIP","Phone number must be of type: Personal Number","Phone number must be of type: Pager","Phone number must be of type: UAN","Phone number must be of type: Voicemail"]}};
+var ravenTools = {"nonce":"cc824556e4","activeElements":["animated-gradient","alert","advanced-accordion","button","categories","code-highlight","countdown","counter","divider","flex-spacer","forms","global-widget","heading","icon","text-marquee","content-marquee","testimonial-marquee","image","image-accordion","image-comparison","image-gallery","instagram-feed","inline-svg","nav-menu","photo-album","photo-roller","posts","advanced-posts","post-content","post-comments","post-meta","post-navigation","products","search-form","shopping-cart","site-logo","tabs","video","video-playlist","breadcrumbs","add-to-cart","advanced-nav-menu","sticky-media-scroller","archive-title","author-box","animated-heading","archive-description","business-hours","call-to-action","cart","carousel","charts","content-switch","custom-css","flip-box","hotspot","lottie","loop-carousel","loop-filter","loop-grid","product-data-tabs","post-title","post-terms","preview-settings","product-reviews","media-gallery","product-additional-info","price-list","pricing-table","product-rating","product-gallery","product-meta","product-short-description","product-stock-status","product-price","progress-tracker","site-title","table-of-contents","timeline","slider","social-share","tooltip","product-title","role-manager","team-members","product-content","custom-attributes","woocommerce-breadcrumbs","woocommerce-settings","woocommerce-notices","motion_effects","wrapper-link","my-account","paypal","stripe","products-carousel","circle-progress"],"globalTypography":{"fontFamily":"","fontSize":{"size":"","unit":""},"lineHeight":{"size":"","unit":""},"color":""},"wc":{"wcAjaxAddToCart":"","disableAjaxToCartInArchive":true},"maxFileUploadSize":"134217728"};
+var lottie_defaultAnimationUrl = {"url":"https://www.amasisa.com/wp-content/plugins/jupiterx-core/includes/extensions/raven/assets/animations/default.json"};
+//# sourceURL=jupiterx-core-raven-frontend-js-extra
+</script>
+<script type="rocketlazyloadscript" id="jupiterx-core-raven-frontend-js" src="https://www.amasisa.com/wp-content/plugins/jupiterx-core/includes/extensions/raven/assets/js/frontend.js?ver=7.1.5"></script>
+<script type="rocketlazyloadscript" id="flatpickr-js" src="https://www.amasisa.com/wp-content/plugins/elementor/assets/lib/flatpickr/flatpickr.js?ver=4.6.13"></script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript">
+		(function() {
+			document.body.className = document.body.className.replace('no-js','js');
+		}());
+	</script>
+	
+		<!-- Cookie Compliance for WordPress (formerly Compliance by Hu-manity.co) plugin v3.1.8 https://cookie-compliance.co/ -->
+		<div id="cookie-notice" role="dialog" class="cookie-notice-hidden cookie-revoke-hidden cn-position-bottom" aria-label="Cookie Compliance" style="background-color: rgba(50,50,58,1);"><div class="cookie-notice-container" style="color: #fff"><span id="cn-notice-text" class="cn-text-container">Nous utilisons des cookies pour vous garantir la meilleure expérience sur notre site web.</span><span id="cn-notice-buttons" class="cn-buttons-container"><button id="cn-accept-cookie" data-cookie-set="accept" class="cn-set-cookie cn-button" aria-label="OK" style="background-color: #00a99d">OK</button><button id="cn-refuse-cookie" data-cookie-set="refuse" class="cn-set-cookie cn-button" aria-label="Non" style="background-color: #00a99d">Non</button><button data-link-url="https://www.amasisa.com/fr/cookies/" data-link-target="_blank" id="cn-more-info" class="cn-more-info cn-button" aria-label="Politique des cookies" style="background-color: #00a99d">Politique des cookies</button></span><button type="button" id="cn-close-notice" data-cookie-set="accept" class="cn-close-icon" aria-label="Non" tabindex="0"></button></div>
+			
+		</div>
+		<!-- / Cookie Compliance for WordPress plugin --><script>class RocketElementorAnimation{constructor(){this.deviceMode=document.createElement("span"),this.deviceMode.id="elementor-device-mode",this.deviceMode.setAttribute("class","elementor-screen-only"),document.body.appendChild(this.deviceMode)}_detectAnimations(){let t=getComputedStyle(this.deviceMode,":after").content.replace(/"/g,"");this.animationSettingKeys=this._listAnimationSettingsKeys(t),document.querySelectorAll(".elementor-invisible[data-settings]").forEach(t=>{const e=t.getBoundingClientRect();if(e.bottom>=0&&e.top<=window.innerHeight)try{this._animateElement(t)}catch(t){}})}_animateElement(t){const e=JSON.parse(t.dataset.settings),i=e._animation_delay||e.animation_delay||0,n=e[this.animationSettingKeys.find(t=>e[t])];if("none"===n)return void t.classList.remove("elementor-invisible");t.classList.remove(n),this.currentAnimation&&t.classList.remove(this.currentAnimation),this.currentAnimation=n;let s=setTimeout(()=>{t.classList.remove("elementor-invisible"),t.classList.add("animated",n),this._removeAnimationSettings(t,e)},i);window.addEventListener("rocket-startLoading",function(){clearTimeout(s)})}_listAnimationSettingsKeys(t="mobile"){const e=[""];switch(t){case"mobile":e.unshift("_mobile");case"tablet":e.unshift("_tablet");case"desktop":e.unshift("_desktop")}const i=[];return["animation","_animation"].forEach(t=>{e.forEach(e=>{i.push(t+e)})}),i}_removeAnimationSettings(t,e){this._listAnimationSettingsKeys().forEach(t=>delete e[t]),t.dataset.settings=JSON.stringify(e)}static run(){const t=new RocketElementorAnimation;requestAnimationFrame(t._detectAnimations.bind(t))}}document.addEventListener("DOMContentLoaded",RocketElementorAnimation.run);</script></body></html>
+<!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me - Debug: cached@1796206746 -->

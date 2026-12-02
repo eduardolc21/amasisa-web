@@ -1,0 +1,380 @@
+{
+  "_about": "Contenido de 'AMASISA Cartalogo_español.pdf'. ES = texto original (normalizado solo en saltos de línea, mayúsculas de título y erratas evidentes señaladas en conflictos.md). FR y EN = traducciones nuevas pendientes de validación por el cliente (ver traducciones-nuevas.md). 'p' = página del PDF.",
+  "cover": {
+    "p": 1,
+    "tagline": {
+      "es": "Un cacao nacido de la regeneración de los ecosistemas peruanos",
+      "fr": "Un cacao né de la régénération des écosystèmes péruviens",
+      "en": "A cacao born from the regeneration of Peruvian ecosystems"
+    },
+    "label": { "es": "Catálogo", "fr": "Catalogue", "en": "Catalogue" }
+  },
+  "origin": {
+    "p": 2,
+    "title": {
+      "es": "AMASISA, restaurar y valorar localmente",
+      "fr": "AMASISA, restaurer et valoriser localement",
+      "en": "AMASISA: restoring and adding value locally"
+    },
+    "paragraphs": [
+      {
+        "es": "La región San Martín, primera productora de cacao en Perú. Uno de los centros genéticos de cacaos nativos peruanos.",
+        "fr": "La région de San Martín, premier producteur de cacao du Pérou. L’un des centres génétiques des cacaos natifs péruviens.",
+        "en": "The San Martín region, Peru’s leading cacao producer. One of the genetic centres of Peru’s native cacaos."
+      },
+      {
+        "es": "Frontera entre la sierra y la selva, sus paisajes de montaña son ideales para el café y el cacao.",
+        "fr": "À la frontière entre les Andes et la forêt amazonienne, ses paysages de montagne sont idéaux pour le café et le cacao.",
+        "en": "On the border between the Andean highlands and the rainforest, its mountain landscapes are ideal for coffee and cacao."
+      },
+      {
+        "es": "La Provincia El Dorado saca su nombre de la riqueza de su fauna y flora, como diversos árboles de valor, con suelos ricos donde todo podría crecer.",
+        "fr": "La province d’El Dorado tire son nom de la richesse de sa faune et de sa flore, dont de nombreuses essences précieuses, sur des sols fertiles où tout pourrait pousser.",
+        "en": "El Dorado Province takes its name from the wealth of its fauna and flora, including many valuable tree species, on rich soils where anything could grow."
+      },
+      {
+        "es": "Nuestra región es una de las más deforestadas para la agricultura; en este contexto, trabajamos para restaurar los suelos, recuperar la biodiversidad y, con ello, aumentar la captura de carbono.",
+        "fr": "Notre région est l’une des plus déforestées au profit de l’agriculture ; dans ce contexte, nous travaillons à restaurer les sols, à faire revenir la biodiversité et, ce faisant, à accroître la séquestration du carbone.",
+        "en": "Ours is one of the regions most deforested for agriculture. In this context, we work to restore soils, bring back biodiversity and, in doing so, increase carbon capture."
+      },
+      {
+        "es": "Nuestros proyectos se desarrollan en la cuenca hidrográfica de la comunidad de Ishichihui y Agua Blanca y se basan en una dinámica paisajística alternativa a la que se observa en la región.",
+        "fr": "Nos projets se déploient dans le bassin versant de la communauté d’Ishichihui et d’Agua Blanca et reposent sur une dynamique paysagère alternative à celle observée dans la région.",
+        "en": "Our projects are located in the watershed of the Ishichihui and Agua Blanca community and are based on a landscape dynamic that offers an alternative to what is seen elsewhere in the region."
+      },
+      {
+        "es": "Hemos diseñado un sistema agroforestal que integra las singularidades locales. Se trata de asociar la producción de variedades de cacao fino y aromático a los puntos de anclaje de la biodiversidad existentes, a las funciones faunísticas y florísticas presentes en los corredores ecológicos, ríos y bosques. Se construye así una sucesión vegetal que conduzca, a largo plazo, a un espacio agroforestal diversificado y productivo, sobre un suelo que recupera progresivamente su fertilidad. Esas variedades son todas procedentes de genética endémica del norte de Perú, adaptadas perfectamente a este entorno.",
+        "fr": "Nous avons conçu un système agroforestier qui intègre les singularités locales. Il s’agit d’associer la production de variétés de cacao fin et aromatique aux points d’ancrage de biodiversité existants, aux fonctions faunistiques et floristiques présentes dans les corridors écologiques, les rivières et les forêts. On construit ainsi une succession végétale qui mènera, à terme, à un espace agroforestier diversifié et productif, sur un sol qui retrouve progressivement sa fertilité. Ces variétés sont toutes issues d’une génétique endémique du nord du Pérou, parfaitement adaptée à cet environnement.",
+        "en": "We have designed an agroforestry system that builds on the area’s local characteristics. The idea is to combine the production of fine, aromatic cacao varieties with the existing anchor points of biodiversity and with the wildlife and plant functions found in ecological corridors, rivers and forests. This creates a plant succession that will, over time, lead to a diverse and productive agroforestry landscape on soil that is gradually regaining its fertility. All of these varieties descend from genetics endemic to northern Peru and are perfectly adapted to this environment."
+      },
+      {
+        "es": "De este trabajo sale un cacao de excepción, seleccionado desde la cosecha para sacar el mejor perfil aromático de cada variedad. Con este grano, disponible para los chocolateros que quieren trabajar un producto con impacto, sacamos nuestra propia gama de chocolates y derivados, mostrando el potencial de nuestro cacao de especialidad.",
+        "fr": "De ce travail naît un cacao d’exception, sélectionné dès la récolte pour révéler le meilleur profil aromatique de chaque variété. Avec cette fève, disponible pour les chocolatiers qui souhaitent travailler un produit à impact, nous élaborons notre propre gamme de chocolats et de dérivés, qui démontre le potentiel de notre cacao de spécialité.",
+        "en": "The result is an exceptional cacao, selected from harvest onwards to bring out the best aromatic profile of each variety. These beans are available to chocolate makers who want to work with an impact-driven product, and we use them to craft our own range of chocolates and cacao products that showcase the potential of our specialty cacao."
+      }
+    ]
+  },
+  "cycle": {
+    "p": 2,
+    "title": {
+      "es": "Ciclo del sistema agroforestal",
+      "fr": "Le cycle du système agroforestier",
+      "en": "The agroforestry system cycle"
+    },
+    "_note": "El catálogo solo da los 6 rótulos del ciclo (sin texto explicativo por paso). No se inventan descripciones.",
+    "steps": [
+      { "id": "suelo", "es": "Restauración de suelo", "fr": "Restauration du sol", "en": "Soil restoration" },
+      { "id": "saf", "es": "Siembra del SAF", "fr": "Plantation du SAF (système agroforestier)", "en": "Planting the agroforestry system (AFS)" },
+      { "id": "coproductos", "es": "Aprovechamiento de los coproductos", "fr": "Valorisation des coproduits", "en": "Making use of co-products" },
+      { "id": "postcosecha", "es": "Postcosecha adaptada", "fr": "Post-récolte adaptée", "en": "Tailored post-harvest" },
+      { "id": "trazabilidad", "es": "Trazabilidad y análisis", "fr": "Traçabilité et analyses", "en": "Traceability and analysis" },
+      { "id": "impacto", "es": "Cacao con impacto y alta calidad", "fr": "Un cacao à impact et de haute qualité", "en": "High-quality, impact-driven cacao" }
+    ]
+  },
+  "products_intro": {
+    "p": 4,
+    "title": { "es": "Productos", "fr": "Produits", "en": "Products" },
+    "text": {
+      "es": "Todos los productos AMASISA están producidos a partir de nuestro grano fino de especialidad de origen de nuestra Finca en San José de Sisa (San Martín, Perú), un cacao de agroforestería que permite la regeneración de áreas degradadas y un impacto directo para las familias locales. Cada chocolate está elaborado a partir de una variedad de cacao diferente, que aporta un sabor específico.",
+      "fr": "Tous les produits AMASISA sont élaborés à partir de notre fève fine de spécialité, issue de notre domaine de San José de Sisa (San Martín, Pérou) : un cacao d’agroforesterie qui permet la régénération de zones dégradées et a un impact direct pour les familles locales. Chaque chocolat est élaboré à partir d’une variété de cacao différente, qui lui confère une saveur propre.",
+      "en": "All AMASISA products are made from our fine specialty beans grown on our farm in San José de Sisa (San Martín, Peru): an agroforestry cacao that regenerates degraded land and has a direct impact on local families. Each chocolate is made from a different cacao variety, which gives it its own distinctive flavour."
+    }
+  },
+  "ranges": [
+    {
+      "id": "armonia", "p": 4, "percent": "70 %",
+      "name": { "es": "Gama Armonía", "fr": "Gamme Armonía", "en": "Armonía range" },
+      "text": {
+        "es": "Una gama de placer a 70 %, donde se puede apreciar cada variedad de cacao, su aroma y sus características propias en cada uno de los chocolates. Un chocolate a disfrutar sin perder el gusto de conocer la diversidad de los cacaos de San Martín.",
+        "fr": "Une gamme plaisir à 70 %, où l’on apprécie chaque variété de cacao, son arôme et ses caractéristiques propres dans chacun des chocolats. Un chocolat à savourer tout en découvrant la diversité des cacaos de San Martín.",
+        "en": "An indulgent 70% range in which each chocolate lets you appreciate a single cacao variety, its aroma and its distinctive character. A chocolate to enjoy while discovering the diversity of San Martín’s cacaos."
+      },
+      "items": [
+        { "id": "armonia-tableta-45", "img": "armonia-tabletas-45gr.png", "weight": "45 g",
+          "name": { "es": "Tableta Gran Cru Armonía 45 gr", "fr": "Tablette Gran Cru Armonía 45 g", "en": "Gran Cru Armonía bar, 45 g" },
+          "text": { "es": "En presentación individual de Alegría, Bello Horizonte, Vista Alegre o La Florida", "fr": "En format individuel : Alegría, Bello Horizonte, Vista Alegre ou La Florida", "en": "Sold individually: Alegría, Bello Horizonte, Vista Alegre or La Florida" } },
+        { "id": "armonia-tableta-18", "img": "armonia-tabletas-18gr.png", "weight": "18 g",
+          "name": { "es": "Tableta Gran Cru Armonía 18 gr", "fr": "Tablette Gran Cru Armonía 18 g", "en": "Gran Cru Armonía bar, 18 g" },
+          "text": { "es": "En presentación individual de Alegría, Bello Horizonte, Vista Alegre o Capirona", "fr": "En format individuel : Alegría, Bello Horizonte, Vista Alegre ou Capirona", "en": "Sold individually: Alegría, Bello Horizonte, Vista Alegre or Capirona" } },
+        { "id": "armonia-coffret-libro-18", "img": "armonia-coffret-libro-18gr.png", "weight": "4 × 18 g",
+          "name": { "es": "Coffret Libro Armonía 18 gr", "fr": "Coffret Livre Armonía 18 g", "en": "Armonía Book gift box, 18 g" },
+          "text": { "es": "Las 4 variedades en un coffret simple y elegante, acompañado de su librete de información sobre los chocolates", "fr": "Les 4 variétés dans un coffret simple et élégant, accompagné de son livret de présentation des chocolats", "en": "All 4 varieties in a simple, elegant gift box, with a booklet about the chocolates" } },
+        { "id": "armonia-coffret-grancru-18", "img": "armonia-coffret-gran-cru-18gr.png", "weight": "4 × 18 g",
+          "name": { "es": "Coffret Gran Cru Armonía 18 gr", "fr": "Coffret Gran Cru Armonía 18 g", "en": "Armonía Gran Cru gift box, 18 g" },
+          "text": { "es": "Las 4 variedades en su coffret de joya, acompañado de su librete de información sobre los chocolates y su historia local", "fr": "Les 4 variétés dans leur coffret écrin, accompagné de son livret sur les chocolats et leur histoire locale", "en": "All 4 varieties in a jewel-box case, with a booklet about the chocolates and their local story" } }
+      ]
+    },
+    {
+      "id": "absoluto", "p": 5, "percent": "88 %",
+      "name": { "es": "Gama Absoluto", "fr": "Gamme Absoluto", "en": "Absoluto range" },
+      "text": {
+        "es": "Una gama de degustación a 88 %, donde se puede apreciar cada variedad de cacao, su aroma y sus características propias en cada uno de los chocolates. Como un vino Gran Cru, se siente el trabajo desde el campo hacia el producto, con cuidado de cada etapa para revelar sabores y carácter del grano.",
+        "fr": "Une gamme de dégustation à 88 %, où l’on apprécie chaque variété de cacao, son arôme et ses caractéristiques propres dans chacun des chocolats. Comme dans un grand cru de vin, on ressent le travail mené du champ jusqu’au produit, chaque étape étant soignée pour révéler les saveurs et le caractère de la fève.",
+        "en": "A 88% tasting range in which each chocolate lets you appreciate a single cacao variety, its aroma and its distinctive character. As with a Grand Cru wine, you can taste the work carried out from field to finished product, with every step handled carefully to reveal the flavours and character of the bean."
+      },
+      "items": [
+        { "id": "absoluto-tableta-18", "img": "absoluto-tabletas-18gr.png", "weight": "18 g",
+          "name": { "es": "Tableta Gran Cru Absoluto 18 gr", "fr": "Tablette Gran Cru Absoluto 18 g", "en": "Gran Cru Absoluto bar, 18 g" },
+          "text": { "es": "En presentación individual de Alegría, Bello Horizonte, Vista Alegre o Capirona", "fr": "En format individuel : Alegría, Bello Horizonte, Vista Alegre ou Capirona", "en": "Sold individually: Alegría, Bello Horizonte, Vista Alegre or Capirona" } },
+        { "id": "absoluto-tableta-30", "img": "absoluto-tabletas-30gr.png", "weight": "30 g",
+          "name": { "es": "Tableta Gran Cru Absoluto 30 gr", "fr": "Tablette Gran Cru Absoluto 30 g", "en": "Gran Cru Absoluto bar, 30 g" },
+          "text": { "es": "En presentación individual de Alegría, Bello Horizonte, Vista Alegre o Capirona", "fr": "En format individuel : Alegría, Bello Horizonte, Vista Alegre ou Capirona", "en": "Sold individually: Alegría, Bello Horizonte, Vista Alegre or Capirona" } },
+        { "id": "absoluto-coffret-libro-18", "img": "absoluto-coffret-libro-18gr.png", "weight": "4 × 18 g",
+          "name": { "es": "Coffret Libro Absoluto 18 gr", "fr": "Coffret Livre Absoluto 18 g", "en": "Absoluto Book gift box, 18 g" },
+          "text": { "es": "Las 4 variedades en un coffret simple y elegante, acompañado de su librete de información sobre los chocolates", "fr": "Les 4 variétés dans un coffret simple et élégant, accompagné de son livret de présentation des chocolats", "en": "All 4 varieties in a simple, elegant gift box, with a booklet about the chocolates" } },
+        { "id": "absoluto-coffret-chumbi-30", "img": "absoluto-coffret-chumbi-30gr.png", "weight": "4 × 30 g",
+          "name": { "es": "Coffret Chumbi Absoluto 30 gr", "fr": "Coffret Chumbi Absoluto 30 g", "en": "Absoluto Chumbi gift set, 30 g" },
+          "text": { "es": "Las 4 variedades empaquetadas con una pretina nativa, acompañado de su librete de información sobre los chocolates", "fr": "Les 4 variétés réunies par une ceinture tissée traditionnelle (chumbi), accompagnées de leur livret de présentation des chocolats", "en": "All 4 varieties tied with a traditional hand-woven belt (chumbi), with a booklet about the chocolates" } },
+        { "id": "absoluto-coffret-grancru-18", "img": "absoluto-coffret-gran-cru-18gr.png", "weight": "4 × 18 g",
+          "name": { "es": "Coffret Gran Cru Absoluto 18 gr", "fr": "Coffret Gran Cru Absoluto 18 g", "en": "Absoluto Gran Cru gift box, 18 g" },
+          "text": { "es": "Las 4 variedades en su coffret de joya, acompañado de su librete de información sobre los chocolates y su historia local", "fr": "Les 4 variétés dans leur coffret écrin, accompagné de son livret sur les chocolats et leur histoire locale", "en": "All 4 varieties in a jewel-box case, with a booklet about the chocolates and their local story" } }
+      ]
+    },
+    {
+      "id": "derivados", "p": 6,
+      "name": { "es": "Derivados finos", "fr": "Dérivés fins", "en": "Fine cacao products" },
+      "items": [
+        { "id": "manteca", "img": "derivado-manteca-cacao.png",
+          "name": { "es": "Manteca cacao fino", "fr": "Beurre de cacao fin", "en": "Fine cocoa butter" },
+          "text": { "es": "En presentación de bloque embolsado (diversas presentaciones)", "fr": "En bloc sous sachet (plusieurs formats)", "en": "Bagged block (several sizes)" } },
+        { "id": "polvo", "img": "derivado-polvo-cacao.png",
+          "name": { "es": "Polvo de cacao fino", "fr": "Poudre de cacao fine", "en": "Fine cocoa powder" },
+          "text": { "es": "En presentación de bolsa (diversas presentaciones)", "fr": "En sachet (plusieurs formats)", "en": "Bag (several sizes)" } },
+        { "id": "polvo-250", "img": "derivado-polvo-cacao.png", "weight": "250 g",
+          "name": { "es": "Polvo de cacao fino 250 gr", "fr": "Poudre de cacao fine 250 g", "en": "Fine cocoa powder, 250 g" },
+          "text": { "es": "En sachet individual doy pack sellado", "fr": "En sachet individuel doypack scellé", "en": "Individual sealed stand-up pouch (doypack)" } },
+        { "id": "cobertura", "img": null,
+          "name": { "es": "Cobertura de variedad 70 %, 88 % o 100 %", "fr": "Couverture de variété 70 %, 88 % ou 100 %", "en": "Single-variety couverture, 70%, 88% or 100%" },
+          "text": { "es": "En presentación de bloque (diversas presentaciones) según variedad Alegría, Bello Horizonte, Vista Alegre o Capirona", "fr": "En bloc (plusieurs formats), selon la variété : Alegría, Bello Horizonte, Vista Alegre ou Capirona", "en": "Block (several sizes), by variety: Alegría, Bello Horizonte, Vista Alegre or Capirona" } },
+        { "id": "nibs", "img": null,
+          "name": { "es": "Nibs de cacao", "fr": "Grué de cacao (nibs)", "en": "Cacao nibs" },
+          "text": { "es": "En presentación de bolsa (diversas presentaciones), variedad Alegría, Bello Horizonte, Vista Alegre o Capirona", "fr": "En sachet (plusieurs formats), variété Alegría, Bello Horizonte, Vista Alegre ou Capirona", "en": "Bag (several sizes), variety Alegría, Bello Horizonte, Vista Alegre or Capirona" } }
+      ]
+    }
+  ],
+  "varieties": {
+    "p": 9,
+    "title": { "es": "Variedades", "fr": "Variétés", "en": "Varieties" },
+    "items": [
+      { "id": "bello-horizonte", "genetics": "TSH565",
+        "name": "Bello Horizonte",
+        "text": {
+          "es": "Chocolate a base de solo TSH565, un descendiente de variedades nativas del norte de Perú y del criollo. Muy característica de la zona, su toque floral y sus notas de vino tinto hacen la diferencia.",
+          "fr": "Chocolat élaboré uniquement à partir de TSH565, descendant de variétés natives du nord du Pérou et du Criollo. Très caractéristique de la région, sa touche florale et ses notes de vin rouge font la différence.",
+          "en": "A chocolate made solely from TSH565, a descendant of native northern Peruvian varieties and of Criollo. Highly characteristic of the area, its floral touch and red-wine notes set it apart."
+        },
+        "awards": ["avpa-2025-gourmet"] },
+      { "id": "vista-alegre", "genetics": "Criollo + IMC67",
+        "name": "Vista Alegre",
+        "text": {
+          "es": "Elaborado con nativos de la región, llamados Criollos (“local”), con IMC67 (Iquitos Marañón Collection), un Forastero muy adaptado a la zona. Esa asociación se caracteriza por su complejidad y aromas a selva.",
+          "fr": "Élaboré à partir de cacaos natifs de la région, appelés Criollos (« locaux »), et d’IMC67 (Iquitos Marañón Collection), un Forastero très bien adapté à la zone. Cette association se distingue par sa complexité et ses arômes de forêt tropicale.",
+          "en": "Made from native cacaos of the region, known as Criollos (“local”), together with IMC67 (Iquitos Marañón Collection), a Forastero very well adapted to the area. This pairing stands out for its complexity and its rainforest aromas."
+        },
+        "awards": ["avpa-2025-silver"] },
+      { "id": "alegria", "genetics": "ICS95 + ICS1",
+        "name": "Alegría",
+        "text": {
+          "es": "Elaborado con las variedades hermanas ICS95 y ICS1. Su nombre viene de la sensación que nos deja este chocolate naturalmente cremoso, con sus sabores suaves y su dulzura que nos hace recordar las meriendas de nuestra infancia.",
+          "fr": "Élaboré à partir des variétés sœurs ICS95 et ICS1. Son nom vient de la sensation que laisse ce chocolat naturellement crémeux, aux saveurs douces, dont la gourmandise rappelle les goûters de l’enfance.",
+          "en": "Made from the sister varieties ICS95 and ICS1. Its name (“joy”) comes from the feeling this naturally creamy chocolate leaves behind: mellow flavours and a sweetness that recalls childhood afternoon snacks."
+        },
+        "awards": ["avpa-2025-gourmet", "iict-2025-bronze"] },
+      { "id": "capirona", "genetics": "CCN51",
+        "name": "Capirona",
+        "text": {
+          "es": "Da vida a un CCN51 que se desarrolla dentro de cacaos finos, aportando a su riqueza y aromas. Un chocolate complejo, intenso y sin defecto que permite conocer ese Forastero que tiene mucho para exprimir.",
+          "fr": "Donne vie à un CCN51 qui pousse au milieu de cacaos fins, lesquels enrichissent sa palette et ses arômes. Un chocolat complexe, intense et sans défaut, qui fait découvrir ce Forastero au potentiel encore largement inexploré.",
+          "en": "Brings to life a CCN51 grown among fine cacaos, which add to its richness and aromas. A complex, intense, flawless chocolate that reveals a Forastero with much more to give."
+        },
+        "awards": [] },
+      { "id": "la-florida", "genetics": null,
+        "name": "La Florida",
+        "text": { "es": null, "fr": null, "en": null },
+        "_note": "El catálogo nombra La Florida (Armonía 45 gr y ficha Armonía) pero NO da genética ni descripción sensorial. Pendiente del cliente.",
+        "awards": [] }
+    ]
+  },
+  "awards": {
+    "p": 9,
+    "title": { "es": "Premios", "fr": "Distinctions", "en": "Awards" },
+    "items": [
+      { "id": "avpa-2025-silver", "variety": "vista-alegre", "img": "medalla-avpa-plata.png",
+        "es": "Medalla de plata, AVPA 2025", "fr": "Médaille d’argent, AVPA 2025", "en": "Silver medal, AVPA 2025" },
+      { "id": "avpa-2025-gourmet", "variety": "bello-horizonte", "img": "medalla-avpa-gourmet.png",
+        "es": "Medalla Gourmet, AVPA 2025", "fr": "Médaille Gourmet, AVPA 2025", "en": "Gourmet medal, AVPA 2025" },
+      { "id": "avpa-2025-gourmet", "variety": "alegria", "img": "medalla-avpa-gourmet.png",
+        "es": "Medalla Gourmet, AVPA 2025", "fr": "Médaille Gourmet, AVPA 2025", "en": "Gourmet medal, AVPA 2025" },
+      { "id": "iict-2025-bronze", "variety": "alegria", "img": null,
+        "es": "Medalla Bronce, IICT Lima 2025", "fr": "Médaille de bronze, IICT Lima 2025", "en": "Bronze medal, IICT Lima 2025" }
+    ]
+  },
+  "chocolatiers": {
+    "p": 9,
+    "title": { "es": "Chocolateros aliados", "fr": "Chocolatiers partenaires", "en": "Partner chocolate makers" },
+    "formulation": { "es": "Formulación AMASISA", "fr": "Formulation AMASISA", "en": "AMASISA formulation" },
+    "items": [
+      { "range": "armonia", "name": "Abiseo Group Foods SAC", "address": "Prolongación Dario Alvares 114, Juanjuicillo, San Martin, Perú" },
+      { "range": "absoluto", "name": "Chocolatería Artesanal Amazónica SAC", "address": "Jr. Martínez de Compañón 1220, Tarapoto, San Martin, Perú" }
+    ]
+  },
+  "specs": {
+    "p": 7,
+    "title": { "es": "Fichas técnicas", "fr": "Fiches techniques", "en": "Technical data sheets" },
+    "labels": {
+      "description": { "es": "Descripción", "fr": "Description", "en": "Description" },
+      "hs": { "es": "Clasificación arancelaria", "fr": "Nomenclature douanière (SH)", "en": "HS tariff code" },
+      "use": { "es": "Uso", "fr": "Usage", "en": "Use" },
+      "packaging": { "es": "Empaque", "fr": "Conditionnement", "en": "Packaging" },
+      "shipping": { "es": "Envíos", "fr": "Expéditions", "en": "Shipping" },
+      "ingredients": { "es": "Ingredientes", "fr": "Ingrédients", "en": "Ingredients" },
+      "characteristics": { "es": "Características", "fr": "Caractéristiques", "en": "Characteristics" },
+      "origin": { "es": "Origen", "fr": "Origine", "en": "Origin" },
+      "altitude": { "es": "Altitud", "fr": "Altitude", "en": "Altitude" },
+      "biodiversity": { "es": "Biodiversidad", "fr": "Biodiversité", "en": "Biodiversity" },
+      "genetics": { "es": "Genética", "fr": "Génétique", "en": "Genetics" },
+      "process": { "es": "Proceso", "fr": "Procédé", "en": "Process" },
+      "quality": { "es": "Garantía de calidad trazable", "fr": "Garantie de qualité traçable", "en": "Traceable quality guarantee" },
+      "fat": { "es": "Grasa", "fr": "Matière grasse", "en": "Fat" },
+      "protein": { "es": "Proteína", "fr": "Protéines", "en": "Protein" },
+      "acidity_oleic": { "es": "Acidez (% de ácido oleico)", "fr": "Acidité (% d’acide oléique)", "en": "Acidity (% oleic acid)" },
+      "acidity_citric": { "es": "Acidez (% de ácido cítrico)", "fr": "Acidité (% d’acide citrique)", "en": "Acidity (% citric acid)" },
+      "ph": { "es": "pH", "fr": "pH", "en": "pH" },
+      "print": { "es": "Imprimir ficha", "fr": "Imprimer la fiche", "en": "Print sheet" }
+    },
+    "beans": {
+      "p": 8,
+      "title": { "es": "Granos de cacao seco", "fr": "Fèves de cacao séchées", "en": "Dried cacao beans" },
+      "description": {
+        "es": "Los granos de cacao finos y de aroma (Theobroma cacao) provienen de la región de San Martín, Provincia de El Dorado; comunidad Nativa de Ishichihui. Las plantaciones en producción se encuentran instaladas en los fundos de Capirona y Molino. Las especies de cacao cultivadas pertenecen a clones seleccionados. Los fundos están en agricultura de conservación y restauración, siguiendo criterios de calidad de cultivo y ambiental.",
+        "fr": "Les fèves de cacao fin et aromatique (Theobroma cacao) proviennent de la région de San Martín, province d’El Dorado, communauté native d’Ishichihui. Les plantations en production sont implantées sur les domaines de Capirona et de Molino. Les cacaoyers cultivés sont issus de clones sélectionnés. Les domaines sont conduits en agriculture de conservation et de restauration, selon des critères de qualité culturale et environnementale.",
+        "en": "These fine-flavour cacao beans (Theobroma cacao) come from the San Martín region, El Dorado Province, from the native community of Ishichihui. The producing plantations are located on the Capirona and Molino estates. The cacao grown comes from selected clones. The estates are farmed under conservation and restoration agriculture, following crop-quality and environmental criteria."
+      },
+      "facts": {
+        "origin": { "es": "100 % granos de cacao finos de El Dorado, San Martín, Perú.", "fr": "100 % fèves de cacao fin d’El Dorado, San Martín, Pérou.", "en": "100% fine cacao beans from El Dorado, San Martín, Peru." },
+        "altitude": { "es": "410 a 580 m s.n.m.", "fr": "410 à 580 m d’altitude", "en": "410 to 580 m above sea level" },
+        "biodiversity": { "es": "Forestales de interés comercial y ambiental, especias locales, plantas aromáticas y medicinales, frutas y verduras de consumo local (plátano, yuca, cocona, …).", "fr": "Essences forestières d’intérêt commercial et environnemental, épices locales, plantes aromatiques et médicinales, fruits et légumes de consommation locale (banane plantain, manioc, cocona…).", "en": "Timber species of commercial and environmental value, local spices, aromatic and medicinal plants, and locally eaten fruit and vegetables (plantain, cassava, cocona, etc.)." },
+        "genetics": { "es": "Todos los cacaos producidos vienen de ancestros locales del noreste de Perú, zona de San Martín. Son variedades adaptadas al contexto y con sabores reflejando la diversidad local.", "fr": "Tous les cacaos produits descendent d’ancêtres locaux du nord-est du Pérou, dans la zone de San Martín. Ce sont des variétés adaptées au contexte, dont les saveurs reflètent la diversité locale.", "en": "All the cacao we produce descends from local ancestors in north-eastern Peru, in the San Martín area. These varieties are adapted to their setting, with flavours that reflect local diversity." },
+        "process": { "es": "Grano sano y maduro seleccionado a la cosecha; fermentación de 5 a 7 días según la exigencia de la variedad, remoción cada 24 horas. Secado progresivo bajo techo ventilado.", "fr": "Fèves saines et mûres sélectionnées à la récolte ; fermentation de 5 à 7 jours selon les exigences de la variété, brassage toutes les 24 heures. Séchage progressif sous abri ventilé.", "en": "Healthy, ripe beans selected at harvest; fermentation for 5 to 7 days depending on the variety, turned every 24 hours. Gradual drying under a ventilated roof." },
+        "hs": "1801.00.19.00",
+        "use": { "es": "Para la fabricación de chocolates y derivados.", "fr": "Pour la fabrication de chocolats et de produits dérivés.", "en": "For making chocolate and cacao products." },
+        "packaging": { "es": "Sacos GrainPro (garantizando la seguridad y calidad) doblado de polipropileno o yute, peso neto de 30 kg.", "fr": "Sacs GrainPro (garantissant sécurité et qualité) doublés d’un sac en polypropylène ou en jute, poids net 30 kg.", "en": "GrainPro bags (ensuring safety and quality) inside polypropylene or jute sacks, net weight 30 kg." },
+        "shipping": { "es": "Vía terrestre empalletado, o marítima por contenedor consolidado o individual, según destino y cantidad.", "fr": "Par voie terrestre sur palette, ou par voie maritime en conteneur groupé ou complet, selon la destination et la quantité.", "en": "By road on pallets, or by sea in a shared (LCL) or full container, depending on destination and volume." }
+      },
+      "quality_text": {
+        "es": "Cada lote de cacao es 100 % trazable con codificación desde la recepción del cacao hasta el saco y fichas de seguimiento de proceso. El lote está validado por un análisis físico, de acuerdo con las normas técnicas específicas al grano de cacao (NTP-ISO 2291-2006; NTP-ISO 1114-2006; NTP-ISO 2451-2006). Además, un análisis sensorial permite calificar los perfiles de sabor y orientación en el mercado, basándonos en el protocolo internacional para el cacao fino, establecido por la ISCQF y Cacao of Excellence.",
+        "fr": "Chaque lot de cacao est 100 % traçable grâce à un codage depuis la réception du cacao jusqu’au sac, et à des fiches de suivi du procédé. Le lot est validé par une analyse physique conforme aux normes techniques propres à la fève de cacao (NTP-ISO 2291-2006 ; NTP-ISO 1114-2006 ; NTP-ISO 2451-2006). En complément, une analyse sensorielle permet de qualifier les profils aromatiques et leur positionnement sur le marché, selon le protocole international pour le cacao fin établi par l’ISCQF et Cacao of Excellence.",
+        "en": "Every cacao lot is 100% traceable, with coding from the moment the cacao is received through to the sack, plus process-tracking sheets. Each lot is validated by a physical analysis in line with the technical standards specific to cacao beans (NTP-ISO 2291-2006; NTP-ISO 1114-2006; NTP-ISO 2451-2006). A sensory analysis then qualifies the flavour profile and market positioning, based on the international fine-cacao protocol established by the ISCQF and Cacao of Excellence."
+      },
+      "quality_note": {
+        "es": "Nota: la calidad física no garantiza la calidad organoléptica del cacao. En AMASISA clasificamos el cacao por su perfil sensorial antes de su análisis físico. Cada variedad de cacao tiene sus especificidades.",
+        "fr": "Remarque : la qualité physique ne garantit pas la qualité organoleptique du cacao. Chez AMASISA, nous classons le cacao selon son profil sensoriel avant son analyse physique. Chaque variété de cacao a ses spécificités.",
+        "en": "Note: physical quality does not guarantee the organoleptic quality of cacao. At AMASISA we grade cacao by its sensory profile before its physical analysis. Each cacao variety has its own specific traits."
+      },
+      "quality_table": [
+        { "k": { "es": "Humedad", "fr": "Humidité", "en": "Moisture" }, "v": "6.5 – 7.5 %" },
+        { "k": { "es": "Peso mínimo por grano", "fr": "Poids minimal par fève", "en": "Minimum weight per bean" }, "v": "1 g" },
+        { "k": { "es": "Grado de fermentación", "fr": "Taux de fermentation", "en": "Degree of fermentation" }, "v": "> 80 %" },
+        { "k": { "es": "Granos violetas", "fr": "Fèves violettes", "en": "Purple beans" }, "v": "< 10 %" },
+        { "k": { "es": "Pizarroso", "fr": "Fèves ardoisées", "en": "Slaty beans" }, "v": "< 2 %" },
+        { "k": { "es": "Defectos", "fr": "Défauts", "en": "Defects" }, "v": "< 1 %" },
+        { "k": { "es": "Cadmio en grano entero", "fr": "Cadmium (fève entière)", "en": "Cadmium (whole bean)" }, "v": "< 0.5 ppm" },
+        { "k": { "es": "Grasa en grano", "fr": "Matière grasse de la fève", "en": "Bean fat content" }, "v": "50 – 52 %" },
+        { "k": { "es": "Acidez del grano (% de ácido oleico)", "fr": "Acidité de la fève (% d’acide oléique)", "en": "Bean acidity (% oleic acid)" }, "v": "1.15 – 1.35 %" }
+      ],
+      "grades": {
+        "title": { "es": "Gama de cacaos fino y de aroma", "fr": "Gamme de cacaos fins et aromatiques", "en": "Fine-flavour cacao range" },
+        "items": [
+          { "id": "elite", "name": { "es": "Cacao Élite", "fr": "Cacao Élite", "en": "Élite cacao" },
+            "text": { "es": "Para nuestro cacao de élite, producimos un cacao fino con un volumen relativamente grande. Para esto, combinamos 4 variedades seleccionadas. Tiene un perfil orientado a nuez, cítrico, floral con un toque de frutal.",
+                      "fr": "Pour notre cacao élite, nous produisons un cacao fin en volume relativement important. Pour cela, nous associons 4 variétés sélectionnées. Son profil est orienté fruits à coque, agrumes et floral, avec une touche fruitée.",
+                      "en": "For our Élite cacao, we produce a fine cacao in relatively large volumes by blending 4 selected varieties. Its profile leans towards nutty, citrus and floral notes, with a hint of fruit." } },
+          { "id": "grancru", "name": { "es": "Cacao Gran Cru", "fr": "Cacao Gran Cru", "en": "Gran Cru cacao" },
+            "text": { "es": "Para nuestro cacao Gran Cru, cada variedad está procesada de manera individual. Eso permite proponer una gama extensa de perfiles sin cambiar de origen, sino resaltando las especificidades de cada una. Así tendremos un cacao que expresará de forma única el terruño de San Martín.",
+                      "fr": "Pour notre cacao Gran Cru, chaque variété est traitée individuellement. Cela permet de proposer une large palette de profils sans changer d’origine, en faisant ressortir les spécificités de chacune. Nous obtenons ainsi un cacao qui exprime de façon unique le terroir de San Martín.",
+                      "en": "For our Gran Cru cacao, each variety is processed separately. This lets us offer a wide range of profiles from a single origin, bringing out the specific character of each one. The result is a cacao that expresses the San Martín terroir in a unique way." } }
+        ]
+      }
+    },
+    "chocolate": {
+      "p": 9,
+      "title": { "es": "Chocolate Gran Cru AMASISA", "fr": "Chocolat Gran Cru AMASISA", "en": "AMASISA Gran Cru chocolate" },
+      "description": {
+        "es": "Los chocolates están formulados a base de la mejor combinación de cacaos finos producidos en nuestros fundos de la región de San Martín, Provincia de El Dorado, comunidad Nativa de Ishichihui. Esa gama permite descubrir los diferentes sabores que traen cada variedad de cacao.",
+        "fr": "Les chocolats sont formulés à partir de la meilleure combinaison de cacaos fins produits sur nos domaines de la région de San Martín, province d’El Dorado, communauté native d’Ishichihui. Cette gamme permet de découvrir les différentes saveurs qu’apporte chaque variété de cacao.",
+        "en": "Our chocolates are formulated from the best combination of fine cacaos grown on our estates in the San Martín region, El Dorado Province, in the native community of Ishichihui. The range lets you discover the different flavours each cacao variety brings."
+      },
+      "hs": "1806.20.90.00",
+      "use": { "es": "Producto de consumo humano con registro sanitario.", "fr": "Produit destiné à la consommation humaine, avec enregistrement sanitaire.", "en": "Product for human consumption, with sanitary registration." },
+      "packaging": { "es": "Bolsa bilaminada para chocolate, caja de cartón alimenticio. Venta en forma individual o coffret.", "fr": "Sachet bilaminé pour chocolat, étui en carton alimentaire. Vente à l’unité ou en coffret.", "en": "Two-layer laminated chocolate wrapper, food-grade cardboard box. Sold individually or in gift boxes." },
+      "quality_text": { "es": "Los chocolates se producen a partir de los lotes de cacao que representan el perfil de las variedades de cacao usadas, para una experiencia única en cada tableta.", "fr": "Les chocolats sont élaborés à partir des lots de cacao représentatifs du profil des variétés utilisées, pour une expérience unique à chaque tablette.", "en": "The chocolates are made from cacao lots that represent the profile of the varieties used, for a unique experience with every bar." },
+      "ranges": [
+        { "id": "armonia", "title": { "es": "Chocolate Gran Cru Armonía", "fr": "Chocolat Gran Cru Armonía", "en": "Gran Cru Armonía chocolate" },
+          "lines": [
+            { "es": "Chocolate a 70 %, en tabletas de 18 gr y 45 gr. Declinación: Alegría, Bello Horizonte, Vista Alegre, Capirona o La Florida.", "fr": "Chocolat à 70 %, en tablettes de 18 g et 45 g. Déclinaisons : Alegría, Bello Horizonte, Vista Alegre, Capirona ou La Florida.", "en": "70% chocolate, in 18 g and 45 g bars. Available in: Alegría, Bello Horizonte, Vista Alegre, Capirona or La Florida." },
+            { "es": "Uso de manteca propia de AMASISA y azúcar blanco.", "fr": "Avec le beurre de cacao propre à AMASISA et du sucre blanc.", "en": "Made with AMASISA’s own cocoa butter and white sugar." } ],
+          "chocolatier": "Abiseo Group Foods SAC" },
+        { "id": "absoluto", "title": { "es": "Chocolate Gran Cru Absoluto", "fr": "Chocolat Gran Cru Absoluto", "en": "Gran Cru Absoluto chocolate" },
+          "lines": [
+            { "es": "Una gama a 88 %, en tabletas de 18 gr y 30 gr.", "fr": "Une gamme à 88 %, en tablettes de 18 g et 30 g.", "en": "An 88% range, in 18 g and 30 g bars." },
+            { "es": "Uso de azúcar blanco.", "fr": "Avec du sucre blanc.", "en": "Made with white sugar." },
+            { "es": "Declinación de variedad: Alegría, Bello Horizonte, Vista Alegre o Capirona.", "fr": "Déclinaisons par variété : Alegría, Bello Horizonte, Vista Alegre ou Capirona.", "en": "Available by variety: Alegría, Bello Horizonte, Vista Alegre or Capirona." } ],
+          "chocolatier": "Chocolatería Artesanal Amazónica SAC" }
+      ]
+    },
+    "derivatives": {
+      "p": 10,
+      "title": { "es": "Productos del cacao AMASISA", "fr": "Produits du cacao AMASISA", "en": "AMASISA cacao products" },
+      "description": {
+        "es": "Nuestros productos de cacao se elaboran a partir de nuestros granos de cacao de alta calidad, cultivados en nuestras plantaciones de la región de San Martín, en la provincia de El Dorado. Nuestro objetivo es aprovechar al máximo el 100 % de las propiedades del cacao, en consonancia con nuestra visión de la sostenibilidad vinculada a la calidad.",
+        "fr": "Nos produits de cacao sont élaborés à partir de nos fèves de haute qualité, cultivées dans nos plantations de la région de San Martín, province d’El Dorado. Notre objectif est de valoriser au maximum 100 % des propriétés du cacao, conformément à notre vision d’une durabilité indissociable de la qualité.",
+        "en": "Our cacao products are made from our high-quality beans, grown on our plantations in the San Martín region, El Dorado Province. Our aim is to make the most of 100% of the cacao’s properties, in line with our view that sustainability and quality go hand in hand."
+      },
+      "items": [
+        { "id": "manteca", "name": { "es": "Manteca de cacao", "fr": "Beurre de cacao", "en": "Cocoa butter" }, "hs": "1804.00.11.00",
+          "use": { "es": "Producto destinado a uso culinario y procesos vinculados con la industria chocolatera.", "fr": "Produit destiné à un usage culinaire et aux procédés de l’industrie chocolatière.", "en": "For culinary use and chocolate-industry processing." },
+          "packaging": { "es": "Bolsa de polipropileno de grado alimenticio.", "fr": "Sachet en polypropylène de qualité alimentaire.", "en": "Food-grade polypropylene bag." },
+          "ingredients": { "es": "Nibs de cacao AMASISA prensado en frío.", "fr": "Grué de cacao AMASISA pressé à froid.", "en": "Cold-pressed AMASISA cacao nibs." },
+          "chars": [ { "k": "acidity_oleic", "v": "1 – 1.66 %" }, { "k": "ph", "v": "4.84" } ] },
+        { "id": "polvo", "name": { "es": "Polvo de cacao", "fr": "Poudre de cacao", "en": "Cocoa powder" }, "hs": "1805.00.00.00",
+          "use": { "es": "Producto a destino de consumo directo, gastronómico y transformación vinculada a la industria chocolatera.", "fr": "Produit destiné à la consommation directe, à la gastronomie et à la transformation chocolatière.", "en": "For direct consumption, gastronomy and chocolate-industry processing." },
+          "packaging": { "es": "Bolsa de polipropileno alimenticio o bolsa doy-pack, según tamaño de presentación.", "fr": "Sachet en polypropylène alimentaire ou sachet doypack, selon le format.", "en": "Food-grade polypropylene bag or stand-up pouch (doypack), depending on size." },
+          "ingredients": { "es": "Nibs de cacao AMASISA prensado en frío.", "fr": "Grué de cacao AMASISA pressé à froid.", "en": "Cold-pressed AMASISA cacao nibs." },
+          "chars": [ { "k": "fat", "v": "24.2 %" }, { "k": "protein", "v": "21 %" }, { "k": "acidity_citric", "v": "2.01 %" }, { "k": "ph", "v": "5.47" } ] },
+        { "id": "pasta", "name": { "es": "Pasta de cacao", "fr": "Pâte de cacao", "en": "Cocoa mass" }, "hs": "1803.10.00",
+          "use": { "es": "Producto a destino gastronómico y transformación vinculada a la industria chocolatera.", "fr": "Produit destiné à la gastronomie et à la transformation chocolatière.", "en": "For gastronomy and chocolate-industry processing." },
+          "packaging": { "es": "Bolsa de polipropileno alimenticio.", "fr": "Sachet en polypropylène alimentaire.", "en": "Food-grade polypropylene bag." },
+          "ingredients": { "es": "Licor 100 % cacao AMASISA.", "fr": "Liqueur (masse) 100 % cacao AMASISA.", "en": "100% AMASISA cocoa liquor." },
+          "chars": [ { "k": "fat", "v": "50 – 52 %" }, { "k": "protein", "v": "11.9 %" }, { "k": "acidity_citric", "v": "1.42 %" }, { "k": "ph", "v": "5.13" } ] },
+        { "id": "cobertura", "name": { "es": "Cobertura de chocolate", "fr": "Couverture de chocolat", "en": "Chocolate couverture" }, "hs": "1806.32.00",
+          "use": { "es": "Producto a destino gastronómico y transformación vinculada a la industria chocolatera.", "fr": "Produit destiné à la gastronomie et à la transformation chocolatière.", "en": "For gastronomy and chocolate-industry processing." },
+          "packaging": { "es": "Bolsa de polipropileno alimenticio.", "fr": "Sachet en polypropylène alimentaire.", "en": "Food-grade polypropylene bag." },
+          "ingredients": { "es": "Licor de cacao AMASISA, manteca AMASISA, azúcar blanco.", "fr": "Liqueur de cacao AMASISA, beurre de cacao AMASISA, sucre blanc.", "en": "AMASISA cocoa liquor, AMASISA cocoa butter, white sugar." },
+          "chars": [ { "k": "fat", "v": "40 %" }, { "k": "protein", "v": "8 %" }, { "k": "acidity_citric", "v": "1.05 %" }, { "k": "ph", "v": "5.04" } ] },
+        { "id": "nibs", "name": { "es": "Nibs de cacao", "fr": "Grué de cacao (nibs)", "en": "Cacao nibs" }, "hs": "1801.00.20.00",
+          "use": { "es": "Producto a destino gastronómico y transformación vinculada a la industria chocolatera.", "fr": "Produit destiné à la gastronomie et à la transformation chocolatière.", "en": "For gastronomy and chocolate-industry processing." },
+          "packaging": { "es": "Bolsa de polipropileno alimenticio.", "fr": "Sachet en polypropylène alimentaire.", "en": "Food-grade polypropylene bag." },
+          "ingredients": { "es": "Puro nibs de cacao AMASISA tostado (o sin tostar, a la demanda), variedad según requerimiento de perfil.", "fr": "Grué de cacao AMASISA pur, torréfié (ou non torréfié, sur demande), variété selon le profil souhaité.", "en": "Pure AMASISA cacao nibs, roasted (or unroasted on request), variety according to the required profile." },
+          "chars": [] }
+      ]
+    }
+  },
+  "contact": {
+    "p": 11,
+    "title": { "es": "Contacto", "fr": "Contact", "en": "Contact" },
+    "_note": "Copiado EXACTAMENTE del PDF (p. 11). No traducir nombres, direcciones, RUC, correos ni teléfonos.",
+    "peru": {
+      "name": "AMASISA PERU SAC",
+      "ruc": "RUC 20605412913",
+      "address": "Jiron Manuela Morey, 535, Tarapoto, San Martin, Peru",
+      "email": "gerencia.peru@amasisa.com",
+      "phones": ["+51 942 992 000", "+51 987 245 123"]
+    },
+    "france": {
+      "name": "AMASISA FRANCE",
+      "address": "37 Boulevard Aristide Briand, 13100 Aix-en-Provence, France",
+      "email": "frederic.lagacherie@amasisa.com",
+      "phones": ["+33 6 88 10 79 98"]
+    }
+  }
+}

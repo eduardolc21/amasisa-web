@@ -1,0 +1,404 @@
+{
+ "e5998f209b1b08fd1647336e187f9337": {
+  "file": "raw/p01-x7-1221x1536.jpeg",
+  "pages": [
+   1,
+   11
+  ],
+  "w": 1221,
+  "h": 1536,
+  "smask": 8
+ },
+ "2af3806e90f676bb67a4aa0def4c27fc": {
+  "file": "raw/p01-x13-2x2.png",
+  "pages": [
+   1
+  ],
+  "w": 2,
+  "h": 2,
+  "smask": 14
+ },
+ "008df9f39870ea6025bafd1f770955e1": {
+  "file": "raw/p02-x32-2x2.png",
+  "pages": [
+   2,
+   8,
+   9,
+   10
+  ],
+  "w": 2,
+  "h": 2,
+  "smask": 33
+ },
+ "55367b581da6c0d2411c6365e1d82b43": {
+  "file": "raw/p02-x34-2x2.png",
+  "pages": [
+   2,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11
+  ],
+  "w": 2,
+  "h": 2,
+  "smask": 35
+ },
+ "87f4d11ea0d2b65c9fd2a59e35c326c3": {
+  "file": "raw/p02-x106-195x272.jpeg",
+  "pages": [
+   2
+  ],
+  "w": 195,
+  "h": 272,
+  "smask": 107
+ },
+ "393a812108b338375b8c2775f58e2851": {
+  "file": "raw/p02-x108-194x268.png",
+  "pages": [
+   2
+  ],
+  "w": 194,
+  "h": 268,
+  "smask": 109
+ },
+ "7636c97d76e71481d924390f4ae10df4": {
+  "file": "raw/p02-x110-1536x585.jpeg",
+  "pages": [
+   2
+  ],
+  "w": 1536,
+  "h": 585,
+  "smask": 111
+ },
+ "c333b5b1e59d020b1f3da2434b6903b5": {
+  "file": "raw/p02-x112-242x112.png",
+  "pages": [
+   2
+  ],
+  "w": 242,
+  "h": 112,
+  "smask": 113
+ },
+ "050ce86694faa27a00b160489fcf9a79": {
+  "file": "raw/p02-x114-2x2.png",
+  "pages": [
+   2,
+   8,
+   9,
+   10
+  ],
+  "w": 2,
+  "h": 2,
+  "smask": 115
+ },
+ "19dd9637519db3c645edb4022a0d3416": {
+  "file": "raw/p02-x118-209x79.png",
+  "pages": [
+   2
+  ],
+  "w": 209,
+  "h": 79,
+  "smask": 119
+ },
+ "29b6da17aebf71cd9c022b0094c51d9e": {
+  "file": "raw/p02-x122-315x112.png",
+  "pages": [
+   2
+  ],
+  "w": 315,
+  "h": 112,
+  "smask": 123
+ },
+ "7fa04234ed51768f31a944162013ce22": {
+  "file": "raw/p02-x128-247x112.png",
+  "pages": [
+   2
+  ],
+  "w": 247,
+  "h": 112,
+  "smask": 129
+ },
+ "2d5af5a0d2ed1c1d64c60752d6e9027d": {
+  "file": "raw/p02-x134-234x112.png",
+  "pages": [
+   2
+  ],
+  "w": 234,
+  "h": 112,
+  "smask": 135
+ },
+ "25969acfb5c12c65faa8193296daa12a": {
+  "file": "raw/p02-x140-282x146.png",
+  "pages": [
+   2
+  ],
+  "w": 282,
+  "h": 146,
+  "smask": 141
+ },
+ "bafa1f3469d719d87b41936a572e7647": {
+  "file": "raw/p03-x148-2x2.png",
+  "pages": [
+   3,
+   7
+  ],
+  "w": 2,
+  "h": 2,
+  "smask": 149
+ },
+ "aa21d6f3837d2e81bc506e75e812d690": {
+  "file": "raw/p03-x150-72x447.png",
+  "pages": [
+   3,
+   7
+  ],
+  "w": 72,
+  "h": 447,
+  "smask": 151
+ },
+ "485ebbb6df8c4808a99135cf94d4632a": {
+  "file": "raw/p04-x170-2x2.png",
+  "pages": [
+   4,
+   5,
+   6,
+   11
+  ],
+  "w": 2,
+  "h": 2,
+  "smask": 171
+ },
+ "ae6488e967c51dd971dd9bb1c2d68cec": {
+  "file": "raw/p04-x180-2x2.png",
+  "pages": [
+   4,
+   5,
+   6,
+   8,
+   9,
+   10
+  ],
+  "w": 2,
+  "h": 2,
+  "smask": 181
+ },
+ "92d50dcd242f34c92796ac35645242fb": {
+  "file": "raw/p04-x206-214x375.jpeg",
+  "pages": [
+   4
+  ],
+  "w": 214,
+  "h": 375,
+  "smask": 207
+ },
+ "71d88be9e6f6362f7c120c89b4e755b8": {
+  "file": "raw/p04-x208-306x188.jpeg",
+  "pages": [
+   4
+  ],
+  "w": 306,
+  "h": 188,
+  "smask": 209
+ },
+ "8db7884257604d71ad5aa61b47a0e865": {
+  "file": "raw/p04-x210-139x186.jpeg",
+  "pages": [
+   4
+  ],
+  "w": 139,
+  "h": 186,
+  "smask": 211
+ },
+ "c33a56dde81b073d5254834c89ac81e7": {
+  "file": "raw/p04-x212-383x251.jpeg",
+  "pages": [
+   4
+  ],
+  "w": 383,
+  "h": 251,
+  "smask": 213
+ },
+ "fc6f00c16fa3b3979281fd049aa7346e": {
+  "file": "raw/p05-x262-353x183.jpeg",
+  "pages": [
+   5
+  ],
+  "w": 353,
+  "h": 183,
+  "smask": 263
+ },
+ "7005abe619b0ac30f377253934c66f5f": {
+  "file": "raw/p05-x264-269x171.jpeg",
+  "pages": [
+   5
+  ],
+  "w": 269,
+  "h": 171,
+  "smask": 265
+ },
+ "a72c3feef87d3f2634f05bf24ccd4253": {
+  "file": "raw/p05-x266-143x158.png",
+  "pages": [
+   5
+  ],
+  "w": 143,
+  "h": 158,
+  "smask": 267
+ },
+ "98e17dc908f254290d2dde5b6ccb6a2e": {
+  "file": "raw/p05-x268-410x175.jpeg",
+  "pages": [
+   5
+  ],
+  "w": 410,
+  "h": 175,
+  "smask": 269
+ },
+ "cb7217ebcc69affa79da61a38b0dbca2": {
+  "file": "raw/p05-x270-236x263.jpeg",
+  "pages": [
+   5
+  ],
+  "w": 236,
+  "h": 263,
+  "smask": 271
+ },
+ "af4e4044650cd52c5de4e9d9df1ec931": {
+  "file": "raw/p06-x314-152x140.png",
+  "pages": [
+   6
+  ],
+  "w": 152,
+  "h": 140,
+  "smask": 315
+ },
+ "9236b9f3bd3e1e4315786cfbf2bff220": {
+  "file": "raw/p06-x316-268x243.jpeg",
+  "pages": [
+   6
+  ],
+  "w": 268,
+  "h": 243,
+  "smask": 317
+ },
+ "7b814328ea7024d37081f11083494343": {
+  "file": "raw/p08-x595-257x181.png",
+  "pages": [
+   8
+  ],
+  "w": 257,
+  "h": 181,
+  "smask": 596
+ },
+ "c4155700246363170ade336807195188": {
+  "file": "raw/p08-x597-495x311.jpeg",
+  "pages": [
+   8
+  ],
+  "w": 495,
+  "h": 311,
+  "smask": 598
+ },
+ "946df5400fc87ea3e00aa0ad3d1c0fe9": {
+  "file": "raw/p09-x687-2x2.png",
+  "pages": [
+   9
+  ],
+  "w": 2,
+  "h": 2,
+  "smask": 688
+ },
+ "70ec2f8e93a51689058282d687459c70": {
+  "file": "raw/p09-x727-70x127.png",
+  "pages": [
+   9
+  ],
+  "w": 70,
+  "h": 127,
+  "smask": 728
+ },
+ "e97d32894c366abe9bfad8e8d8fef5d1": {
+  "file": "raw/p09-x729-125x132.png",
+  "pages": [
+   9
+  ],
+  "w": 125,
+  "h": 132,
+  "smask": 730
+ },
+ "61058a8aca024d06ed68deab9d7e59aa": {
+  "file": "raw/p09-x731-110x128.png",
+  "pages": [
+   9
+  ],
+  "w": 110,
+  "h": 128,
+  "smask": 732
+ },
+ "f201b5ed1fee81c57e7f678962d018b5": {
+  "file": "raw/p09-x733-74x131.png",
+  "pages": [
+   9
+  ],
+  "w": 74,
+  "h": 131,
+  "smask": 734
+ },
+ "8d11b5fd69fdf9e5f0e5825a11f2a203": {
+  "file": "raw/p09-x735-139x126.png",
+  "pages": [
+   9
+  ],
+  "w": 139,
+  "h": 126,
+  "smask": 736
+ },
+ "e5100b4a2e9b81b8aa3fc064ec854390": {
+  "file": "raw/p09-x737-66x76.png",
+  "pages": [
+   9
+  ],
+  "w": 66,
+  "h": 76,
+  "smask": 738
+ },
+ "3fabb067efa8b1a4933963d18fe04cec": {
+  "file": "raw/p09-x739-104x103.jpeg",
+  "pages": [
+   9
+  ],
+  "w": 104,
+  "h": 103,
+  "smask": 740
+ },
+ "72d7db59e6250183f30eaefbcc594c96": {
+  "file": "raw/p09-x743-104x102.jpeg",
+  "pages": [
+   9
+  ],
+  "w": 104,
+  "h": 102,
+  "smask": 744
+ },
+ "d430441a1f173a8cf2f55c9dfc51197c": {
+  "file": "raw/p11-x933-31x33.png",
+  "pages": [
+   11
+  ],
+  "w": 31,
+  "h": 33,
+  "smask": 934
+ },
+ "d690b5a5742270c1d42e25c0f4d8cbeb": {
+  "file": "raw/p11-x935-31x33.png",
+  "pages": [
+   11
+  ],
+  "w": 31,
+  "h": 33,
+  "smask": 936
+ }
+}

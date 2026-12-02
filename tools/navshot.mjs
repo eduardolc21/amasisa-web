@@ -1,0 +1,17 @@
+import puppeteer from 'puppeteer-core';
+const b = await puppeteer.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: 'new' });
+const p = await b.newPage(); const errs = [];
+p.on('pageerror', e => errs.push(e.message)); p.on('console', m => m.type() === 'error' && errs.push(m.text()));
+const SP = '/private/tmp/claude-501/-Users-bijhens-Proyectos-AMASISA/fc18090e-4b1d-4b05-b796-fec3fb4eff7d/scratchpad/';
+await p.setViewport({ width: 1440, height: 700 });
+await p.goto('http://localhost:4173/es/', { waitUntil: 'networkidle0' });
+await p.click('[aria-controls="sub-projects"]'); await new Promise(r => setTimeout(r, 400));
+await p.screenshot({ path: SP + 'nav-desk.png' });
+await p.click('#sub-projects a[href$="#peru"]'); await new Promise(r => setTimeout(r, 600));
+console.log('url', p.url()); await p.screenshot({ path: SP + 'nav-target.png' });
+await p.setViewport({ width: 390, height: 844 });
+await p.goto('http://localhost:4173/es/', { waitUntil: 'networkidle0' });
+await p.click('[data-menu-toggle]'); await new Promise(r => setTimeout(r, 300));
+await p.screenshot({ path: SP + 'nav-mob.png' });
+console.log('errors', errs);
+await b.close();

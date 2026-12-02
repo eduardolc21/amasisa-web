@@ -1,0 +1,8 @@
+# dependencias (se reinstalan con npm install / pip)
+node_modules/
+.venv/
+# capturas de QA (se regeneran con tools/screenshots.mjs)
+qa/
+.DS_Store
+__pycache__/
+*.pyc

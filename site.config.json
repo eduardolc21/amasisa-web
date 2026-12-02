@@ -1,0 +1,4 @@
+{
+  "siteUrl": "https://www.amasisa.com",
+  "_note": "siteUrl = dominio de producción (para canonical, hreflang, sitemap y Open Graph). Ver conflictos.md C11."
+}

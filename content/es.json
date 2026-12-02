@@ -1,0 +1,5135 @@
+{
+ "_meta": {
+  "lang": "es",
+  "generated_by": "tools/build_content.py"
+ },
+ "pages": {
+  "home": {
+   "source_url": "https://www.amasisa.com/es/",
+   "title": "Amasisa – Desarrollamos proyectos agroecológicos",
+   "description": "Desarrollamos proyectos agroecológicos, impulsionamos la economía social, trabajamos por la restauración de los suelos y la biodiversidad.",
+   "blocks": {
+    "b001_h1": {
+     "t": "h1",
+     "text": "Desarrollamos proyectos"
+    },
+    "b002_h1": {
+     "t": "h1",
+     "text": "agroecológicos"
+    },
+    "b003_h1": {
+     "t": "h1",
+     "text": "impulsionamos la economía social"
+    },
+    "b004_h1": {
+     "t": "h1",
+     "text": "trabajamos por la restauración"
+    },
+    "b005_h1": {
+     "t": "h1",
+     "text": "de los suelos y la biodiversidad"
+    },
+    "b006_h2": {
+     "t": "h2",
+     "text": "Filosofía"
+    },
+    "b007_text": {
+     "t": "text",
+     "text": "Compartimos la constatación de que el actual modelo agrícola dominante es incompatible con los grandes problemas socioambientales de nuestro tiempo. Ahora es fundamental construir modelos de producción basados en la agricultura regenerativa para afrontar de forma sostenible los retos alimentarios, climáticos, sociales y económicos de este siglo. Trabajamos por la restauración de los suelos, el retorno de la biodiversidad y, con ello, por un mayor secuestro de carbono."
+    },
+    "b008_h2": {
+     "t": "h2",
+     "text": "Nuestros servicios"
+    },
+    "b009_img": {
+     "t": "img",
+     "src": "ingenierie-amasisa.png",
+     "alt": ""
+    },
+    "b010_h3": {
+     "t": "h3",
+     "text": "Creación de cadenas de valor"
+    },
+    "b011_p": {
+     "t": "p",
+     "text": "Desarrollamos proyectos agroecológicos, agroforestales y forestales de forma integral implicando a los actores del sector."
+    },
+    "b012_img": {
+     "t": "img",
+     "src": "farm-operation-amasisa.png",
+     "alt": ""
+    },
+    "b013_h3": {
+     "t": "h3",
+     "text": "Servicios agroecológicos"
+    },
+    "b014_p": {
+     "t": "p",
+     "text": "La construcción de un agrosistema equilibrado debe conducir a una mayor resiliencia de los huertos y a una mejor captura de carbono."
+    },
+    "b015_img": {
+     "t": "img",
+     "src": "innovation-amasisa.png",
+     "alt": ""
+    },
+    "b016_h3": {
+     "t": "h3",
+     "text": "Innovación"
+    },
+    "b017_p": {
+     "t": "p",
+     "text": "Nuestros proyectos se basan en tres pilares: medioambiental, social y económico. Innovamos constantemente para combinarlos de forma coherente y equilibrada"
+    },
+    "b018_img": {
+     "t": "img",
+     "src": "commerce.png",
+     "alt": "El comercio"
+    },
+    "b019_h3": {
+     "t": "h3",
+     "text": "Comercio"
+    },
+    "b020_p": {
+     "t": "p",
+     "text": "Cultivamos y vendemos únicamente frutos secos y granos de cacao de origen agroecológico con un sabor de alta calidad"
+    },
+    "b021_h2": {
+     "t": "h2",
+     "text": "Últimas noticias"
+    },
+    "b022_img": {
+     "t": "img",
+     "src": "amandes.jpg",
+     "alt": ""
+    },
+    "b023_h3": {
+     "t": "h3",
+     "text": "Amandera, una industria francesa de almendras ecológicas"
+    },
+    "b024_text": {
+     "t": "text",
+     "text": "Artículo en la revista Entreprendre, febrero-marzo 2022, por Lola Parra"
+    },
+    "b025_img": {
+     "t": "img",
+     "src": "permaculture.jpg",
+     "alt": "permacultura"
+    },
+    "b026_h3": {
+     "t": "h3",
+     "text": "La empresa permanente"
+    },
+    "b027_text": {
+     "t": "text",
+     "text": "Perma-empresa: un concepto inspirado en la permacultura Entrevista RCF, l’éco"
+    },
+    "b028_img": {
+     "t": "img",
+     "src": "amande.jpg",
+     "alt": "almendras"
+    },
+    "b029_h3": {
+     "t": "h3",
+     "text": "Repensar la agricultura y pasar a la acción"
+    },
+    "b030_text": {
+     "t": "text",
+     "text": "Con Amasisa, la economía social y solidaria y la agricultura"
+    },
+    "b031_img": {
+     "t": "img",
+     "src": "3-vida-sana.png",
+     "alt": "3 - vida sana"
+    },
+    "b032_img": {
+     "t": "img",
+     "src": "6-agua-limpia.png",
+     "alt": "6 - agua limpia"
+    },
+    "b033_img": {
+     "t": "img",
+     "src": "8-trabajo-decente.png",
+     "alt": "8 - trabajo decente"
+    },
+    "b034_img": {
+     "t": "img",
+     "src": "10-Reducir-las-desigualdades.png",
+     "alt": "10 - Reducir las desigualdades"
+    },
+    "b035_img": {
+     "t": "img",
+     "src": "12-consumo.png",
+     "alt": "12 - consumo"
+    },
+    "b036_img": {
+     "t": "img",
+     "src": "13-accion-climatica.png",
+     "alt": "13 - acción climática"
+    },
+    "b037_img": {
+     "t": "img",
+     "src": "15-vida-de-ecosistemas.png",
+     "alt": ""
+    }
+   },
+   "extra_blocks": [],
+   "links": [
+    {
+     "href": "https://www.amasisa.com/es/filosofia/",
+     "text": "Leer más"
+    },
+    {
+     "href": "https://www.amasisa.com/es/creacion-de-cadenas-de-valor/",
+     "text": ""
+    },
+    {
+     "href": "https://www.amasisa.com/es/creacion-de-cadenas-de-valor/",
+     "text": "Creación de cadenas de valor"
+    },
+    {
+     "href": "https://www.amasisa.com/es/servicios-agroecologicos/",
+     "text": ""
+    },
+    {
+     "href": "https://www.amasisa.com/es/servicios-agroecologicos/",
+     "text": "Servicios agroecológicos"
+    },
+    {
+     "href": "https://www.amasisa.com/es/innovacion/",
+     "text": ""
+    },
+    {
+     "href": "https://www.amasisa.com/es/innovacion/",
+     "text": "Innovación"
+    },
+    {
+     "href": "https://www.amasisa.com/es/el-comercio/",
+     "text": ""
+    },
+    {
+     "href": "https://www.amasisa.com/es/el-comercio/",
+     "text": "Comercio"
+    },
+    {
+     "href": "https://www.amasisa.com/es/amandera-una-industria-francesa-de-almendras-ecologicas/",
+     "text": ""
+    },
+    {
+     "href": "https://www.amasisa.com/es/amandera-una-industria-francesa-de-almendras-ecologicas/",
+     "text": "Amandera, una industria francesa de almendras ecológicas"
+    },
+    {
+     "href": "https://www.amasisa.com/es/2022/02/",
+     "text": "22 de febrero de 2022"
+    },
+    {
+     "href": "https://www.amasisa.com/es/amandera-una-industria-francesa-de-almendras-ecologicas/",
+     "text": "En savoir plus"
+    },
+    {
+     "href": "https://www.amasisa.com/es/la-empresa-permanente/",
+     "text": ""
+    },
+    {
+     "href": "https://www.amasisa.com/es/la-empresa-permanente/",
+     "text": "La empresa permanente"
+    },
+    {
+     "href": "https://www.amasisa.com/es/2022/02/",
+     "text": "22 de febrero de 2022"
+    },
+    {
+     "href": "https://www.amasisa.com/es/la-empresa-permanente/",
+     "text": "En savoir plus"
+    },
+    {
+     "href": "https://www.amasisa.com/es/repensar-la-agricultura-y-pasar-a-la-accion/",
+     "text": ""
+    },
+    {
+     "href": "https://www.amasisa.com/es/repensar-la-agricultura-y-pasar-a-la-accion/",
+     "text": "Repensar la agricultura y pasar a la acción"
+    },
+    {
+     "href": "https://www.amasisa.com/es/2021/09/",
+     "text": "30 de septiembre de 2021"
+    },
+    {
+     "href": "https://www.amasisa.com/es/repensar-la-agricultura-y-pasar-a-la-accion/",
+     "text": "En savoir plus"
+    },
+    {
+     "href": "https://www.un.org/sustainabledevelopment/es/health/",
+     "text": ""
+    },
+    {
+     "href": "https://www.un.org/sustainabledevelopment/es/water-and-sanitation/",
+     "text": ""
+    },
+    {
+     "href": "https://www.un.org/sustainabledevelopment/es/economic-growth/",
+     "text": ""
+    },
+    {
+     "href": "https://www.un.org/sustainabledevelopment/es/inequality/",
+     "text": ""
+    },
+    {
+     "href": "https://www.un.org/sustainabledevelopment/es/sustainable-consumption-production/",
+     "text": ""
+    },
+    {
+     "href": "https://www.un.org/sustainabledevelopment/es/climate-change-2/",
+     "text": ""
+    },
+    {
+     "href": "https://www.un.org/sustainabledevelopment/es/biodiversity/",
+     "text": ""
+    }
+   ]
+  },
+  "philosophy": {
+   "source_url": "https://www.amasisa.com/es/filosofia/",
+   "title": "Filosofía",
+   "description": "Compartimos la constatación de que el actual modelo agrícola dominante es incompatible con los grandes problemas socioambientales de nuestro tiempo. Ahora es fundamental construir modelos de producción basados en la agricultura regenerativa para afrontar de forma sostenible los retos alimentarios, climáticos, sociales y económicos de este siglo. Trabajamos por la restauración de los suelos, el […]",
+   "blocks": {
+    "b001_h1": {
+     "t": "h1",
+     "text": "Filosofía"
+    },
+    "b002_text": {
+     "t": "text",
+     "text": "Compartimos la constatación de que el actual modelo agrícola dominante es incompatible con los grandes problemas socioambientales de nuestro tiempo. Ahora es fundamental construir modelos de producción basados en la agricultura regenerativa para afrontar de forma sostenible los retos alimentarios, climáticos, sociales y económicos de este siglo. Trabajamos por la restauración de los suelos, el retorno de la biodiversidad y, con ello, por una mayor captación de carbono."
+    },
+    "b003_h3": {
+     "t": "h3",
+     "text": "Por eso"
+    },
+    "b004_text": {
+     "t": "text",
+     "text": "Amasisa crea y gestiona proyectos agroecológicos, agroforestales y forestales en Francia y Sudamérica en territorios afectados por la deforestación y la agricultura intensiva."
+    },
+    "b005_text": {
+     "t": "text",
+     "text": "Nuestra misión es restaurar la fertilidad y la biodiversidad de los suelos, limitar los fenómenos de erosión y optimizar el secuestro de carbono, pasos esenciales para el retorno de un equilibrio ecosistémico y paisajístico."
+    },
+    "b006_text": {
+     "t": "text",
+     "text": "Estos objetivos sólo pueden alcanzarse incluyendo nuestros proyectos en un enfoque de cadena, de modo que cada actor de la cadena de valor participe en la sostenibilidad de nuestros futuros modelos de producción y, por tanto, de consumo."
+    },
+    "b007_text": {
+     "t": "text",
+     "text": "Amasisa es una empresa cuyo ADN está profundamente arraigado en los valores de la Economía Social. Ha obtenido la etiqueta del Estado francés como empresa ESUS (Entreprise Solidaire d’utilisé sociale)."
+    },
+    "b008_img": {
+     "t": "img",
+     "src": "Erythrina-fusca-amasisa.jpg",
+     "alt": "Erythrina fusca amasisa"
+    },
+    "b009_h2": {
+     "t": "h2",
+     "text": "Amasisa"
+    },
+    "b010_text": {
+     "t": "text",
+     "text": "El Erythrina Amasisa es un árbol leguminoso que se encuentra en el Amazonas, la cuenca endémica del cacao. Las leguminosas como la amasisa se utilizan en nuestros sistemas agroforestales por su capacidad de fijar el nitrógeno, estabilizar el suelo gracias a su sistema radicular y proporcionar la sombra necesaria para el buen desarrollo de nuestras plantas. Los peruanos la llaman, con razón, la madre del cacao."
+    }
+   },
+   "extra_blocks": [],
+   "links": []
+  },
+  "knowhow": {
+   "source_url": "https://www.amasisa.com/es/nuestro-know-how/",
+   "title": "Nuestro ‘know how’",
+   "description": "Nuestro ‘know how’ se basa en la riqueza y complementariedad de las experiencias del equipo de Amasisa. El equipo se construye en torno a valores fundamentales y universales: el vínculo con la naturaleza y el medio ambiente, un fuerte compromiso con la sociedad y la voluntad de emprender para dar respuestas concretas a los retos […]",
+   "blocks": {
+    "b001_h1": {
+     "t": "h1",
+     "text": "Nuestro ‘know how’"
+    },
+    "b002_p": {
+     "t": "p",
+     "text": "Nuestro ‘know how’ se basa en la riqueza y complementariedad de las experiencias del equipo de Amasisa. El equipo se construye en torno a valores fundamentales y universales: el vínculo con la naturaleza y el medio ambiente, un fuerte compromiso con la sociedad y la voluntad de emprender para dar respuestas concretas a los retos a los que enfrentamos. Trabajamos en estrecha colaboración con muchos actores locales que nos nutren e inspiran con sus experiencias sobre el terreno. También recurrimos a un grupo de investigadores nacionales e internacionales sobre temas relacionados con el desarrollo de sistemas agroecológicos sostenibles y la inclusión social. Actuamos como conductores para la aplicación de soluciones técnicas y colaborativas innovadoras."
+    },
+    "b003_h3": {
+     "t": "h3",
+     "text": "Restauración de suelos, biodiversidad y territorios/paisajes"
+    },
+    "b004_text": {
+     "t": "text",
+     "text": "Abordamos cada nuevo proyecto como un conjunto complejo de elementos que forman un agrosistema. Las interacciones entre el subsuelo, el suelo, la fauna y flora, el clima y las comunidades hacen de cada ecosistema un conjunto dinámico que la destrucción/modificación de un solo elemento basta para desequilibrar."
+    },
+    "b005_text": {
+     "t": "text",
+     "text": "Nuestros proyectos se basan en el desarrollo de sistemas ecológicamente virtuosos, para producir alimentos sanos y al mismo tiempo aumentar la resiliencia de las plantaciones."
+    },
+    "b006_text": {
+     "t": "text",
+     "text": "Nos basamos en las técnicas y prácticas existentes para desarrollar nuestros propios itinerarios técnicos que tienen como objetivo aumentar la tasa de materia orgánica, promover el retorno de la riqueza floral y faunística, y optimizar el secuestro de carbono, elemento esencial para producir humus."
+    },
+    "b007_h3": {
+     "t": "h3",
+     "text": "Inclusión social y compromiso de la sociedad"
+    },
+    "b008_text": {
+     "t": "text",
+     "text": "Desde 2015, Amasisa ha sido reconocida por el Estado como parte de la economía social y solidaria francesa (ESUS). En concreto, Amasisa trabaja en las comunidades rurales para promover el desarrollo sostenible. Tanto en Francia como en Sudamérica, Amasisa sitúa al ser humano en el centro de sus proyectos agroforestales. La política de empleo se basa en la normativa vigente en cada país, con contratos de larga duración en su mayoría, acompañados de una formación y certificación continuas y un apoyo familiar adaptado."
+    },
+    "b009_text": {
+     "t": "text",
+     "text": "La financiación responsable y participativa es otra especificidad de nuestro enfoque. Cada empresa agrícola que desarrollamos se financia en parte mediante crowdfunding. Más de 1800 inversores individuales son ahora accionistas de al menos uno de nuestros proyectos. De este modo, nuestras empresas están participadas entre un 25% y un 50% por la financiación participativa. El resto de la financiación procede de actores de la financiación solidaria, como el FCP Finance et Solidarité de AMUNDI y, más recientemente, France Active o la Fundación Carasso."
+    },
+    "b010_text": {
+     "t": "text",
+     "text": "Hemos diseñado y estructurado las empresas agrícolas de manera que sean rentables y, por tanto, proporcionen un punto de apoyo sostenible en las regiones en las que operamos. Esto nos permite pagar a nuestros inversores responsables y reinvertir en las regiones."
+    },
+    "b011_text": {
+     "t": "text",
+     "text": "La empresa agrícola ciudadana también prefigura uno de los posibles modelos para la necesaria transición agrícola que acelerará la jubilación del 40% de los agricultores activos en los próximos 10 años."
+    },
+    "b012_h3": {
+     "t": "h3",
+     "text": "Estructuración de los sectores"
+    },
+    "b013_p": {
+     "t": "p",
+     "text": "Es esencial que nuestros proyectos formen parte de un enfoque en cadena. Al reunir a los actores anteriores y posteriores, es posible crear cadenas de valor sostenibles, desde el productor hasta el consumidor. Esta integración exige el respeto de un pliego de condiciones estricto y, por tanto, una obligación de resultado."
+    },
+    "b014_p": {
+     "t": "p",
+     "text": "Este enfoque también permite establecer asociaciones a largo plazo entre actores que comparten los mismos valores de sostenibilidad. Es necesario adaptar la temporalidad de nuestros compromisos para permitir un verdadero trabajo de rehabilitación medioambiental."
+    },
+    "b015_p": {
+     "t": "p",
+     "text": "La comprensión de cada uno de nuestros sectores también nos permite ampliar nuestro papel estructurando, a largo plazo, unidades de primera y segunda transformación, junto con otros agricultores comprometidos. Además de una mejor valorización de nuestros productos (frutas frescas y secas), esto se traducirá en la creación de puestos de trabajo cualificados en las regiones donde estamos implantados."
+    }
+   },
+   "extra_blocks": [],
+   "links": []
+  },
+  "team": {
+   "source_url": "https://www.amasisa.com/es/el-equipo/",
+   "title": "El equipo",
+   "description": "Frédéric Durante los últimos 15 años, Frédéric se ha dedicado al emprendimiento y la innovación, ya sea como operador, inversor o líder de proyectos. Ha acompañado o dirigido una docena de proyectos empresariales en Francia y en el extranjero en el sector de las nuevas tecnologías. Su padre, ingeniero en microbiología del suelo, le hizo […]",
+   "blocks": {
+    "b001_h1": {
+     "t": "h1",
+     "text": "El equipo"
+    },
+    "b002_img": {
+     "t": "img",
+     "src": "frederic.jpg",
+     "alt": "Frédéric"
+    },
+    "b003_h2": {
+     "t": "h2",
+     "text": "Frédéric"
+    },
+    "b004_p": {
+     "t": "p",
+     "text": "Durante los últimos 15 años, Frédéric se ha dedicado al emprendimiento y la innovación, ya sea como operador, inversor o líder de proyectos. Ha acompañado o dirigido una docena de proyectos empresariales en Francia y en el extranjero en el sector de las nuevas tecnologías."
+    },
+    "b005_p": {
+     "t": "p",
+     "text": "Su padre, ingeniero en microbiología del suelo, le hizo tomar conciencia de la fragilidad de los ecosistemas a una edad muy temprana y le sedujeron la iniciativa y los valores del equipo de AMASISA. Convencido de que el compromiso es la forma más eficaz de luchar por la preservación del medio ambiente, se incorporó a AMASISA en 2015 como director general y luego presidente. Frédéric vive con su familia en la Provence en el marco del proyecto de plantación de almendras AMANDERA."
+    },
+    "b006_h2": {
+     "t": "h2",
+     "text": "Rémy"
+    },
+    "b007_p": {
+     "t": "p",
+     "text": "Rémy se incorporó al equipo de AMASISA en enero de 2019 como responsable de la filial Amandera, que desarrolla cadenas de frutos secos ecológicos franceses. Procedente de una de las primeras familias pioneras de productores comprometidos con la agricultura ecológica, Rémy prosiguió sus estudios agrícolas con misiones de investigación entomológica relacionadas con el control de plagas ecológicas en la Universidad de California en Berkeley, antes de incorporarse al sector cooperativo a través de la SCOP Ethiquable para desarrollar el comercio justo en Francia. A continuación, acompañó a las cooperativas en la reconversión ecológica de los sectores hortofrutícolas de la región de los Pirineos Orientales y certificó el primer sector frutícola ecológico francés de comercio justo «Nord-Nord»."
+    },
+    "b008_p": {
+     "t": "p",
+     "text": "Tras 6 años en los equipos de dirección del grupo Organic Alliance, líder del sector ecológico francés, su excelente conocimiento del mercado ecológico europeo y de sus salidas, combinado con su capacidad para anticipar futuros parámetros climáticos y agronómicos y para investigar nuevas técnicas agrícolas, le permiten construir modelos agrícolas económica y ecológicamente sostenibles."
+    },
+    "b009_img": {
+     "t": "img",
+     "src": "remy.jpg",
+     "alt": "Rémy"
+    },
+    "b010_img": {
+     "t": "img",
+     "src": "alexandre.jpg",
+     "alt": "Alexandre"
+    },
+    "b011_h2": {
+     "t": "h2",
+     "text": "Alexandre"
+    },
+    "b012_p": {
+     "t": "p",
+     "text": "Franco-brasileño y agroeconomista, Alexandre se incorporó al equipo de AMASISA en febrero de 2019 como coordinador de proyectos. Aporta una nueva perspectiva sobre el impacto socio-ambiental de nuestra actividad, así como sobre la integración territorial. Alexandre trabajó anteriormente en institutos de investigación en Brasil, Guayana Francesa y Ghana."
+    },
+    "b013_p": {
+     "t": "p",
+     "text": "«Me interesa la cuestión de la competencia entre agriculturas desigualmente desarrolladas en un contexto de globalización, en el que América Latina está particularmente implicada»."
+    },
+    "b014_p": {
+     "t": "p",
+     "text": "Alexandre también se encarga de la comunicación."
+    },
+    "b015_h2": {
+     "t": "h2",
+     "text": "Leïla"
+    },
+    "b016_p": {
+     "t": "p",
+     "text": "Leïla es agrónoma especializada en el desarrollo de sistemas agrícolas y agrarios. Entre la I&D, el análisis del territorio y la gestión de proyectos, le gusta diversificar las actividades para tener una visión más sistémica. Basada en Tarapoto, Perú, Leïla se encarga del seguimiento de nuestro modelo agroforestal y agroecológico, así como de los aspectos de biodiversidad en los proyectos."
+    },
+    "b017_p": {
+     "t": "p",
+     "text": "«Acompañar a la agricultura en su evolución significa escuchar las necesidades de los actores. Creo que no se puede lograr un desarrollo sostenible sin ellos para responder a los retos ecológicos, económicos y sociales de los territorios.»"
+    },
+    "b018_img": {
+     "t": "img",
+     "src": "leila.jpg",
+     "alt": "Leïla"
+    },
+    "b019_img": {
+     "t": "img",
+     "src": "Kel.png",
+     "alt": "Kelvin"
+    },
+    "b020_h2": {
+     "t": "h2",
+     "text": "Kelvin"
+    },
+    "b021_text": {
+     "t": "text",
+     "text": "Kelvin, ingeniero agrónomo especializado en la producción de cultivos sostenibles, se ha incorporado recientemente a la filial de AMANDERA. Como gestor agroecológico, estará presente sobre el terreno en la región de Lot-et-Garonne para desarrollar y supervisar la ejecución de los proyectos de producción de frutos secos ecológicos. Apasionado por el funcionamiento de los ecosistemas cultivados y de los suelos y sensibilizado por las cuestiones ecológicas, su objetivo es estructurar los huertos de frutos secos respetando el medio ambiente y la biodiversidad. Para ello se encarga de desarrollar itinerarios técnicos innovadores, utilizando los principales principios de la agroecología."
+    },
+    "b022_h2": {
+     "t": "h2",
+     "text": "Consultores externos"
+    },
+    "b023_img": {
+     "t": "img",
+     "src": "bertrand-1.jpg",
+     "alt": ""
+    },
+    "b024_h3": {
+     "t": "h3",
+     "text": "Bertrand"
+    },
+    "b025_p": {
+     "t": "p",
+     "text": "Bertrand es paisajista y ha trabajado en colaboración con AMASISA en el diseño de nuestros proyectos agroecológicos en Francia y proyectos agroforestales en Perú, donde vivió durante 2 años."
+    },
+    "b026_p": {
+     "t": "p",
+     "text": "Actualmente trabaja en el diseño de proyectos de espacio público y biodiversidad en la ciudad para un taller de paisajismo. Recurrimos a su experiencia durante las fases iniciales de nuestros proyectos para obtener proyectos resilientes, económicamente sostenibles y respetuosos con la biodiversidad."
+    },
+    "b027_img": {
+     "t": "img",
+     "src": "augustin.jpg",
+     "alt": ""
+    },
+    "b028_h3": {
+     "t": "h3",
+     "text": "Augustin"
+    },
+    "b029_p": {
+     "t": "p",
+     "text": "Geólogo, especialista en suelos y amante de la naturaleza, Augustin ha trabajado en temas relacionados con la ecología forestal y la gestión sostenible de los agrosistemas. Ha contribuido al despliegue de proyectos de Forest Finance France en Perú."
+    },
+    "b030_p": {
+     "t": "p",
+     "text": "Actualmente está involucrado en proyectos de viticultura sostenible y sigue prestando apoyo técnico a las nuevas aventuras de Amasisa."
+    },
+    "b031_img": {
+     "t": "img",
+     "src": "lenny.jpg",
+     "alt": ""
+    },
+    "b032_h3": {
+     "t": "h3",
+     "text": "Lenny"
+    },
+    "b033_p": {
+     "t": "p",
+     "text": "Actualmente, Lenny trabaja para Moringa como responsable de sostenibilidad en el sector de las inversiones de impacto, con una especialización en inversiones forestales y agroforestales que regeneran los suelos, las comunidades locales y los ecosistemas. «Me interesan especialmente las prácticas agrícolas que regeneran los suelos, diversifican los cultivos agrícolas (en la misma parcela) y apoyan la agricultura a pequeña escala»."
+    },
+    "b034_p": {
+     "t": "p",
+     "text": "Lenny ha trabajado en los últimos seis años en varios proyectos de cacao en América Central y del Sur, incluida la comercialización de granos de cacao a los fabricantes de chocolate."
+    }
+   },
+   "extra_blocks": [],
+   "links": []
+  },
+  "peru": {
+   "source_url": "https://www.amasisa.com/es/peru/",
+   "title": "Perú",
+   "description": "La problemática en Perú La selva amazónica está desapareciendo a un ritmo alarmante. El año 2019 marcó un triste récord con más de 9100 km² talados solo ese año. Nuestros proyectos forman parte de la lucha contra esta deforestación y se despliegan en la región amazónica de San Martín en Perú, una de las más […]",
+   "blocks": {
+    "b001_img": {
+     "t": "img",
+     "src": "forestera-logo.jpg",
+     "alt": "Forestera"
+    },
+    "b002_h3": {
+     "t": "h3",
+     "text": "La problemática en Perú"
+    },
+    "b003_p": {
+     "t": "p",
+     "text": "La selva amazónica está desapareciendo a un ritmo alarmante. El año 2019 marcó un triste récord con más de 9100 km² talados solo ese año. Nuestros proyectos forman parte de la lucha contra esta deforestación y se despliegan en la región amazónica de San Martín en Perú, una de las más afectadas del país."
+    },
+    "b004_p": {
+     "t": "p",
+     "text": "Esta región rural, asolada por el narcotráfico en los años 80, se está abriendo y desarrollando económicamente, convirtiéndose en una región líder en la producción de arroz, cacao, maíz, plátanos y aceite de palma. La agricultura de tala y quema se aplica ahora en áreas cada vez más grandes para cultivar productos comerciales o ganado, según modelos productivistas basados en el uso intensivo de insumos químicos y sin ninguna consideración medioambiental."
+    },
+    "b005_img": {
+     "t": "img",
+     "src": "SC_5534.jpg",
+     "alt": "Pérou"
+    },
+    "b006_img": {
+     "t": "img",
+     "src": "20170409_161238.jpg",
+     "alt": "Pérou"
+    },
+    "b007_img": {
+     "t": "img",
+     "src": "IMG_5111.jpg",
+     "alt": "Pérou"
+    },
+    "b008_img": {
+     "t": "img",
+     "src": "20170409_165400-1-1080x540-1.jpg",
+     "alt": "L’agriculture andine n’est-elle pas inspirante ?"
+    },
+    "b009_h3": {
+     "t": "h3",
+     "text": "Nuestra respuesta: Forestera SCA"
+    },
+    "b010_p": {
+     "t": "p",
+     "text": "Nuestros proyectos se ubican junto a las comunidades de Ishichihui y Agua Blanca y se basan en una dinámica paisajística alternativa a la que se observa en la región. Hemos diseñado un sistema agroforestal que integra las singularidades locales. El objetivo es combinar la producción de variedades finas y aromáticas de cacao con los anclajes de biodiversidad existentes, las funciones de fauna y flora presentes en los corredores ecológicos, los ríos y los setos."
+    },
+    "b011_p": {
+     "t": "p",
+     "text": "El principal reto al que nos enfrentamos es la restauración del suelo y la lucha contra la erosión, condición sine qua non para la reconstrucción de un territorio. El primer reto, una vez controladas las malas hierbas invasoras, es plantar especies capaces de desarrollarse en condiciones difíciles para recrear una dinámica pedológica y descompactar estos suelos asfixiados. Luego, poco a poco, sustituir estas especies por otras más adaptadas y productivas, como el cacao, y construir una sucesión vegetal que conduzca, a largo plazo, a una zona agroforestal diversificada y productiva, en un suelo que recupera progresivamente su fertilidad."
+    },
+    "b012_img": {
+     "t": "img",
+     "src": "2018-11-17-12.29.50.jpg",
+     "alt": "Pérou"
+    },
+    "b013_img": {
+     "t": "img",
+     "src": "20170409_152226.jpg",
+     "alt": "Pérou"
+    },
+    "b014_img": {
+     "t": "img",
+     "src": "20180324_131845.jpg",
+     "alt": "Pérou"
+    },
+    "b015_img": {
+     "t": "img",
+     "src": "20190429_114609.jpg",
+     "alt": "Pérou"
+    },
+    "b016_h3": {
+     "t": "h3",
+     "text": "Nuestra trayectoria"
+    },
+    "b017_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b018_h3": {
+     "t": "h3",
+     "text": "Nuestros socios"
+    },
+    "b019_img": {
+     "t": "img",
+     "src": "logoweb.png",
+     "alt": "ICT logo"
+    },
+    "b020_img": {
+     "t": "img",
+     "src": "un-nouveau-site-et-un-nouveau-logo-pour-le-cirad_lightbox.jpg",
+     "alt": "logo cirad"
+    },
+    "b021_img": {
+     "t": "img",
+     "src": "Amazona-Chocolate.png",
+     "alt": "Amazona Chocolate"
+    }
+   },
+   "extra_blocks": [
+    {
+     "t": "p",
+     "text": "Desde 2017, hemos restaurado 200 ha de terreno deforestado gracias a la implementación de sistemas agroforestales."
+    },
+    {
+     "t": "p",
+     "text": "El proyecto está gestionado in situ por un equipo exclusivamente peruano. Además de los 40 puestos de trabajo permanentes ya creados, se crean otros 15 a 25 puestos de trabajo de manera mensual para las actividades estacionarias. El equipo directivo/administrativo es mayoritariamente femenino. Hemos establecido un programa de formación mensual permanente para los empleados, sus familias y los miembros de la comunidad. También acompañamos a la comunidad en temas medioambientales (reciclaje de residuos, compostaje) y sociales (médicos, conversaciones con instituciones públicas)."
+    },
+    {
+     "t": "img",
+     "src": "LOGO-MARCA-SAN-MARTIN-1.png",
+     "alt": "LOGO MARCA SAN MARTIN (1)"
+    },
+    {
+     "t": "img",
+     "src": "LOGO-PIOE.png",
+     "alt": "LOGO PIOE"
+    }
+   ],
+   "links": [
+    {
+     "href": "https://www.ict.org.pe/",
+     "text": ""
+    },
+    {
+     "href": "https://www.cirad.fr/",
+     "text": ""
+    },
+    {
+     "href": "https://amazonachocolate.com/",
+     "text": ""
+    },
+    {
+     "href": "#",
+     "text": ""
+    },
+    {
+     "href": "#",
+     "text": ""
+    }
+   ]
+  },
+  "france": {
+   "source_url": "https://www.amasisa.com/es/francia/",
+   "title": "Francia",
+   "description": "La problemática en Francia El empobrecimiento de las tierras agrícolas en Francia es una realidad innegable e inevitable. La disminución de la fertilidad de los suelos, resultado de décadas de un modelo agrícola intensivo implantado durante la posguerra, ha provocado también la rápida desaparición de la biodiversidad y de los paisajes boscosos. A esta preocupante […]",
+   "blocks": {
+    "b001_img": {
+     "t": "img",
+     "src": "AmasisaLogoColoUpdate.svg",
+     "alt": "Logo Amasisa"
+    },
+    "b002_h3": {
+     "t": "h3",
+     "text": "La problemática en Francia"
+    },
+    "b003_text": {
+     "t": "text",
+     "text": "El empobrecimiento de las tierras agrícolas en Francia es una realidad innegable e inevitable. La disminución de la fertilidad de los suelos, resultado de décadas de un modelo agrícola intensivo implantado durante la posguerra, ha provocado también la rápida desaparición de la biodiversidad y de los paisajes boscosos. A esta preocupante situación se suma la creciente demanda por parte de industriales y consumidores de una producción francesa de frutos secos ecológicos, en oposición a una almendra procedente principalmente de Estados Unidos, poco respetuosa con el medio ambiente y la biodiversidad, y que estuvo en el origen de la desaparición de nuestra producción nacional durante los años 70 (crecimiento de la producción americana combinado con la supresión de impuestos a la importación)."
+    },
+    "b004_img": {
+     "t": "img",
+     "src": "Amandiers-Aix-En-Provence.jpg",
+     "alt": "En France Métropolitaine"
+    },
+    "b005_img": {
+     "t": "img",
+     "src": "20200311_120729.jpg",
+     "alt": "En France Métropolitaine"
+    },
+    "b006_img": {
+     "t": "img",
+     "src": "20210111_090514.jpg",
+     "alt": "En France Métropolitaine"
+    },
+    "b007_img": {
+     "t": "img",
+     "src": "20191219_085501.jpg",
+     "alt": "20191219_085501"
+    },
+    "b008_h3": {
+     "t": "h3",
+     "text": "Nuestra respuesta : Amandera SAS"
+    },
+    "b009_text": {
+     "t": "text",
+     "text": "Amandera, nuestro nuevo proyecto para recuperar la producción de frutos secos orgánicos agroecológicos en Francia, trabaja en tierras de cultivo procedentes de décadas de monocultivo para transformarlas en ecosistemas vivos, estimulantes para la biodiversidad, eficientes en el secuestro de carbono y que optimizan las necesidades de agua. En febrero de 2019 se plantaron dos huertos de 22ha de almendros y 24ha de avellanos, el primero a pocos kilómetros de Aix en Provence, el segundo en el Lot et Garonne, cerca de la ciudad de Duras. En los próximos 4 años, Amandera pretende desarrollar 400 hectáreas de frutos secos agroecológicos. Las almendras de Provenza y las avellanas de Lot et Garonne serán las principales producciones. Estos huertos sostenibles se inscriben en un proceso de recuperación de paisajes agrícolas desaparecidos y se anticipan a la crisis climática que se avecina. Esta implantación en el corazón de territorios históricamente productores contribuye al desarrollo local y a la creación de industrias francesas."
+    },
+    "b010_h3": {
+     "t": "h3",
+     "text": "Nuestra trayectoria"
+    },
+    "b011_text": {
+     "t": "text",
+     "text": "Nuestros huertos siguen los principios de la agricultura regenerativa y son objeto de un seguimiento regular para demostrar cómo nuestras prácticas agrícolas aumentan en última instancia la capacidad de recuperación de las plantaciones, incluyendo :"
+    },
+    "b012_li": {
+     "t": "li",
+     "text": "la vida del suelo (labranza cero),"
+    },
+    "b013_li": {
+     "t": "li",
+     "text": "la gestión de los recursos hídricos (plantación de árboles altos, pasto),"
+    },
+    "b014_li": {
+     "t": "li",
+     "text": "retorno de la biodiversidad (setos diversificados, cajas nido, hoteles para insectos),"
+    },
+    "b015_li": {
+     "t": "li",
+     "text": "reestructuración de los paisajes."
+    },
+    "b016_text": {
+     "t": "text",
+     "text": "Con el retorno de las lombrices de tierra, la multiplicación por diez de la diversidad vegetal, la reducción de las necesidades de agua y la reestructuración de la superficie del suelo, podemos comprobar que el fenómeno de degradación inicial se ha invertido en el plazo de dos años, demostrando así que nada es irreversible."
+    },
+    "b017_h3": {
+     "t": "h3",
+     "text": "Nuestros socios"
+    },
+    "b018_img": {
+     "t": "img",
+     "src": "index.png",
+     "alt": "index"
+    },
+    "b019_img": {
+     "t": "img",
+     "src": "Pistache-en-Provence.jpg",
+     "alt": "Pistache en Provence"
+    },
+    "b020_img": {
+     "t": "img",
+     "src": "32391_1.jpg",
+     "alt": "logo chambres agriculture"
+    },
+    "b021_img": {
+     "t": "img",
+     "src": "symbiotik-logo.jpg",
+     "alt": "symbiotik logo"
+    },
+    "b022_img": {
+     "t": "img",
+     "src": "20210111_092504.jpg",
+     "alt": "En France Métropolitaine"
+    },
+    "b023_img": {
+     "t": "img",
+     "src": "IMG_8111.jpg",
+     "alt": "En France Métropolitaine"
+    },
+    "b024_img": {
+     "t": "img",
+     "src": "20200507_111728.jpg",
+     "alt": "Amandiers Aix En Provence"
+    },
+    "b025_img": {
+     "t": "img",
+     "src": "20210111_100046.jpg",
+     "alt": "En France Métropolitaine"
+    }
+   },
+   "extra_blocks": [],
+   "links": [
+    {
+     "href": "https://www.facebook.com/franceamande/",
+     "text": ""
+    },
+    {
+     "href": "https://www.pistacheenprovence.com/",
+     "text": ""
+    },
+    {
+     "href": "https://chambres-agriculture.fr/",
+     "text": ""
+    },
+    {
+     "href": "https://www.symbiotik.fr/",
+     "text": ""
+    }
+   ]
+  },
+  "guiana": {
+   "source_url": "https://www.amasisa.com/es/guayana-francesa/",
+   "title": "Guayana Francesa",
+   "description": "El problema en la Guayana Francesa Todo empezó con la observación sobre el terreno del impacto que la extracción de oro de aluvión tiene sobre las poblaciones locales y su entorno. Aunque el código minero exige la restauración de los cursos de agua al final de la explotación del yacimiento, sólo hay que replantar el […]",
+   "blocks": {
+    "b001_img": {
+     "t": "img",
+     "src": "minaverde.png",
+     "alt": "Minaverde logo"
+    },
+    "b002_h3": {
+     "t": "h3",
+     "text": "El problema en la Guayana Francesa"
+    },
+    "b003_text": {
+     "t": "text",
+     "text": "Todo empezó con la observación sobre el terreno del impacto que la extracción de oro de aluvión tiene sobre las poblaciones locales y su entorno. Aunque el código minero exige la restauración de los cursos de agua al final de la explotación del yacimiento, sólo hay que replantar el 30% de las zonas deforestadas, lo que deja al descubierto el 70% del suelo y la fauna. En estas tierras degradadas ya no hay «suelo» del que hablar, pues no hay materia orgánica. Si no se hace nada, el suelo no podrá reconstituirse y seguirá siendo un desierto biológico, excluyendo el retorno de una vegetación rica y compleja."
+    },
+    "b004_img": {
+     "t": "img",
+     "src": "E7A7441.jpg",
+     "alt": "Guyane française"
+    },
+    "b005_img": {
+     "t": "img",
+     "src": "MG_7032.jpg",
+     "alt": "Guyane française"
+    },
+    "b006_img": {
+     "t": "img",
+     "src": "20180921_100109.jpg",
+     "alt": "Guyane française"
+    },
+    "b007_img": {
+     "t": "img",
+     "src": "E7A7802.jpg",
+     "alt": "Guyane française"
+    },
+    "b008_h3": {
+     "t": "h3",
+     "text": "Nuestra respuesta: Minaverde"
+    },
+    "b009_p": {
+     "t": "p",
+     "text": "El proyecto Minaverde está dirigido por un grupo de empresarios de la reforestación que llevan varios años trabajando en la Amazonia y que desean poner en común sus conocimientos y experiencia para desarrollar una industria aurífera responsable que, como mínimo, restaure los ecosistemas más afectados. El núcleo de nuestro enfoque es centrarse primero en la vida del suelo, para iniciar un largo ciclo de restauración de la biodiversidad. El suelo es la base de la vida, ya que nutre el bosque y asegura su correcto desarrollo. Es el hogar de más del 80% de la biodiversidad terrestre. Así, al restaurar la actividad biológica del suelo, proporcionamos a las plantas todo lo que necesitan para su crecimiento y reactivamos el ciclo del bosque."
+    },
+    "b010_p": {
+     "t": "p",
+     "text": "Para ello, seleccionamos plantas locales que tienen la capacidad natural de desarrollarse en suelos degradados y acabar haciéndolos fértiles. Gracias a su rápido crecimiento, estas especies pioneras proporcionarán sombra y recrearán condiciones favorables para la instalación de otras especies forestales. La reforestación también contribuye a estabilizar los suelos y limitar su erosión, a preservar la calidad de los cursos de agua y a participar en el almacenamiento de carbono para reducir los gases de efecto invernadero."
+    },
+    "b011_h3": {
+     "t": "h3",
+     "text": "Nuestra trayectoria"
+    },
+    "b012_text": {
+     "t": "text",
+     "text": "Para hacer posible este proyecto de reforestación, hemos recurrido a toda la cadena de valor, para responsabilizar a los distintos actores, desde el minero hasta el consumidor, pasando por el refinador y el comprador. El Grupo Kering se ha comprometido a reforestar 100 hectáreas en 3 años. También hemos puesto en marcha un protocolo de biodiversidad que nos permite observar el retorno de ciertas especies «paraguas», además de controlar el crecimiento de las plantas."
+    },
+    "b013_h3": {
+     "t": "h3",
+     "text": "Nuestros socios"
+    },
+    "b014_img": {
+     "t": "img",
+     "src": "logo-solicaz.png",
+     "alt": "logo-solicaz"
+    },
+    "b015_img": {
+     "t": "img",
+     "src": "ecofog.jpg",
+     "alt": "logo ecofog"
+    },
+    "b016_img": {
+     "t": "img",
+     "src": "E7A7961.jpg",
+     "alt": "Guyane française"
+    },
+    "b017_img": {
+     "t": "img",
+     "src": "croisement-rivieres-solicaz.jpg",
+     "alt": "Guyane française"
+    },
+    "b018_img": {
+     "t": "img",
+     "src": "guyana.jpg",
+     "alt": "Guyane française"
+    },
+    "b019_img": {
+     "t": "img",
+     "src": "guyane.jpg",
+     "alt": "Guyane française"
+    }
+   },
+   "extra_blocks": [],
+   "links": [
+    {
+     "href": "https://www.mina-verde.fr/",
+     "text": "Minaverde"
+    },
+    {
+     "href": "https://www.solicaz.fr/",
+     "text": ""
+    },
+    {
+     "href": "https://www.ecofog.gf/",
+     "text": ""
+    }
+   ]
+  },
+  "value_chains": {
+   "source_url": "https://www.amasisa.com/es/creacion-de-cadenas-de-valor/",
+   "title": "Creación de cadenas de valor",
+   "description": "Desarrollamos proyectos agroecológicos, agroforestales y forestales de forma integral implicando a los actores del sector. Nos hacemos cargo de los proyectos a partir de un problema identificado para definir el perímetro global de las soluciones que aportamos. Si las consideraciones medioambientales y sociales están en el centro de nuestras preocupaciones, integramos todos los elementos exógenos […]",
+   "blocks": {
+    "b001_h1": {
+     "t": "h1",
+     "text": "Creación de cadenas de valor"
+    },
+    "b002_img": {
+     "t": "img",
+     "src": "20180324_091849.jpg",
+     "alt": "Pérou"
+    },
+    "b003_img": {
+     "t": "img",
+     "src": "amandes.png",
+     "alt": "amandes"
+    },
+    "b004_img": {
+     "t": "img",
+     "src": "jeune-pousse-croissance.jpg",
+     "alt": "jeune pousse croissance"
+    },
+    "b005_img": {
+     "t": "img",
+     "src": "bois.png",
+     "alt": "bois"
+    },
+    "b006_text": {
+     "t": "text",
+     "text": "Desarrollamos proyectos agroecológicos, agroforestales y forestales de forma integral implicando a los actores del sector. Nos hacemos cargo de los proyectos a partir de un problema identificado para definir el perímetro global de las soluciones que aportamos. Si las consideraciones medioambientales y sociales están en el centro de nuestras preocupaciones, integramos todos los elementos exógenos y endógenos al proyecto: las evoluciones climáticas, las condiciones y relaciones sociales, la legislación, los canales existentes, las necesidades del mercado, las infraestructuras existentes, para aportar la respuesta más justa y sostenible posible."
+    }
+   },
+   "extra_blocks": [],
+   "links": []
+  },
+  "agro_services": {
+   "source_url": "https://www.amasisa.com/es/servicios-agroecologicos/",
+   "title": "Servicios agroecológicos",
+   "description": "Diagnóstico de tierras Podemos buscar terrenos o hacer un diagnóstico de sus parcelas Perfil y análisis del suelo Análisis de oligoelementos y microbiología del suelo Inventario de biodiversidad y plantas bioindicadoras Estudio hidrológico Estudio topográfico, visión con dron Estudio de riesgos: climáticos, vecinales, entomológicos, bacterianos, metales pesados… Informe de síntesis y recomendaciones Adquisición o arrendamiento […]",
+   "blocks": {
+    "b001_h1": {
+     "t": "h1",
+     "text": "Servicios agroecológicos"
+    },
+    "b002_h3": {
+     "t": "h3",
+     "text": "Diagnóstico de tierras"
+    },
+    "b003_text": {
+     "t": "text",
+     "text": "Podemos buscar terrenos o hacer un diagnóstico de sus parcelas"
+    },
+    "b004_li": {
+     "t": "li",
+     "text": "Perfil y análisis del suelo"
+    },
+    "b005_li": {
+     "t": "li",
+     "text": "Análisis de oligoelementos y microbiología del suelo"
+    },
+    "b006_li": {
+     "t": "li",
+     "text": "Inventario de biodiversidad y plantas bioindicadoras"
+    },
+    "b007_li": {
+     "t": "li",
+     "text": "Estudio hidrológico"
+    },
+    "b008_li": {
+     "t": "li",
+     "text": "Estudio topográfico, visión con dron"
+    },
+    "b009_li": {
+     "t": "li",
+     "text": "Estudio de riesgos: climáticos, vecinales, entomológicos, bacterianos, metales pesados..."
+    },
+    "b010_li": {
+     "t": "li",
+     "text": "Informe de síntesis y recomendaciones"
+    },
+    "b011_img": {
+     "t": "img",
+     "src": "sol.png",
+     "alt": "étude du sol"
+    },
+    "b012_img": {
+     "t": "img",
+     "src": "laboratoire.png",
+     "alt": "laboratoire"
+    },
+    "b013_h3": {
+     "t": "h3",
+     "text": "Adquisición o arrendamiento de terrenos agrícolas"
+    },
+    "b014_li": {
+     "t": "li",
+     "text": "Negociación con los propietarios"
+    },
+    "b015_li": {
+     "t": "li",
+     "text": "Apoyo y asesoramiento en los trámites administrativos"
+    },
+    "b016_h3": {
+     "t": "h3",
+     "text": "Elaboración de un proyecto agroecológico"
+    },
+    "b017_li": {
+     "t": "li",
+     "text": "Diseño de la parcela"
+    },
+    "b018_li": {
+     "t": "li",
+     "text": "Elección de variedades e itinerario técnico"
+    },
+    "b019_li": {
+     "t": "li",
+     "text": "Diseño del sistema agroecológico"
+    },
+    "b020_li": {
+     "t": "li",
+     "text": "Propuesta de una herramienta de riego, KEYLINE"
+    },
+    "b021_li": {
+     "t": "li",
+     "text": "Presupuesto estimado"
+    },
+    "b022_li": {
+     "t": "li",
+     "text": "Cuestión comercial"
+    },
+    "b023_h3": {
+     "t": "h3",
+     "text": "Seguimiento de los factores agroecológicos"
+    },
+    "b024_li": {
+     "t": "li",
+     "text": "Medición de la evolución de los indicadores de biodiversidad: fauna y flora"
+    },
+    "b025_li": {
+     "t": "li",
+     "text": "Análisis y seguimiento de la fertilidad del suelo"
+    },
+    "b026_li": {
+     "t": "li",
+     "text": "Seguimiento del consumo de recursos hídricos"
+    },
+    "b027_li": {
+     "t": "li",
+     "text": "Creación de talleres: compost, biofertilizantes, bioles..."
+    },
+    "b028_h3": {
+     "t": "h3",
+     "text": "Calidad"
+    },
+    "b029_li": {
+     "t": "li",
+     "text": "Definición de los procedimientos de poscosecha: secado, fermentación, envasado"
+    },
+    "b030_li": {
+     "t": "li",
+     "text": "Gestión de los procedimientos de certificación"
+    },
+    "b031_h3": {
+     "t": "h3",
+     "text": "Impacto social (Perú)"
+    },
+    "b032_li": {
+     "t": "li",
+     "text": "Implementación de un plan de desarrollo social"
+    },
+    "b033_li": {
+     "t": "li",
+     "text": "Seguimiento y apoyo de los objetivos de inclusión y formación"
+    },
+    "b034_li": {
+     "t": "li",
+     "text": "Mantenimiento de las relaciones con los actores locales"
+    },
+    "b035_h3": {
+     "t": "h3",
+     "text": "Comercialización"
+    },
+    "b036_li": {
+     "t": "li",
+     "text": "Gestión de la logística"
+    },
+    "b037_li": {
+     "t": "li",
+     "text": "Puesta a disposición de la cartera de clientes"
+    },
+    "b038_li": {
+     "t": "li",
+     "text": "Gestión de la relación comercial"
+    },
+    "b039_h3": {
+     "t": "h3",
+     "text": "Implementación de un proyecto agroecológico"
+    },
+    "b040_li": {
+     "t": "li",
+     "text": "Compra de terrenos si es necesario"
+    },
+    "b041_li": {
+     "t": "li",
+     "text": "Contratación, gestión y coordinación del equipo sobre el terreno"
+    },
+    "b042_li": {
+     "t": "li",
+     "text": "Preparación del suelo, fertilización, plantación, mantenimiento, cosecha"
+    },
+    "b043_li": {
+     "t": "li",
+     "text": "Contratación de personal técnico y administrativo"
+    },
+    "b044_img": {
+     "t": "img",
+     "src": "E7A7965.jpg",
+     "alt": "Guyane française"
+    },
+    "b045_img": {
+     "t": "img",
+     "src": "20200507_111728.jpg",
+     "alt": "Amandiers Aix En Provence"
+    }
+   },
+   "extra_blocks": [],
+   "links": []
+  },
+  "innovation": {
+   "source_url": "https://www.amasisa.com/es/innovacion/",
+   "title": "Innovación",
+   "description": "Nuestros proyectos se basan en tres pilares: medioambiental, social y económico. Conseguir dar un lugar justo a cada uno de ellos, en un conjunto coherente y equilibrado, requiere innovación. Somos una empresa de economía social y solidaria (con certificado ESUS) que trabaja por un cambio de modelo agrícola. Nos implicamos en la construcción de canales […]",
+   "blocks": {
+    "b001_h1": {
+     "t": "h1",
+     "text": "Innovación"
+    },
+    "b002_img": {
+     "t": "img",
+     "src": "P3220129.jpg",
+     "alt": "Cacao Pérou"
+    },
+    "b003_img": {
+     "t": "img",
+     "src": "innovation-sol.png",
+     "alt": "Innovation sol"
+    },
+    "b004_img": {
+     "t": "img",
+     "src": "innovation-cacao-explication.png",
+     "alt": "innovation cacao explication"
+    },
+    "b005_img": {
+     "t": "img",
+     "src": "innovation-champs.png",
+     "alt": "Champs"
+    },
+    "b006_p": {
+     "t": "p",
+     "text": "Nuestros proyectos se basan en tres pilares: medioambiental, social y económico. Conseguir dar un lugar justo a cada uno de ellos, en un conjunto coherente y equilibrado, requiere innovación. Somos una empresa de economía social y solidaria (con certificado ESUS) que trabaja por un cambio de modelo agrícola. Nos implicamos en la construcción de canales éticos, sostenibles y económicamente viables para cada uno de los actores."
+    },
+    "b007_p": {
+     "t": "p",
+     "text": "También contribuimos a programas de I&D relacionados con cuestiones de producción, propiedad de la tierra y establecemos asociaciones experimentales sobre cuestiones de biodiversidad, producción de biofertilizantes y descontaminación del suelo. Nuestras soluciones son una síntesis de los numerosos intercambios que mantenemos con los investigadores, pero también con los agricultores, los transformadores, las regiones y las cámaras de agricultura, y los actores de la financiación solidaria. Cada proyecto es único y se adapta a un ecosistema complejo."
+    }
+   },
+   "extra_blocks": [],
+   "links": []
+  },
+  "trade": {
+   "source_url": "https://www.amasisa.com/es/el-comercio/",
+   "title": "El comercio",
+   "description": "Porque consideramos que los agricultores también tienen la responsabilidad de proteger el bien común, cultivamos y comercializamos únicamente frutos secos y granos de cacao procedentes de parcelas agroecológicas con un sabor de alta calidad: Agricultura ecológica: Nuestros frutos están en conversión o en Agricultura Ecológica certificada. Trazabilidad: Sólo ofrecemos productos procedentes de las tierras que […]",
+   "blocks": {
+    "b001_h1": {
+     "t": "h1",
+     "text": "El comercio"
+    },
+    "b002_img": {
+     "t": "img",
+     "src": "amande.png",
+     "alt": "Amandes"
+    },
+    "b003_img": {
+     "t": "img",
+     "src": "20190429_132308.jpg",
+     "alt": "Pérou"
+    },
+    "b004_img": {
+     "t": "img",
+     "src": "amandes.png",
+     "alt": "amandes"
+    },
+    "b005_img": {
+     "t": "img",
+     "src": "fruits.jpg",
+     "alt": "fruits"
+    },
+    "b006_text": {
+     "t": "text",
+     "text": "Porque consideramos que los agricultores también tienen la responsabilidad de proteger el bien común, cultivamos y comercializamos únicamente frutos secos y granos de cacao procedentes de parcelas agroecológicas con un sabor de alta calidad:"
+    },
+    "b007_li": {
+     "t": "li",
+     "text": "Agricultura ecológica:"
+    },
+    "b008_li": {
+     "t": "li",
+     "text": "Nuestros frutos están en conversión o en Agricultura Ecológica certificada."
+    },
+    "b009_li": {
+     "t": "li",
+     "text": "Trazabilidad:"
+    },
+    "b010_li": {
+     "t": "li",
+     "text": "Sólo ofrecemos productos procedentes de las tierras que gestionamos para ofrecer una trazabilidad total y poco frecuente en el mundo de la fruta."
+    },
+    "b011_li": {
+     "t": "li",
+     "text": "CO2 y H20:"
+    },
+    "b012_li": {
+     "t": "li",
+     "text": "Nos comprometemos a implementar itinerarios técnicos que favorezcan la fijación de CO2 y agua en el suelo y la planta."
+    },
+    "b013_li": {
+     "t": "li",
+     "text": "Biodiversidad:"
+    },
+    "b014_li": {
+     "t": "li",
+     "text": "Reorganizamos los espacios para promover el retorno y el mantenimiento de la biodiversidad."
+    },
+    "b015_li": {
+     "t": "li",
+     "text": "Trabajamos directamente, sin intermediarios, para fomentar el desarrollo de canales sostenibles"
+    },
+    "b016_li": {
+     "t": "li",
+     "text": "Trabajamos con transformadores y distribuidores mayoristas, así como con tiendas especializadas"
+    },
+    "b017_li": {
+     "t": "li",
+     "text": "Siempre que sea posible, favorecemos las cadenas de suministro cortas"
+    },
+    "b018_img": {
+     "t": "img",
+     "src": "20200220_211054.jpg",
+     "alt": "Cacao Perú"
+    }
+   },
+   "extra_blocks": [],
+   "links": []
+  },
+  "services_legacy": {
+   "source_url": null,
+   "title": "",
+   "description": "",
+   "blocks": {
+    "b001_h1": {
+     "t": "h1",
+     "text": ""
+    },
+    "b002_h1": {
+     "t": "h1",
+     "text": ""
+    },
+    "b003_img": {
+     "t": "img",
+     "src": "20170409_161238-1.jpg",
+     "alt": ""
+    },
+    "b004_img": {
+     "t": "img",
+     "src": "20190429_132308.jpg",
+     "alt": ""
+    },
+    "b005_img": {
+     "t": "img",
+     "src": "IMG_3782.jpg",
+     "alt": ""
+    },
+    "b006_img": {
+     "t": "img",
+     "src": "E7A8453.jpg",
+     "alt": ""
+    },
+    "b007_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b008_h1": {
+     "t": "h1",
+     "text": ""
+    },
+    "b009_img": {
+     "t": "img",
+     "src": "E7A7789.jpg",
+     "alt": ""
+    },
+    "b010_img": {
+     "t": "img",
+     "src": "P9110026.jpg",
+     "alt": ""
+    },
+    "b011_img": {
+     "t": "img",
+     "src": "20170408_105003.jpg",
+     "alt": ""
+    },
+    "b012_img": {
+     "t": "img",
+     "src": "E7A7965.jpg",
+     "alt": ""
+    },
+    "b013_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b014_li": {
+     "t": "li",
+     "text": ""
+    },
+    "b015_li": {
+     "t": "li",
+     "text": ""
+    },
+    "b016_li": {
+     "t": "li",
+     "text": ""
+    },
+    "b017_li": {
+     "t": "li",
+     "text": ""
+    },
+    "b018_li": {
+     "t": "li",
+     "text": ""
+    },
+    "b019_li": {
+     "t": "li",
+     "text": ""
+    },
+    "b020_h1": {
+     "t": "h1",
+     "text": ""
+    },
+    "b021_img": {
+     "t": "img",
+     "src": "20180324_091849.jpg",
+     "alt": ""
+    },
+    "b022_img": {
+     "t": "img",
+     "src": "P3230303.jpg",
+     "alt": ""
+    },
+    "b023_img": {
+     "t": "img",
+     "src": "PB210193.jpg",
+     "alt": ""
+    },
+    "b024_img": {
+     "t": "img",
+     "src": "E7A8381.jpg",
+     "alt": ""
+    },
+    "b025_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b026_p": {
+     "t": "p",
+     "text": ""
+    }
+   },
+   "extra_blocks": []
+  },
+  "almond": {
+   "source_url": "https://www.amasisa.com/es/las-almendras/",
+   "title": "Las almendras",
+   "description": "La almendra se produce en Francia desde el siglo XVI, principalmente en la Provenza, región productora de almendras y calissons. Se trata de un producto histórico de esta tierra. A pesar de que la producción en Francia es muy baja en comparación con su consumo, varios elementos hacen pensar que la oleaginosa favorita de los […]",
+   "blocks": {
+    "b001_img": {
+     "t": "img",
+     "src": "amandera.jpg",
+     "alt": "Amandera logo"
+    },
+    "b002_p": {
+     "t": "p",
+     "text": "La almendra se produce en Francia desde el siglo XVI, principalmente en la Provenza, región productora de almendras y calissons. Se trata de un producto histórico de esta tierra. A pesar de que la producción en Francia es muy baja en comparación con su consumo, varios elementos hacen pensar que la oleaginosa favorita de los franceses tiene un futuro prometedor."
+    },
+    "b003_p": {
+     "t": "p",
+     "text": "En efecto, la demanda de almendras aumenta año tras año: el consumo se ha duplicado en diez años en Francia y aumenta un 10% anual en todo el mundo. Pero si el consumo de almendras en Francia supera las 35.000 toneladas anuales, sólo produce 800, lo que sitúa a Francia en el 24º puesto mundial con el 0,007% de la producción mundial."
+    },
+    "b004_img": {
+     "t": "img",
+     "src": "amande.jpg",
+     "alt": "Amandes"
+    },
+    "b005_img": {
+     "t": "img",
+     "src": "20200311_120729.jpg",
+     "alt": "En France Métropolitaine"
+    },
+    "b006_img": {
+     "t": "img",
+     "src": "IMG_7992.jpg",
+     "alt": "Amandiers Aix En Provence"
+    },
+    "b007_img": {
+     "t": "img",
+     "src": "20210111_092504.jpg",
+     "alt": "En France Métropolitaine"
+    },
+    "b008_img": {
+     "t": "img",
+     "src": "20200311_120858.jpg",
+     "alt": "Amandiers Aix En Provence"
+    },
+    "b009_img": {
+     "t": "img",
+     "src": "pate-amande.jpg",
+     "alt": "Pâte amande"
+    },
+    "b010_img": {
+     "t": "img",
+     "src": "macaron-amande.jpg",
+     "alt": "Macarons amande"
+    },
+    "b011_img": {
+     "t": "img",
+     "src": "frangipane-amande.jpg",
+     "alt": "frangipane amande"
+    },
+    "b012_p": {
+     "t": "p",
+     "text": "La almendra es un fruto seco excelente para la salud. Es una fuente de vitamina E y B3, rica en minerales y oligoelementos como el potasio, el fósforo, el calcio y el magnesio. La almendra también es una fuente de proteínas y lípidos. Además, ayuda a regular el colesterol y a reducir la incidencia de enfermedades cardiovasculares. ¡Sólo hay buenas razones para comerlas!"
+    },
+    "b013_p": {
+     "t": "p",
+     "text": "Los productos a base de almendras, como la leche vegetal, los purés de frutos secos, las cremas para untar, la pasta de almendras, el calisson, el frangipane, el polvo de almendras y tantos otros, están ganando adeptos en las estanterías de los supermercados."
+    },
+    "b014_img": {
+     "t": "img",
+     "src": "20210111_091327.jpg",
+     "alt": "Amandiers Aix En Provence"
+    },
+    "b015_img": {
+     "t": "img",
+     "src": "IMG_8111.jpg",
+     "alt": "En France Métropolitaine"
+    },
+    "b016_h3": {
+     "t": "h3",
+     "text": "Póngase en contacto con nosotros para obtener más información"
+    },
+    "b017_img": {
+     "t": "img",
+     "src": "20210111_100046.jpg",
+     "alt": "En France Métropolitaine"
+    }
+   },
+   "extra_blocks": [],
+   "links": [
+    {
+     "href": "https://www.amasisa.com/en/contact/",
+     "text": "Póngase en contacto con nosotros para obtener más información"
+    }
+   ]
+  },
+  "hazelnut": {
+   "source_url": "https://www.amasisa.com/es/la-avellana/",
+   "title": "La avellana",
+   "description": "Francia es un pequeño productor de avellanas 11.000 toneladas al año (cáscara de avellana), lo que no representa más del 1% de la producción mundial. Importa más de 20.000 toneladas de avellanas, principalmente de Turquía (15.315 toneladas) e Italia (3.657 toneladas). Las avellanas no se producen en todas partes. Nosotros hemos optado por instalarnos en […]",
+   "blocks": {
+    "b001_img": {
+     "t": "img",
+     "src": "amandera.jpg",
+     "alt": "Amandera logo"
+    },
+    "b002_p": {
+     "t": "p",
+     "text": "Francia es un pequeño productor de avellanas 11.000 toneladas al año (cáscara de avellana), lo que no representa más del 1% de la producción mundial. Importa más de 20.000 toneladas de avellanas, principalmente de Turquía (15.315 toneladas) e Italia (3.657 toneladas)."
+    },
+    "b003_p": {
+     "t": "p",
+     "text": "Las avellanas no se producen en todas partes. Nosotros hemos optado por instalarnos en su cuenca preferida: el suroeste de Francia (Lot et Garonne, Duras)."
+    },
+    "b004_img": {
+     "t": "img",
+     "src": "lot-et-garonne.jpg",
+     "alt": "Lot et Garonne"
+    },
+    "b005_img": {
+     "t": "img",
+     "src": "noisette-croissance.jpg",
+     "alt": "Jeunes noisettes"
+    },
+    "b006_img": {
+     "t": "img",
+     "src": "noisetier.jpg",
+     "alt": "Noisetier"
+    },
+    "b007_img": {
+     "t": "img",
+     "src": "noisettes.jpg",
+     "alt": "Noisettes"
+    },
+    "b008_img": {
+     "t": "img",
+     "src": "fleur-noisette.jpg",
+     "alt": "Fleur noisette"
+    },
+    "b009_img": {
+     "t": "img",
+     "src": "transformation-noisette.jpg",
+     "alt": "Transformation de la noisette"
+    },
+    "b010_img": {
+     "t": "img",
+     "src": "huile-noisette.jpg",
+     "alt": "Huile de noisette"
+    },
+    "b011_img": {
+     "t": "img",
+     "src": "joualle.jpg",
+     "alt": "Joualle, Sud-Ouest de la France"
+    },
+    "b012_p": {
+     "t": "p",
+     "text": "La avellana es una de las semillas oleaginosas más ricas en ácido oleico omega-9, la avellana común es interesante desde el punto de vista nutricional por su aporte en proteínas, fibras alimentarias, su alto índice de potasio/sodio así como su riqueza en vitamina E y polifenoles antioxidantes."
+    },
+    "b013_p": {
+     "t": "p",
+     "text": "La Joualle: Nos inspiramos en La Joualle, que es un sistema ancestral practicado en el suroeste de Francia. La Joualle es un sistema de cultivo ecológico que combina el cultivo de la vid sobre árboles frutales y otros cultivos intercalados entre las filas de árboles."
+    },
+    "b014_img": {
+     "t": "img",
+     "src": "noisetier.jpg",
+     "alt": "Noisetier"
+    },
+    "b015_img": {
+     "t": "img",
+     "src": "lot-et-garonne.jpg",
+     "alt": "Lot et Garonne"
+    },
+    "b016_h3": {
+     "t": "h3",
+     "text": "Póngase en contacto con nosotros para obtener más información"
+    },
+    "b017_img": {
+     "t": "img",
+     "src": "noisette-croissance.jpg",
+     "alt": "Jeunes noisettes"
+    }
+   },
+   "extra_blocks": [],
+   "links": [
+    {
+     "href": "https://www.amasisa.com/en/contact/",
+     "text": "Póngase en contacto con nosotros para obtener más información"
+    }
+   ]
+  },
+  "cocoa": {
+   "source_url": "https://www.amasisa.com/es/cacao/",
+   "title": "Cacao",
+   "description": "Uno de los objetivos de nuestro proyecto es producir dos tipos de cacao, uno llamado «cacao de élite» y otro llamado «cacao grand cru«. La calidad del cacao puede dividirse en dos categorías principales: la llamada calidad física y la calidad organoléptica. Desde el punto de vista físico, nuestros dos tipos de cacao serán idénticos: […]",
+   "blocks": {
+    "b001_h1": {
+     "t": "h1",
+     "text": "Cacao"
+    },
+    "b002_p": {
+     "t": "p",
+     "text": "Uno de los objetivos de nuestro proyecto es producir dos tipos de cacao, uno llamado «cacao de élite» y otro llamado «cacao grand cru«."
+    },
+    "b003_p": {
+     "t": "p",
+     "text": "La calidad del cacao puede dividirse en dos categorías principales: la llamada calidad física y la calidad organoléptica."
+    },
+    "b004_p": {
+     "t": "p",
+     "text": "Desde el punto de vista físico, nuestros dos tipos de cacao serán idénticos: nuestra exigencia es producir el cacao de mejor calidad, llamado cacao de «grado 1» (o cacao de «grado C»). Se trata de un cacao con menos del 5% de granos dañados o rotos y con una tasa de fermentación de al menos el 90%."
+    },
+    "b005_p": {
+     "t": "p",
+     "text": "Desde el punto de vista organoléptico, nuestros dos tipos de cacao serán diferentes y no mostrarán los mismos aromas y notas. La razón principal de esta diferencia es la elección de las variedades y, en consecuencia, la fermentación posterior."
+    },
+    "b006_img": {
+     "t": "img",
+     "src": "amasisa.jpg",
+     "alt": "amasisa"
+    },
+    "b007_img": {
+     "t": "img",
+     "src": "P3220129.jpg",
+     "alt": "Cacao Pérou"
+    },
+    "b008_img": {
+     "t": "img",
+     "src": "20190429_100527.jpg",
+     "alt": "Cacao Pérou"
+    },
+    "b009_img": {
+     "t": "img",
+     "src": "IMG_9380.jpg",
+     "alt": "Cacao Pérou"
+    },
+    "b010_h3": {
+     "t": "h3",
+     "text": "Cacao Elite"
+    },
+    "b011_text": {
+     "t": "text",
+     "text": "Para nuestro cacao de élite, producimos un cacao fino con un volumen relativamente grande. Para esto, combinamos 4 variedades seleccionadas, es decir, procedentes de centros de investigación agronómica locales, cuya genética y comportamiento son perfectamente conocidos y documentados. La elección de estas variedades se basa en :"
+    },
+    "b012_li": {
+     "t": "li",
+     "text": "Su compatibilidad (en términos de polinización);"
+    },
+    "b013_li": {
+     "t": "li",
+     "text": "Su resistencia a las enfermedades comunes del cacao;"
+    },
+    "b014_li": {
+     "t": "li",
+     "text": "Su productividad, perfectamente conocida;"
+    },
+    "b015_li": {
+     "t": "li",
+     "text": "Su perfil aromático conocido, considerado fino;"
+    },
+    "b016_li": {
+     "t": "li",
+     "text": "Su compatibilidad desde el punto de vista del tratamiento postcosecha, para conseguir fermentaciones homogéneas."
+    },
+    "b017_h3": {
+     "t": "h3",
+     "text": "Cacao Grand Cru"
+    },
+    "b018_text": {
+     "t": "text",
+     "text": "Para nuestro cacao Grand Cru, la composición de nuestras parcelas es prácticamente la misma, utilizamos las mismas variedades seleccionadas, pero aumentamos la proporción de variedades locales, y con ello desplazamos el perfil organoléptico hacia zonas mucho más aromáticas y florales. La contrapartida de estas variedades es la incertidumbre de su productividad. Para compensar esta incertidumbre, mantenemos las variedades mencionadas cuyo rendimiento está controlado. Así tendremos un cacao que expresará de forma única el terruño de San Martín."
+    },
+    "b019_p": {
+     "t": "p",
+     "text": "Nuestro objetivo es valorizar estas variedades locales y crear un cacao de origen, como ya existe en en Piura, con las variedades «Porcelana«, y en Cuzco, con las variedades «Chuncho«."
+    },
+    "b020_img": {
+     "t": "img",
+     "src": "IMG_5111.jpg",
+     "alt": "Pérou"
+    },
+    "b021_img": {
+     "t": "img",
+     "src": "20200220_211054.jpg",
+     "alt": "Cacao Pérou"
+    },
+    "b022_h3": {
+     "t": "h3",
+     "text": "Póngase en contacto con nosotros para obtener más información"
+    },
+    "b023_img": {
+     "t": "img",
+     "src": "P2250627.jpg",
+     "alt": "Cacao Pérou"
+    }
+   },
+   "extra_blocks": [],
+   "links": [
+    {
+     "href": "https://www.amasisa.com/en/contact/",
+     "text": "Póngase en contacto con nosotros para obtener más información"
+    }
+   ]
+  },
+  "news_index": {
+   "source_url": "https://www.amasisa.com/es/category/noticias/",
+   "title": "Archives des Noticias",
+   "description": "",
+   "blocks": {
+    "b001_h1": {
+     "t": "h1",
+     "text": "News"
+    },
+    "b002_img": {
+     "t": "img",
+     "src": "amandes.jpg",
+     "alt": ""
+    },
+    "b003_h3": {
+     "t": "h3",
+     "text": "Amandera, una industria francesa de almendras ecológicas"
+    },
+    "b004_text": {
+     "t": "text",
+     "text": "Artículo en la revista Entreprendre, febrero-marzo 2022, por Lola Parra Craviotto."
+    },
+    "b005_img": {
+     "t": "img",
+     "src": "permaculture.jpg",
+     "alt": "permacultura"
+    },
+    "b006_h3": {
+     "t": "h3",
+     "text": "La empresa permanente"
+    },
+    "b007_text": {
+     "t": "text",
+     "text": "Perma-empresa: un concepto inspirado en la permacultura Entrevista RCF, l’éco des solutions, Patrick Lonchampt ESCUCHAR (fr)"
+    },
+    "b008_img": {
+     "t": "img",
+     "src": "amande.jpg",
+     "alt": "almendras"
+    },
+    "b009_h3": {
+     "t": "h3",
+     "text": "Repensar la agricultura y pasar a la acción"
+    },
+    "b010_text": {
+     "t": "text",
+     "text": "Con Amasisa, la economía social y solidaria y la agricultura sostenible van de la mano. Uno de los últimos proyectos de Amandera -que se pondrá en marcha en 2019 en"
+    },
+    "b011_img": {
+     "t": "img",
+     "src": "20200311_120858.jpg",
+     "alt": ""
+    },
+    "b012_h3": {
+     "t": "h3",
+     "text": ""
+    },
+    "b013_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b014_img": {
+     "t": "img",
+     "src": "champs-amandier.jpg",
+     "alt": ""
+    },
+    "b015_h3": {
+     "t": "h3",
+     "text": ""
+    },
+    "b016_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b017_img": {
+     "t": "img",
+     "src": "Amandiers-Aix-En-Provence.jpg",
+     "alt": ""
+    },
+    "b018_h3": {
+     "t": "h3",
+     "text": ""
+    },
+    "b019_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b020_img": {
+     "t": "img",
+     "src": "image4-2.png",
+     "alt": ""
+    },
+    "b021_h3": {
+     "t": "h3",
+     "text": ""
+    },
+    "b022_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b023_img": {
+     "t": "img",
+     "src": "image1.png",
+     "alt": ""
+    },
+    "b024_h3": {
+     "t": "h3",
+     "text": ""
+    },
+    "b025_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b026_img": {
+     "t": "img",
+     "src": "image4-1.png",
+     "alt": ""
+    },
+    "b027_h3": {
+     "t": "h3",
+     "text": ""
+    },
+    "b028_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b029_img": {
+     "t": "img",
+     "src": "image5.png",
+     "alt": ""
+    },
+    "b030_h3": {
+     "t": "h3",
+     "text": ""
+    },
+    "b031_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b032_img": {
+     "t": "img",
+     "src": "Une-vie-en-chocolat.jpg",
+     "alt": ""
+    },
+    "b033_h3": {
+     "t": "h3",
+     "text": ""
+    },
+    "b034_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b035_img": {
+     "t": "img",
+     "src": "Reflexion-de-jardinier.png",
+     "alt": ""
+    },
+    "b036_h3": {
+     "t": "h3",
+     "text": ""
+    },
+    "b037_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b038_img": {
+     "t": "img",
+     "src": "Repondons-a-lappel-de-la-foret.jpg",
+     "alt": ""
+    },
+    "b039_h3": {
+     "t": "h3",
+     "text": ""
+    },
+    "b040_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b041_img": {
+     "t": "img",
+     "src": "Les-conditions-dun-agrosysteme-a-cacao-performant.jpg",
+     "alt": ""
+    },
+    "b042_h3": {
+     "t": "h3",
+     "text": ""
+    },
+    "b043_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b044_img": {
+     "t": "img",
+     "src": "3920252831_6525d2e764_o-1080x540-1.jpg",
+     "alt": ""
+    },
+    "b045_h3": {
+     "t": "h3",
+     "text": ""
+    },
+    "b046_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b047_img": {
+     "t": "img",
+     "src": "20170409_165400-1-1080x540-1.jpg",
+     "alt": ""
+    },
+    "b048_h3": {
+     "t": "h3",
+     "text": ""
+    },
+    "b049_text": {
+     "t": "text",
+     "text": ""
+    }
+   },
+   "extra_blocks": [],
+   "links": [
+    {
+     "href": "https://www.amasisa.com/es/amandera-una-industria-francesa-de-almendras-ecologicas/",
+     "text": ""
+    },
+    {
+     "href": "https://www.amasisa.com/es/amandera-una-industria-francesa-de-almendras-ecologicas/",
+     "text": "Amandera, una industria francesa de almendras ecológicas"
+    },
+    {
+     "href": "https://www.amasisa.com/es/2022/02/",
+     "text": "22 de febrero de 2022"
+    },
+    {
+     "href": "https://www.amasisa.com/es/amandera-una-industria-francesa-de-almendras-ecologicas/",
+     "text": "En savoir plus"
+    },
+    {
+     "href": "https://www.amasisa.com/es/la-empresa-permanente/",
+     "text": ""
+    },
+    {
+     "href": "https://www.amasisa.com/es/la-empresa-permanente/",
+     "text": "La empresa permanente"
+    },
+    {
+     "href": "https://www.amasisa.com/es/2022/02/",
+     "text": "22 de febrero de 2022"
+    },
+    {
+     "href": "https://www.amasisa.com/es/la-empresa-permanente/",
+     "text": "En savoir plus"
+    },
+    {
+     "href": "https://www.amasisa.com/es/repensar-la-agricultura-y-pasar-a-la-accion/",
+     "text": ""
+    },
+    {
+     "href": "https://www.amasisa.com/es/repensar-la-agricultura-y-pasar-a-la-accion/",
+     "text": "Repensar la agricultura y pasar a la acción"
+    },
+    {
+     "href": "https://www.amasisa.com/es/2021/09/",
+     "text": "30 de septiembre de 2021"
+    },
+    {
+     "href": "https://www.amasisa.com/es/repensar-la-agricultura-y-pasar-a-la-accion/",
+     "text": "En savoir plus"
+    }
+   ]
+  },
+  "contact": {
+   "source_url": "https://www.amasisa.com/es/contacto/",
+   "title": "Contacto",
+   "description": "Nombre Correo electrónico Mensaje Enviar",
+   "blocks": {
+    "b001_h1": {
+     "t": "h1",
+     "text": "Contacto"
+    },
+    "b002_form": {
+     "t": "form",
+     "text": "Nombre Correo electrónico Mensaje Enviar"
+    },
+    "b003_img": {
+     "t": "img",
+     "src": "IMG_9380.jpg",
+     "alt": "Cacao Pérou"
+    },
+    "b004_img": {
+     "t": "img",
+     "src": "E7A7965.jpg",
+     "alt": "Guyane française"
+    },
+    "b005_img": {
+     "t": "img",
+     "src": "amande.jpg",
+     "alt": "Amandes"
+    },
+    "b006_img": {
+     "t": "img",
+     "src": "guyana.jpg",
+     "alt": "Guyane française"
+    }
+   },
+   "extra_blocks": [],
+   "links": []
+  },
+  "legal": {
+   "source_url": null,
+   "title": "",
+   "description": "",
+   "blocks": {
+    "b001_h1": {
+     "t": "h1",
+     "text": ""
+    },
+    "b002_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b003_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b004_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b005_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b006_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b007_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b008_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b009_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b010_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b011_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b012_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b013_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b014_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b015_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b016_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b017_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b018_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b019_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b020_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b021_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b022_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b023_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b024_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b025_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b026_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b027_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b028_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b029_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b030_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b031_p": {
+     "t": "p",
+     "text": ""
+    }
+   },
+   "extra_blocks": []
+  },
+  "cookies": {
+   "source_url": null,
+   "title": "",
+   "description": "",
+   "blocks": {
+    "b001_h1": {
+     "t": "h1",
+     "text": ""
+    },
+    "b002_h3": {
+     "t": "h3",
+     "text": ""
+    },
+    "b003_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b004_h3": {
+     "t": "h3",
+     "text": ""
+    },
+    "b005_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b006_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b007_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b008_li": {
+     "t": "li",
+     "text": ""
+    },
+    "b009_li": {
+     "t": "li",
+     "text": ""
+    },
+    "b010_h3": {
+     "t": "h3",
+     "text": ""
+    },
+    "b011_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b012_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b013_h3": {
+     "t": "h3",
+     "text": ""
+    },
+    "b014_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b015_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b016_li": {
+     "t": "li",
+     "text": ""
+    },
+    "b017_li": {
+     "t": "li",
+     "text": ""
+    },
+    "b018_h3": {
+     "t": "h3",
+     "text": ""
+    },
+    "b019_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b020_h3": {
+     "t": "h3",
+     "text": ""
+    },
+    "b021_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b022_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b023_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b024_li": {
+     "t": "li",
+     "text": ""
+    },
+    "b025_li": {
+     "t": "li",
+     "text": ""
+    },
+    "b026_li": {
+     "t": "li",
+     "text": ""
+    },
+    "b027_li": {
+     "t": "li",
+     "text": ""
+    },
+    "b028_li": {
+     "t": "li",
+     "text": ""
+    },
+    "b029_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b030_p": {
+     "t": "p",
+     "text": ""
+    }
+   },
+   "extra_blocks": []
+  },
+  "partners": {
+   "source_url": null,
+   "title": "",
+   "description": "",
+   "blocks": {
+    "b001_h1": {
+     "t": "h1",
+     "text": ""
+    },
+    "b002_h3": {
+     "t": "h3",
+     "text": ""
+    },
+    "b003_img": {
+     "t": "img",
+     "src": "logo-solicaz.png",
+     "alt": ""
+    },
+    "b004_img": {
+     "t": "img",
+     "src": "ecofog.jpg",
+     "alt": ""
+    },
+    "b005_img": {
+     "t": "img",
+     "src": "32391_1.jpg",
+     "alt": ""
+    },
+    "b006_img": {
+     "t": "img",
+     "src": "un-nouveau-site-et-un-nouveau-logo-pour-le-cirad_lightbox.jpg",
+     "alt": ""
+    },
+    "b007_img": {
+     "t": "img",
+     "src": "fourmi.jpg",
+     "alt": ""
+    },
+    "b008_img": {
+     "t": "img",
+     "src": "20180324_131606.jpg",
+     "alt": ""
+    },
+    "b009_h3": {
+     "t": "h3",
+     "text": ""
+    },
+    "b010_img": {
+     "t": "img",
+     "src": "Logo_dAmundi.png",
+     "alt": ""
+    },
+    "b011_img": {
+     "t": "img",
+     "src": "wiseed-header-blanc.png",
+     "alt": ""
+    },
+    "b012_img": {
+     "t": "img",
+     "src": "logo-credit-agricole-2.jpg",
+     "alt": ""
+    },
+    "b013_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b014_img": {
+     "t": "img",
+     "src": "Logo-Label-noir-fond-blanc-sans-contour.jpg",
+     "alt": ""
+    },
+    "b015_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b016_img": {
+     "t": "img",
+     "src": "Pistache-en-Provence.jpg",
+     "alt": ""
+    },
+    "b017_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b018_img": {
+     "t": "img",
+     "src": "index.png",
+     "alt": ""
+    },
+    "b019_img": {
+     "t": "img",
+     "src": "20210111_090611.jpg",
+     "alt": ""
+    }
+   },
+   "extra_blocks": []
+  },
+  "press": {
+   "source_url": null,
+   "title": "",
+   "description": "",
+   "blocks": {
+    "b001_h1": {
+     "t": "h1",
+     "text": ""
+    },
+    "b002_h2": {
+     "t": "h2",
+     "text": ""
+    },
+    "b003_img": {
+     "t": "img",
+     "src": "logo-1.png",
+     "alt": ""
+    },
+    "b004_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b005_img": {
+     "t": "img",
+     "src": "edito_logo_management.jpg",
+     "alt": ""
+    },
+    "b006_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b007_img": {
+     "t": "img",
+     "src": "agriculteur-provencal.png",
+     "alt": ""
+    },
+    "b008_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b009_img": {
+     "t": "img",
+     "src": "La-Provence.png",
+     "alt": ""
+    },
+    "b010_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b011_img": {
+     "t": "img",
+     "src": "bio-contact.png",
+     "alt": ""
+    },
+    "b012_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b013_img": {
+     "t": "img",
+     "src": "logo-la-croix-orange.png",
+     "alt": ""
+    },
+    "b014_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b015_img": {
+     "t": "img",
+     "src": "france-2.png",
+     "alt": ""
+    },
+    "b016_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b017_img": {
+     "t": "img",
+     "src": "E-LOGO-LP-192x60@2x.png",
+     "alt": ""
+    },
+    "b018_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b019_img": {
+     "t": "img",
+     "src": "gomet-logo.png",
+     "alt": ""
+    },
+    "b020_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b021_img": {
+     "t": "img",
+     "src": "MOUVEMENT-UP-1.png",
+     "alt": ""
+    },
+    "b022_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b023_img": {
+     "t": "img",
+     "src": "Le_Figaro_logo.svg_.png",
+     "alt": ""
+    },
+    "b024_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b025_img": {
+     "t": "img",
+     "src": "mr-mond_logo_exe_retina.jpg",
+     "alt": ""
+    },
+    "b026_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b027_img": {
+     "t": "img",
+     "src": "logo_next_finance.gif",
+     "alt": ""
+    },
+    "b028_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b029_img": {
+     "t": "img",
+     "src": "logo.png",
+     "alt": ""
+    },
+    "b030_p": {
+     "t": "p",
+     "text": ""
+    }
+   },
+   "extra_blocks": []
+  },
+  "jobs": {
+   "source_url": null,
+   "title": "",
+   "description": "",
+   "blocks": {
+    "b001_h1": {
+     "t": "h1",
+     "text": ""
+    },
+    "b002_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b003_h2": {
+     "t": "h2",
+     "text": ""
+    },
+    "b004_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b005_text": {
+     "t": "text",
+     "text": ""
+    }
+   },
+   "extra_blocks": []
+  }
+ },
+ "articles": {
+  "amandera-une-filiere-francaise-damandes-bio": {
+   "source_url": "https://www.amasisa.com/es/amandera-una-industria-francesa-de-almendras-ecologicas/",
+   "published": "2022-02-22",
+   "title": "Amandera, una industria francesa de almendras ecológicas",
+   "date_label": "Publicado el 22 de febrero de 2022",
+   "hero": {
+    "src": "amandes.jpg",
+    "alt": ""
+   },
+   "description": "Artículo en la revista Entreprendre, febrero-marzo 2022, por Lola Parra Craviotto.",
+   "body": {
+    "b001_p": {
+     "t": "p",
+     "text": "Artículo en la revista Entreprendre, febrero-marzo 2022, por Lola Parra Craviotto."
+    },
+    "b002_img": {
+     "t": "img",
+     "src": "Art-Management-2022.jpg",
+     "alt": "Article dans le magazine Entreprendre, de février-mars 2022, par Lola Parra Craviotto"
+    }
+   },
+   "extra_body": [
+    {
+     "t": "h2",
+     "text": "Entradas recomendadas"
+    },
+    {
+     "t": "img",
+     "src": "permaculture.jpg",
+     "alt": "permacultura"
+    },
+    {
+     "t": "h6",
+     "text": "La empresa permanente"
+    },
+    {
+     "t": "img",
+     "src": "amande.jpg",
+     "alt": "almendras"
+    },
+    {
+     "t": "h6",
+     "text": "Repensar la agricultura y pasar a la acción"
+    }
+   ]
+  },
+  "la-permaentreprise": {
+   "source_url": "https://www.amasisa.com/es/la-empresa-permanente/",
+   "published": "2022-02-22",
+   "title": "La empresa permanente",
+   "date_label": "Publicado el 22 de febrero de 2022",
+   "hero": {
+    "src": "permaculture.jpg",
+    "alt": "permacultura"
+   },
+   "description": "Perma-empresa: un concepto inspirado en la permacultura Entrevista RCF, l’éco des solutions, Patrick Lonchampt ESCUCHAR (fr)",
+   "body": {
+    "b001_p": {
+     "t": "p",
+     "text": "Perma-empresa: un concepto inspirado en la permacultura Entrevista RCF, l’éco des solutions, Patrick Lonchampt"
+    },
+    "b002_p": {
+     "t": "p",
+     "text": "ESCUCHAR (fr)"
+    },
+    "b003_a": {
+     "t": "a",
+     "href": "https://smartlink.ausha.co/l-eco-des-solutions/la-permaentreprise-un-concept-inspire-de-la-permaculture",
+     "text": "ESCUCHAR (fr)"
+    }
+   },
+   "extra_body": [
+    {
+     "t": "h2",
+     "text": "Entradas recomendadas"
+    },
+    {
+     "t": "img",
+     "src": "amandes.jpg",
+     "alt": ""
+    },
+    {
+     "t": "h6",
+     "text": "Amandera, una industria francesa de almendras ecológicas"
+    },
+    {
+     "t": "img",
+     "src": "amande.jpg",
+     "alt": "almendras"
+    },
+    {
+     "t": "h6",
+     "text": "Repensar la agricultura y pasar a la acción"
+    }
+   ]
+  },
+  "repenser-lagriculture-et-agir": {
+   "source_url": "https://www.amasisa.com/es/repensar-la-agricultura-y-pasar-a-la-accion/",
+   "published": "2021-09-30",
+   "title": "Repensar la agricultura y pasar a la acción",
+   "date_label": "Publicado el 30 de septiembre de 2021",
+   "hero": {
+    "src": "amande.jpg",
+    "alt": "almendras"
+   },
+   "description": "Con Amasisa, la economía social y solidaria y la agricultura sostenible van de la mano. Uno de los últimos proyectos de Amandera -que se pondrá en marcha en 2019 en el Pays d’Aix- tiene como objetivo un modelo de huerto de almendros resiliente. Artículo de «L’Agriculteur provençal» del viernes 24 de septiembre de 2021 Ver […]",
+   "body": {
+    "b001_p": {
+     "t": "p",
+     "text": "Con Amasisa, la economía social y solidaria y la agricultura sostenible van de la mano. Uno de los últimos proyectos de Amandera -que se pondrá en marcha en 2019 en el Pays d’Aix- tiene como objetivo un modelo de huerto de almendros resiliente."
+    },
+    "b002_img": {
+     "t": "img",
+     "src": "agriculteur-provencal-24092021.jpg",
+     "alt": "agriculteur-provencal-24092021"
+    },
+    "b003_p": {
+     "t": "p",
+     "text": "Artículo de «L’Agriculteur provençal» del viernes 24 de septiembre de 2021 Ver el artículo (PDF) – fr"
+    },
+    "b004_a": {
+     "t": "a",
+     "href": "https://www.amasisa.com/wp-content/uploads/1952_agriculteur-provencal-24092021.pdf",
+     "text": "Ver el artículo (PDF) – fr"
+    }
+   },
+   "extra_body": [
+    {
+     "t": "h2",
+     "text": "Entradas recomendadas"
+    },
+    {
+     "t": "img",
+     "src": "amandes.jpg",
+     "alt": ""
+    },
+    {
+     "t": "h6",
+     "text": "Amandera, una industria francesa de almendras ecológicas"
+    },
+    {
+     "t": "img",
+     "src": "permaculture.jpg",
+     "alt": "permacultura"
+    },
+    {
+     "t": "h6",
+     "text": "La empresa permanente"
+    }
+   ]
+  },
+  "amandera-leve-1me-aupres-de-partenaires-financiers-engages-pour-developper-ses-filieres-amandes-et-noisettes-bio-francaises": {
+   "source_url": null,
+   "published": "2021-09-04",
+   "title": "",
+   "date_label": "",
+   "hero": {
+    "src": "20200311_120858.jpg",
+    "alt": "Amandiers Aix En Provence"
+   },
+   "description": "",
+   "body": {
+    "b001_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b002_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b003_a": {
+     "t": "a",
+     "href": "https://ingrebio.fr/2021/07/27/amandera-leve-1me-partenaires-developper-filieres-amandes-noisettes-bio-francaises/",
+     "text": ""
+    }
+   },
+   "extra_body": []
+  },
+  "des-amandes-provencales-pour-repenser-lagriculture": {
+   "source_url": null,
+   "published": "2021-08-30",
+   "title": "",
+   "date_label": "",
+   "hero": {
+    "src": "champs-amandier.jpg",
+    "alt": "Champs amandiers"
+   },
+   "description": "",
+   "body": {
+    "b001_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b002_a": {
+     "t": "a",
+     "href": "https://www.laprovence.com/article/ecoplanete/6435056/des-amandes-provencales-pour-repenser-lagriculture.html",
+     "text": ""
+    },
+    "b003_img": {
+     "t": "img",
+     "src": "La-provence-2021.jpg",
+     "alt": ""
+    },
+    "b004_p": {
+     "t": "p",
+     "text": ""
+    }
+   },
+   "extra_body": []
+  },
+  "quelle-finance-pour-lagriculture-regenerative": {
+   "source_url": null,
+   "published": "2020-10-15",
+   "title": "",
+   "date_label": "",
+   "hero": {
+    "src": "Amandiers-Aix-En-Provence.jpg",
+    "alt": "En France Métropolitaine"
+   },
+   "description": "",
+   "body": {
+    "b001_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b002_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b003_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b004_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b005_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b006_img": {
+     "t": "img",
+     "src": "IMG_8111.jpg",
+     "alt": ""
+    },
+    "b007_img": {
+     "t": "img",
+     "src": "20200311_120858.jpg",
+     "alt": ""
+    },
+    "b008_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b009_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b010_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b011_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b012_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b013_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b014_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b015_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b016_a": {
+     "t": "a",
+     "href": "https://www.wiseed.com/fr/projet/33115123-amandera",
+     "text": ""
+    },
+    "b017_img": {
+     "t": "img",
+     "src": "20191219_085501.jpg",
+     "alt": ""
+    },
+    "b018_img": {
+     "t": "img",
+     "src": "alexandre.jpg",
+     "alt": ""
+    },
+    "b019_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b020_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b021_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b022_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b023_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b024_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b025_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b026_img": {
+     "t": "img",
+     "src": "IMG_8111.jpg",
+     "alt": ""
+    },
+    "b027_img": {
+     "t": "img",
+     "src": "20200311_120858.jpg",
+     "alt": ""
+    },
+    "b028_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b029_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b030_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b031_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b032_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b033_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b034_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b035_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b036_a": {
+     "t": "a",
+     "href": "https://www.wiseed.com/fr/projet/33115123-amandera",
+     "text": ""
+    },
+    "b037_img": {
+     "t": "img",
+     "src": "20191219_085501.jpg",
+     "alt": ""
+    },
+    "b038_img": {
+     "t": "img",
+     "src": "alexandre.jpg",
+     "alt": ""
+    },
+    "b039_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b040_text": {
+     "t": "text",
+     "text": ""
+    }
+   },
+   "extra_body": []
+  },
+  "champignons-champions": {
+   "source_url": null,
+   "published": "2020-09-17",
+   "title": "",
+   "date_label": "",
+   "hero": {
+    "src": "image4-2.png",
+    "alt": "Mycélium"
+   },
+   "description": "",
+   "body": {
+    "b001_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b002_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b003_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b004_img": {
+     "t": "img",
+     "src": "image1-1.png",
+     "alt": ""
+    },
+    "b005_figcaption": {
+     "t": "figcaption",
+     "text": ""
+    },
+    "b006_img": {
+     "t": "img",
+     "src": "image4-2.png",
+     "alt": ""
+    },
+    "b007_figcaption": {
+     "t": "figcaption",
+     "text": ""
+    },
+    "b008_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b009_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b010_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b011_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b012_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b013_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b014_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b015_img": {
+     "t": "img",
+     "src": "augustin.jpg",
+     "alt": ""
+    },
+    "b016_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b017_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b018_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b019_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b020_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b021_img": {
+     "t": "img",
+     "src": "image1-1.png",
+     "alt": ""
+    },
+    "b022_figcaption": {
+     "t": "figcaption",
+     "text": ""
+    },
+    "b023_img": {
+     "t": "img",
+     "src": "image4-2.png",
+     "alt": ""
+    },
+    "b024_figcaption": {
+     "t": "figcaption",
+     "text": ""
+    },
+    "b025_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b026_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b027_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b028_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b029_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b030_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b031_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b032_img": {
+     "t": "img",
+     "src": "augustin.jpg",
+     "alt": ""
+    },
+    "b033_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b034_text": {
+     "t": "text",
+     "text": ""
+    }
+   },
+   "extra_body": []
+  },
+  "abeilles-de-vert": {
+   "source_url": null,
+   "published": "2020-09-10",
+   "title": "",
+   "date_label": "",
+   "hero": {
+    "src": "image1.png",
+    "alt": "Le Syrphe Eupeodes corollae"
+   },
+   "description": "",
+   "body": {
+    "b001_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b002_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b003_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b004_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b005_img": {
+     "t": "img",
+     "src": "image2-1.png",
+     "alt": ""
+    },
+    "b006_figcaption": {
+     "t": "figcaption",
+     "text": ""
+    },
+    "b007_img": {
+     "t": "img",
+     "src": "image5-1.png",
+     "alt": ""
+    },
+    "b008_figcaption": {
+     "t": "figcaption",
+     "text": ""
+    },
+    "b009_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b010_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b011_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b012_img": {
+     "t": "img",
+     "src": "image3-2.png",
+     "alt": ""
+    },
+    "b013_figcaption": {
+     "t": "figcaption",
+     "text": ""
+    },
+    "b014_img": {
+     "t": "img",
+     "src": "image1.png",
+     "alt": ""
+    },
+    "b015_figcaption": {
+     "t": "figcaption",
+     "text": ""
+    },
+    "b016_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b017_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b018_a": {
+     "t": "a",
+     "href": "https://bit.ly/3khrhMO",
+     "text": ""
+    },
+    "b019_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b020_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b021_a": {
+     "t": "a",
+     "href": "https://www.insectes-france.fr/",
+     "text": ""
+    },
+    "b022_a": {
+     "t": "a",
+     "href": "https://www.abeillessauvages.com/",
+     "text": ""
+    },
+    "b023_img": {
+     "t": "img",
+     "src": "augustin.jpg",
+     "alt": ""
+    },
+    "b024_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b025_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b026_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b027_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b028_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b029_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b030_img": {
+     "t": "img",
+     "src": "image2-1.png",
+     "alt": ""
+    },
+    "b031_figcaption": {
+     "t": "figcaption",
+     "text": ""
+    },
+    "b032_img": {
+     "t": "img",
+     "src": "image5-1.png",
+     "alt": ""
+    },
+    "b033_figcaption": {
+     "t": "figcaption",
+     "text": ""
+    },
+    "b034_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b035_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b036_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b037_img": {
+     "t": "img",
+     "src": "image3-2.png",
+     "alt": ""
+    },
+    "b038_figcaption": {
+     "t": "figcaption",
+     "text": ""
+    },
+    "b039_img": {
+     "t": "img",
+     "src": "image1.png",
+     "alt": ""
+    },
+    "b040_figcaption": {
+     "t": "figcaption",
+     "text": ""
+    },
+    "b041_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b042_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b043_a": {
+     "t": "a",
+     "href": "https://bit.ly/3khrhMO",
+     "text": ""
+    },
+    "b044_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b045_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b046_a": {
+     "t": "a",
+     "href": "https://www.insectes-france.fr/",
+     "text": ""
+    },
+    "b047_a": {
+     "t": "a",
+     "href": "https://www.abeillessauvages.com/",
+     "text": ""
+    },
+    "b048_img": {
+     "t": "img",
+     "src": "augustin.jpg",
+     "alt": ""
+    },
+    "b049_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b050_text": {
+     "t": "text",
+     "text": ""
+    }
+   },
+   "extra_body": []
+  },
+  "le-commerce-equitable-nord-nord-pour-developper-lagroecologie": {
+   "source_url": null,
+   "published": "2020-08-27",
+   "title": "",
+   "date_label": "",
+   "hero": {
+    "src": "image4-1.png",
+    "alt": "Commerce équitable"
+   },
+   "description": "",
+   "body": {
+    "b001_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b002_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b003_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b004_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b005_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b006_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b007_a": {
+     "t": "a",
+     "href": "https://bit.ly/3khrhMO",
+     "text": ""
+    },
+    "b008_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b009_img": {
+     "t": "img",
+     "src": "image4-1.png",
+     "alt": ""
+    },
+    "b010_figcaption": {
+     "t": "figcaption",
+     "text": ""
+    },
+    "b011_a": {
+     "t": "a",
+     "href": "https://www.commercequitable.org/wp-content/uploads/le-commerce-equitable/infographie_chiffres2018.pdf",
+     "text": ""
+    },
+    "b012_img": {
+     "t": "img",
+     "src": "image3-1.png",
+     "alt": ""
+    },
+    "b013_figcaption": {
+     "t": "figcaption",
+     "text": ""
+    },
+    "b014_a": {
+     "t": "a",
+     "href": "https://www.economie.gouv.fr/nouvelle-definition-commerce-equitable-fixee-par-decret#",
+     "text": ""
+    },
+    "b015_img": {
+     "t": "img",
+     "src": "remy.jpg",
+     "alt": ""
+    },
+    "b016_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b017_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b018_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b019_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b020_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b021_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b022_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b023_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b024_a": {
+     "t": "a",
+     "href": "https://bit.ly/3khrhMO",
+     "text": ""
+    },
+    "b025_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b026_img": {
+     "t": "img",
+     "src": "image4-1.png",
+     "alt": ""
+    },
+    "b027_figcaption": {
+     "t": "figcaption",
+     "text": ""
+    },
+    "b028_a": {
+     "t": "a",
+     "href": "https://www.commercequitable.org/wp-content/uploads/le-commerce-equitable/infographie_chiffres2018.pdf",
+     "text": ""
+    },
+    "b029_img": {
+     "t": "img",
+     "src": "image3-1.png",
+     "alt": ""
+    },
+    "b030_figcaption": {
+     "t": "figcaption",
+     "text": ""
+    },
+    "b031_a": {
+     "t": "a",
+     "href": "https://www.economie.gouv.fr/nouvelle-definition-commerce-equitable-fixee-par-decret#",
+     "text": ""
+    },
+    "b032_img": {
+     "t": "img",
+     "src": "remy.jpg",
+     "alt": ""
+    },
+    "b033_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b034_text": {
+     "t": "text",
+     "text": ""
+    }
+   },
+   "extra_body": []
+  },
+  "arbre-fruitier-formes-libres-et-formes-jardinees": {
+   "source_url": null,
+   "published": "2020-08-12",
+   "title": "",
+   "date_label": "",
+   "hero": {
+    "src": "image5.png",
+    "alt": "Taille de fructification du pommier"
+   },
+   "description": "",
+   "body": {
+    "b001_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b002_img": {
+     "t": "img",
+     "src": "image4.png",
+     "alt": ""
+    },
+    "b003_figcaption": {
+     "t": "figcaption",
+     "text": ""
+    },
+    "b004_img": {
+     "t": "img",
+     "src": "image2.png",
+     "alt": ""
+    },
+    "b005_figcaption": {
+     "t": "figcaption",
+     "text": ""
+    },
+    "b006_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b007_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b008_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b009_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b010_img": {
+     "t": "img",
+     "src": "image3.png",
+     "alt": ""
+    },
+    "b011_figcaption": {
+     "t": "figcaption",
+     "text": ""
+    },
+    "b012_img": {
+     "t": "img",
+     "src": "image7.png",
+     "alt": ""
+    },
+    "b013_figcaption": {
+     "t": "figcaption",
+     "text": ""
+    },
+    "b014_img": {
+     "t": "img",
+     "src": "image5.png",
+     "alt": ""
+    },
+    "b015_figcaption": {
+     "t": "figcaption",
+     "text": ""
+    },
+    "b016_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b017_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b018_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b019_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b020_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b021_a": {
+     "t": "a",
+     "href": "https://bit.ly/3khrhMO",
+     "text": ""
+    },
+    "b022_img": {
+     "t": "img",
+     "src": "augustin.jpg",
+     "alt": ""
+    },
+    "b023_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b024_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b025_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b026_img": {
+     "t": "img",
+     "src": "image4.png",
+     "alt": ""
+    },
+    "b027_figcaption": {
+     "t": "figcaption",
+     "text": ""
+    },
+    "b028_img": {
+     "t": "img",
+     "src": "image2.png",
+     "alt": ""
+    },
+    "b029_figcaption": {
+     "t": "figcaption",
+     "text": ""
+    },
+    "b030_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b031_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b032_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b033_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b034_img": {
+     "t": "img",
+     "src": "image3.png",
+     "alt": ""
+    },
+    "b035_figcaption": {
+     "t": "figcaption",
+     "text": ""
+    },
+    "b036_img": {
+     "t": "img",
+     "src": "image7.png",
+     "alt": ""
+    },
+    "b037_figcaption": {
+     "t": "figcaption",
+     "text": ""
+    },
+    "b038_img": {
+     "t": "img",
+     "src": "image5.png",
+     "alt": ""
+    },
+    "b039_figcaption": {
+     "t": "figcaption",
+     "text": ""
+    },
+    "b040_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b041_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b042_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b043_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b044_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b045_a": {
+     "t": "a",
+     "href": "https://bit.ly/3khrhMO",
+     "text": ""
+    },
+    "b046_img": {
+     "t": "img",
+     "src": "augustin.jpg",
+     "alt": ""
+    },
+    "b047_text": {
+     "t": "text",
+     "text": ""
+    },
+    "b048_text": {
+     "t": "text",
+     "text": ""
+    }
+   },
+   "extra_body": []
+  },
+  "une-vie-en-chocolat": {
+   "source_url": null,
+   "published": "2019-08-16",
+   "title": "",
+   "date_label": "",
+   "hero": {
+    "src": "Une-vie-en-chocolat.jpg",
+    "alt": "Une vie en chocolat"
+   },
+   "description": "",
+   "body": {
+    "b001_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b002_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b003_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b004_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b005_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b006_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b007_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b008_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b009_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b010_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b011_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b012_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b013_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b014_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b015_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b016_p": {
+     "t": "p",
+     "text": ""
+    }
+   },
+   "extra_body": []
+  },
+  "reflexion-de-jardinier": {
+   "source_url": null,
+   "published": "2019-04-12",
+   "title": "",
+   "date_label": "",
+   "hero": {
+    "src": "Reflexion-de-jardinier.png",
+    "alt": "Réflexion de jardinier"
+   },
+   "description": "",
+   "body": {
+    "b001_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b002_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b003_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b004_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b005_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b006_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b007_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b008_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b009_p": {
+     "t": "p",
+     "text": ""
+    }
+   },
+   "extra_body": []
+  },
+  "repondons-a-lappel-de-la-foret": {
+   "source_url": null,
+   "published": "2018-11-05",
+   "title": "",
+   "date_label": "",
+   "hero": {
+    "src": "Repondons-a-lappel-de-la-foret.jpg",
+    "alt": "Répondons à l’appel de la forêt"
+   },
+   "description": "",
+   "body": {
+    "b001_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b002_a": {
+     "t": "a",
+     "href": "http://www.forosocialpanamazonico.com/en/",
+     "text": ""
+    },
+    "b003_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b004_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b005_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b006_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b007_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b008_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b009_p": {
+     "t": "p",
+     "text": ""
+    }
+   },
+   "extra_body": []
+  },
+  "les-conditions-dun-agrosysteme-a-cacao-performant": {
+   "source_url": null,
+   "published": "2018-05-02",
+   "title": "",
+   "date_label": "",
+   "hero": {
+    "src": "Les-conditions-dun-agrosysteme-a-cacao-performant.jpg",
+    "alt": "Les conditions d'un agrosystème à cacao performant"
+   },
+   "description": "",
+   "body": {
+    "b001_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b002_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b003_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b004_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b005_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b006_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b007_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b008_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b009_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b010_p": {
+     "t": "p",
+     "text": ""
+    }
+   },
+   "extra_body": []
+  },
+  "la-vie-secrete-des-forets-tropicales": {
+   "source_url": null,
+   "published": "2017-09-27",
+   "title": "",
+   "date_label": "",
+   "hero": {
+    "src": "3920252831_6525d2e764_o-1080x540-1.jpg",
+    "alt": "La vie secrète des forêts tropicales"
+   },
+   "description": "",
+   "body": {
+    "b001_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b002_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b003_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b004_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b005_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b006_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b007_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b008_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b009_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b010_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b011_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b012_p": {
+     "t": "p",
+     "text": ""
+    }
+   },
+   "extra_body": []
+  },
+  "lagriculture-andine-nest-elle-pas-inspirante": {
+   "source_url": null,
+   "published": "2017-04-24",
+   "title": "",
+   "date_label": "",
+   "hero": {
+    "src": "20170409_165400-1-1080x540-1.jpg",
+    "alt": "L’agriculture andine n’est-elle pas inspirante ?"
+   },
+   "description": "",
+   "body": {
+    "b001_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b002_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b003_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b004_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b005_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b006_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b007_p": {
+     "t": "p",
+     "text": ""
+    },
+    "b008_a": {
+     "t": "a",
+     "href": "https://www.wiseed.com/fr/projet/12256766-forestera",
+     "text": ""
+    }
+   },
+   "extra_body": []
+  }
+ },
+ "catalog": {
+  "cover": {
+   "p": 1,
+   "tagline": "Un cacao nacido de la regeneración de los ecosistemas peruanos",
+   "label": "Catálogo"
+  },
+  "origin": {
+   "p": 2,
+   "title": "AMASISA, restaurar y valorar localmente",
+   "paragraphs": [
+    "La región San Martín, primera productora de cacao en Perú. Uno de los centros genéticos de cacaos nativos peruanos.",
+    "Frontera entre la sierra y la selva, sus paisajes de montaña son ideales para el café y el cacao.",
+    "La Provincia El Dorado saca su nombre de la riqueza de su fauna y flora, como diversos árboles de valor, con suelos ricos donde todo podría crecer.",
+    "Nuestra región es una de las más deforestadas para la agricultura; en este contexto, trabajamos para restaurar los suelos, recuperar la biodiversidad y, con ello, aumentar la captura de carbono.",
+    "Nuestros proyectos se desarrollan en la cuenca hidrográfica de la comunidad de Ishichihui y Agua Blanca y se basan en una dinámica paisajística alternativa a la que se observa en la región.",
+    "Hemos diseñado un sistema agroforestal que integra las singularidades locales. Se trata de asociar la producción de variedades de cacao fino y aromático a los puntos de anclaje de la biodiversidad existentes, a las funciones faunísticas y florísticas presentes en los corredores ecológicos, ríos y bosques. Se construye así una sucesión vegetal que conduzca, a largo plazo, a un espacio agroforestal diversificado y productivo, sobre un suelo que recupera progresivamente su fertilidad. Esas variedades son todas procedentes de genética endémica del norte de Perú, adaptadas perfectamente a este entorno.",
+    "De este trabajo sale un cacao de excepción, seleccionado desde la cosecha para sacar el mejor perfil aromático de cada variedad. Con este grano, disponible para los chocolateros que quieren trabajar un producto con impacto, sacamos nuestra propia gama de chocolates y derivados, mostrando el potencial de nuestro cacao de especialidad."
+   ]
+  },
+  "cycle": {
+   "p": 2,
+   "title": "Ciclo del sistema agroforestal",
+   "_note": "El catálogo solo da los 6 rótulos del ciclo (sin texto explicativo por paso). No se inventan descripciones.",
+   "steps": [
+    {
+     "text": "Restauración de suelo",
+     "id": "suelo"
+    },
+    {
+     "text": "Siembra del SAF",
+     "id": "saf"
+    },
+    {
+     "text": "Aprovechamiento de los coproductos",
+     "id": "coproductos"
+    },
+    {
+     "text": "Postcosecha adaptada",
+     "id": "postcosecha"
+    },
+    {
+     "text": "Trazabilidad y análisis",
+     "id": "trazabilidad"
+    },
+    {
+     "text": "Cacao con impacto y alta calidad",
+     "id": "impacto"
+    }
+   ]
+  },
+  "products_intro": {
+   "p": 4,
+   "title": "Productos",
+   "text": "Todos los productos AMASISA están producidos a partir de nuestro grano fino de especialidad de origen de nuestra Finca en San José de Sisa (San Martín, Perú), un cacao de agroforestería que permite la regeneración de áreas degradadas y un impacto directo para las familias locales. Cada chocolate está elaborado a partir de una variedad de cacao diferente, que aporta un sabor específico."
+  },
+  "ranges": [
+   {
+    "id": "armonia",
+    "p": 4,
+    "percent": "70 %",
+    "name": "Gama Armonía",
+    "text": "Una gama de placer a 70 %, donde se puede apreciar cada variedad de cacao, su aroma y sus características propias en cada uno de los chocolates. Un chocolate a disfrutar sin perder el gusto de conocer la diversidad de los cacaos de San Martín.",
+    "items": [
+     {
+      "id": "armonia-tableta-45",
+      "img": "armonia-tabletas-45gr.png",
+      "weight": "45 g",
+      "name": "Tableta Gran Cru Armonía 45 gr",
+      "text": "En presentación individual de Alegría, Bello Horizonte, Vista Alegre o La Florida"
+     },
+     {
+      "id": "armonia-tableta-18",
+      "img": "armonia-tabletas-18gr.png",
+      "weight": "18 g",
+      "name": "Tableta Gran Cru Armonía 18 gr",
+      "text": "En presentación individual de Alegría, Bello Horizonte, Vista Alegre o Capirona"
+     },
+     {
+      "id": "armonia-coffret-libro-18",
+      "img": "armonia-coffret-libro-18gr.png",
+      "weight": "4 × 18 g",
+      "name": "Coffret Libro Armonía 18 gr",
+      "text": "Las 4 variedades en un coffret simple y elegante, acompañado de su librete de información sobre los chocolates"
+     },
+     {
+      "id": "armonia-coffret-grancru-18",
+      "img": "armonia-coffret-gran-cru-18gr.png",
+      "weight": "4 × 18 g",
+      "name": "Coffret Gran Cru Armonía 18 gr",
+      "text": "Las 4 variedades en su coffret de joya, acompañado de su librete de información sobre los chocolates y su historia local"
+     }
+    ]
+   },
+   {
+    "id": "absoluto",
+    "p": 5,
+    "percent": "88 %",
+    "name": "Gama Absoluto",
+    "text": "Una gama de degustación a 88 %, donde se puede apreciar cada variedad de cacao, su aroma y sus características propias en cada uno de los chocolates. Como un vino Gran Cru, se siente el trabajo desde el campo hacia el producto, con cuidado de cada etapa para revelar sabores y carácter del grano.",
+    "items": [
+     {
+      "id": "absoluto-tableta-18",
+      "img": "absoluto-tabletas-18gr.png",
+      "weight": "18 g",
+      "name": "Tableta Gran Cru Absoluto 18 gr",
+      "text": "En presentación individual de Alegría, Bello Horizonte, Vista Alegre o Capirona"
+     },
+     {
+      "id": "absoluto-tableta-30",
+      "img": "absoluto-tabletas-30gr.png",
+      "weight": "30 g",
+      "name": "Tableta Gran Cru Absoluto 30 gr",
+      "text": "En presentación individual de Alegría, Bello Horizonte, Vista Alegre o Capirona"
+     },
+     {
+      "id": "absoluto-coffret-libro-18",
+      "img": "absoluto-coffret-libro-18gr.png",
+      "weight": "4 × 18 g",
+      "name": "Coffret Libro Absoluto 18 gr",
+      "text": "Las 4 variedades en un coffret simple y elegante, acompañado de su librete de información sobre los chocolates"
+     },
+     {
+      "id": "absoluto-coffret-chumbi-30",
+      "img": "absoluto-coffret-chumbi-30gr.png",
+      "weight": "4 × 30 g",
+      "name": "Coffret Chumbi Absoluto 30 gr",
+      "text": "Las 4 variedades empaquetadas con una pretina nativa, acompañado de su librete de información sobre los chocolates"
+     },
+     {
+      "id": "absoluto-coffret-grancru-18",
+      "img": "absoluto-coffret-gran-cru-18gr.png",
+      "weight": "4 × 18 g",
+      "name": "Coffret Gran Cru Absoluto 18 gr",
+      "text": "Las 4 variedades en su coffret de joya, acompañado de su librete de información sobre los chocolates y su historia local"
+     }
+    ]
+   },
+   {
+    "id": "derivados",
+    "p": 6,
+    "name": "Derivados finos",
+    "items": [
+     {
+      "id": "manteca",
+      "img": "derivado-manteca-cacao.png",
+      "name": "Manteca cacao fino",
+      "text": "En presentación de bloque embolsado (diversas presentaciones)"
+     },
+     {
+      "id": "polvo",
+      "img": "derivado-polvo-cacao.png",
+      "name": "Polvo de cacao fino",
+      "text": "En presentación de bolsa (diversas presentaciones)"
+     },
+     {
+      "id": "polvo-250",
+      "img": "derivado-polvo-cacao.png",
+      "weight": "250 g",
+      "name": "Polvo de cacao fino 250 gr",
+      "text": "En sachet individual doy pack sellado"
+     },
+     {
+      "id": "cobertura",
+      "img": null,
+      "name": "Cobertura de variedad 70 %, 88 % o 100 %",
+      "text": "En presentación de bloque (diversas presentaciones) según variedad Alegría, Bello Horizonte, Vista Alegre o Capirona"
+     },
+     {
+      "id": "nibs",
+      "img": null,
+      "name": "Nibs de cacao",
+      "text": "En presentación de bolsa (diversas presentaciones), variedad Alegría, Bello Horizonte, Vista Alegre o Capirona"
+     }
+    ]
+   }
+  ],
+  "varieties": {
+   "p": 9,
+   "title": "Variedades",
+   "items": [
+    {
+     "id": "bello-horizonte",
+     "genetics": "TSH565",
+     "name": "Bello Horizonte",
+     "text": "Chocolate a base de solo TSH565, un descendiente de variedades nativas del norte de Perú y del criollo. Muy característica de la zona, su toque floral y sus notas de vino tinto hacen la diferencia.",
+     "awards": [
+      "avpa-2025-gourmet"
+     ]
+    },
+    {
+     "id": "vista-alegre",
+     "genetics": "Criollo + IMC67",
+     "name": "Vista Alegre",
+     "text": "Elaborado con nativos de la región, llamados Criollos (“local”), con IMC67 (Iquitos Marañón Collection), un Forastero muy adaptado a la zona. Esa asociación se caracteriza por su complejidad y aromas a selva.",
+     "awards": [
+      "avpa-2025-silver"
+     ]
+    },
+    {
+     "id": "alegria",
+     "genetics": "ICS95 + ICS1",
+     "name": "Alegría",
+     "text": "Elaborado con las variedades hermanas ICS95 y ICS1. Su nombre viene de la sensación que nos deja este chocolate naturalmente cremoso, con sus sabores suaves y su dulzura que nos hace recordar las meriendas de nuestra infancia.",
+     "awards": [
+      "avpa-2025-gourmet",
+      "iict-2025-bronze"
+     ]
+    },
+    {
+     "id": "capirona",
+     "genetics": "CCN51",
+     "name": "Capirona",
+     "text": "Da vida a un CCN51 que se desarrolla dentro de cacaos finos, aportando a su riqueza y aromas. Un chocolate complejo, intenso y sin defecto que permite conocer ese Forastero que tiene mucho para exprimir.",
+     "awards": []
+    },
+    {
+     "id": "la-florida",
+     "genetics": null,
+     "name": "La Florida",
+     "text": null,
+     "_note": "El catálogo nombra La Florida (Armonía 45 gr y ficha Armonía) pero NO da genética ni descripción sensorial. Pendiente del cliente.",
+     "awards": []
+    }
+   ]
+  },
+  "awards": {
+   "p": 9,
+   "title": "Premios",
+   "items": [
+    {
+     "text": "Medalla de plata, AVPA 2025",
+     "id": "avpa-2025-silver",
+     "variety": "vista-alegre",
+     "img": "medalla-avpa-plata.png"
+    },
+    {
+     "text": "Medalla Gourmet, AVPA 2025",
+     "id": "avpa-2025-gourmet",
+     "variety": "bello-horizonte",
+     "img": "medalla-avpa-gourmet.png"
+    },
+    {
+     "text": "Medalla Gourmet, AVPA 2025",
+     "id": "avpa-2025-gourmet",
+     "variety": "alegria",
+     "img": "medalla-avpa-gourmet.png"
+    },
+    {
+     "text": "Medalla Bronce, IICT Lima 2025",
+     "id": "iict-2025-bronze",
+     "variety": "alegria",
+     "img": null
+    }
+   ]
+  },
+  "chocolatiers": {
+   "p": 9,
+   "title": "Chocolateros aliados",
+   "formulation": "Formulación AMASISA",
+   "items": [
+    {
+     "range": "armonia",
+     "name": "Abiseo Group Foods SAC",
+     "address": "Prolongación Dario Alvares 114, Juanjuicillo, San Martin, Perú"
+    },
+    {
+     "range": "absoluto",
+     "name": "Chocolatería Artesanal Amazónica SAC",
+     "address": "Jr. Martínez de Compañón 1220, Tarapoto, San Martin, Perú"
+    }
+   ]
+  },
+  "specs": {
+   "p": 7,
+   "title": "Fichas técnicas",
+   "labels": {
+    "description": "Descripción",
+    "hs": "Clasificación arancelaria",
+    "use": "Uso",
+    "packaging": "Empaque",
+    "shipping": "Envíos",
+    "ingredients": "Ingredientes",
+    "characteristics": "Características",
+    "origin": "Origen",
+    "altitude": "Altitud",
+    "biodiversity": "Biodiversidad",
+    "genetics": "Genética",
+    "process": "Proceso",
+    "quality": "Garantía de calidad trazable",
+    "fat": "Grasa",
+    "protein": "Proteína",
+    "acidity_oleic": "Acidez (% de ácido oleico)",
+    "acidity_citric": "Acidez (% de ácido cítrico)",
+    "ph": "pH",
+    "print": "Imprimir ficha"
+   },
+   "beans": {
+    "p": 8,
+    "title": "Granos de cacao seco",
+    "description": "Los granos de cacao finos y de aroma (Theobroma cacao) provienen de la región de San Martín, Provincia de El Dorado; comunidad Nativa de Ishichihui. Las plantaciones en producción se encuentran instaladas en los fundos de Capirona y Molino. Las especies de cacao cultivadas pertenecen a clones seleccionados. Los fundos están en agricultura de conservación y restauración, siguiendo criterios de calidad de cultivo y ambiental.",
+    "facts": {
+     "origin": "100 % granos de cacao finos de El Dorado, San Martín, Perú.",
+     "altitude": "410 a 580 m s.n.m.",
+     "biodiversity": "Forestales de interés comercial y ambiental, especias locales, plantas aromáticas y medicinales, frutas y verduras de consumo local (plátano, yuca, cocona, …).",
+     "genetics": "Todos los cacaos producidos vienen de ancestros locales del noreste de Perú, zona de San Martín. Son variedades adaptadas al contexto y con sabores reflejando la diversidad local.",
+     "process": "Grano sano y maduro seleccionado a la cosecha; fermentación de 5 a 7 días según la exigencia de la variedad, remoción cada 24 horas. Secado progresivo bajo techo ventilado.",
+     "hs": "1801.00.19.00",
+     "use": "Para la fabricación de chocolates y derivados.",
+     "packaging": "Sacos GrainPro (garantizando la seguridad y calidad) doblado de polipropileno o yute, peso neto de 30 kg.",
+     "shipping": "Vía terrestre empalletado, o marítima por contenedor consolidado o individual, según destino y cantidad."
+    },
+    "quality_text": "Cada lote de cacao es 100 % trazable con codificación desde la recepción del cacao hasta el saco y fichas de seguimiento de proceso. El lote está validado por un análisis físico, de acuerdo con las normas técnicas específicas al grano de cacao (NTP-ISO 2291-2006; NTP-ISO 1114-2006; NTP-ISO 2451-2006). Además, un análisis sensorial permite calificar los perfiles de sabor y orientación en el mercado, basándonos en el protocolo internacional para el cacao fino, establecido por la ISCQF y Cacao of Excellence.",
+    "quality_note": "Nota: la calidad física no garantiza la calidad organoléptica del cacao. En AMASISA clasificamos el cacao por su perfil sensorial antes de su análisis físico. Cada variedad de cacao tiene sus especificidades.",
+    "quality_table": [
+     {
+      "k": "Humedad",
+      "v": "6.5 – 7.5 %"
+     },
+     {
+      "k": "Peso mínimo por grano",
+      "v": "1 g"
+     },
+     {
+      "k": "Grado de fermentación",
+      "v": "> 80 %"
+     },
+     {
+      "k": "Granos violetas",
+      "v": "< 10 %"
+     },
+     {
+      "k": "Pizarroso",
+      "v": "< 2 %"
+     },
+     {
+      "k": "Defectos",
+      "v": "< 1 %"
+     },
+     {
+      "k": "Cadmio en grano entero",
+      "v": "< 0.5 ppm"
+     },
+     {
+      "k": "Grasa en grano",
+      "v": "50 – 52 %"
+     },
+     {
+      "k": "Acidez del grano (% de ácido oleico)",
+      "v": "1.15 – 1.35 %"
+     }
+    ],
+    "grades": {
+     "title": "Gama de cacaos fino y de aroma",
+     "items": [
+      {
+       "id": "elite",
+       "name": "Cacao Élite",
+       "text": "Para nuestro cacao de élite, producimos un cacao fino con un volumen relativamente grande. Para esto, combinamos 4 variedades seleccionadas. Tiene un perfil orientado a nuez, cítrico, floral con un toque de frutal."
+      },
+      {
+       "id": "grancru",
+       "name": "Cacao Gran Cru",
+       "text": "Para nuestro cacao Gran Cru, cada variedad está procesada de manera individual. Eso permite proponer una gama extensa de perfiles sin cambiar de origen, sino resaltando las especificidades de cada una. Así tendremos un cacao que expresará de forma única el terruño de San Martín."
+      }
+     ]
+    }
+   },
+   "chocolate": {
+    "p": 9,
+    "title": "Chocolate Gran Cru AMASISA",
+    "description": "Los chocolates están formulados a base de la mejor combinación de cacaos finos producidos en nuestros fundos de la región de San Martín, Provincia de El Dorado, comunidad Nativa de Ishichihui. Esa gama permite descubrir los diferentes sabores que traen cada variedad de cacao.",
+    "hs": "1806.20.90.00",
+    "use": "Producto de consumo humano con registro sanitario.",
+    "packaging": "Bolsa bilaminada para chocolate, caja de cartón alimenticio. Venta en forma individual o coffret.",
+    "quality_text": "Los chocolates se producen a partir de los lotes de cacao que representan el perfil de las variedades de cacao usadas, para una experiencia única en cada tableta.",
+    "ranges": [
+     {
+      "id": "armonia",
+      "title": "Chocolate Gran Cru Armonía",
+      "lines": [
+       "Chocolate a 70 %, en tabletas de 18 gr y 45 gr. Declinación: Alegría, Bello Horizonte, Vista Alegre, Capirona o La Florida.",
+       "Uso de manteca propia de AMASISA y azúcar blanco."
+      ],
+      "chocolatier": "Abiseo Group Foods SAC"
+     },
+     {
+      "id": "absoluto",
+      "title": "Chocolate Gran Cru Absoluto",
+      "lines": [
+       "Una gama a 88 %, en tabletas de 18 gr y 30 gr.",
+       "Uso de azúcar blanco.",
+       "Declinación de variedad: Alegría, Bello Horizonte, Vista Alegre o Capirona."
+      ],
+      "chocolatier": "Chocolatería Artesanal Amazónica SAC"
+     }
+    ]
+   },
+   "derivatives": {
+    "p": 10,
+    "title": "Productos del cacao AMASISA",
+    "description": "Nuestros productos de cacao se elaboran a partir de nuestros granos de cacao de alta calidad, cultivados en nuestras plantaciones de la región de San Martín, en la provincia de El Dorado. Nuestro objetivo es aprovechar al máximo el 100 % de las propiedades del cacao, en consonancia con nuestra visión de la sostenibilidad vinculada a la calidad.",
+    "items": [
+     {
+      "id": "manteca",
+      "name": "Manteca de cacao",
+      "hs": "1804.00.11.00",
+      "use": "Producto destinado a uso culinario y procesos vinculados con la industria chocolatera.",
+      "packaging": "Bolsa de polipropileno de grado alimenticio.",
+      "ingredients": "Nibs de cacao AMASISA prensado en frío.",
+      "chars": [
+       {
+        "k": "acidity_oleic",
+        "v": "1 – 1.66 %"
+       },
+       {
+        "k": "ph",
+        "v": "4.84"
+       }
+      ]
+     },
+     {
+      "id": "polvo",
+      "name": "Polvo de cacao",
+      "hs": "1805.00.00.00",
+      "use": "Producto a destino de consumo directo, gastronómico y transformación vinculada a la industria chocolatera.",
+      "packaging": "Bolsa de polipropileno alimenticio o bolsa doy-pack, según tamaño de presentación.",
+      "ingredients": "Nibs de cacao AMASISA prensado en frío.",
+      "chars": [
+       {
+        "k": "fat",
+        "v": "24.2 %"
+       },
+       {
+        "k": "protein",
+        "v": "21 %"
+       },
+       {
+        "k": "acidity_citric",
+        "v": "2.01 %"
+       },
+       {
+        "k": "ph",
+        "v": "5.47"
+       }
+      ]
+     },
+     {
+      "id": "pasta",
+      "name": "Pasta de cacao",
+      "hs": "1803.10.00",
+      "use": "Producto a destino gastronómico y transformación vinculada a la industria chocolatera.",
+      "packaging": "Bolsa de polipropileno alimenticio.",
+      "ingredients": "Licor 100 % cacao AMASISA.",
+      "chars": [
+       {
+        "k": "fat",
+        "v": "50 – 52 %"
+       },
+       {
+        "k": "protein",
+        "v": "11.9 %"
+       },
+       {
+        "k": "acidity_citric",
+        "v": "1.42 %"
+       },
+       {
+        "k": "ph",
+        "v": "5.13"
+       }
+      ]
+     },
+     {
+      "id": "cobertura",
+      "name": "Cobertura de chocolate",
+      "hs": "1806.32.00",
+      "use": "Producto a destino gastronómico y transformación vinculada a la industria chocolatera.",
+      "packaging": "Bolsa de polipropileno alimenticio.",
+      "ingredients": "Licor de cacao AMASISA, manteca AMASISA, azúcar blanco.",
+      "chars": [
+       {
+        "k": "fat",
+        "v": "40 %"
+       },
+       {
+        "k": "protein",
+        "v": "8 %"
+       },
+       {
+        "k": "acidity_citric",
+        "v": "1.05 %"
+       },
+       {
+        "k": "ph",
+        "v": "5.04"
+       }
+      ]
+     },
+     {
+      "id": "nibs",
+      "name": "Nibs de cacao",
+      "hs": "1801.00.20.00",
+      "use": "Producto a destino gastronómico y transformación vinculada a la industria chocolatera.",
+      "packaging": "Bolsa de polipropileno alimenticio.",
+      "ingredients": "Puro nibs de cacao AMASISA tostado (o sin tostar, a la demanda), variedad según requerimiento de perfil.",
+      "chars": []
+     }
+    ]
+   }
+  },
+  "contact": {
+   "p": 11,
+   "title": "Contacto",
+   "_note": "Copiado EXACTAMENTE del PDF (p. 11). No traducir nombres, direcciones, RUC, correos ni teléfonos.",
+   "peru": {
+    "name": "AMASISA PERU SAC",
+    "ruc": "RUC 20605412913",
+    "address": "Jiron Manuela Morey, 535, Tarapoto, San Martin, Peru",
+    "email": "gerencia.peru@amasisa.com",
+    "phones": [
+     "+51 942 992 000",
+     "+51 987 245 123"
+    ]
+   },
+   "france": {
+    "name": "AMASISA FRANCE",
+    "address": "37 Boulevard Aristide Briand, 13100 Aix-en-Provence, France",
+    "email": "frederic.lagacherie@amasisa.com",
+    "phones": [
+     "+33 6 88 10 79 98"
+    ]
+   }
+  }
+ },
+ "site": {
+  "footer_source": [
+   {
+    "t": "img",
+    "src": "https://www.amasisa.com/wp-content/uploads/elementor/thumbs/AmasisaLogoWhiteUpdate-p2dcywtjunyhfcr2fvf8pxt3up300x7ys2lnv5k3k0.png",
+    "alt": "Amasisa logo white"
+   },
+   {
+    "t": "link",
+    "href": "/",
+    "text": ""
+   },
+   {
+    "t": "text",
+    "text": "Développeur de projets agroécologiques, acteur de l’économie sociale et solidaire œuvrant pour la restauration des sols et de la biodiversité.",
+    "cls": "elementor-widget-container"
+   },
+   {
+    "t": "h4",
+    "text": "Navigation"
+   },
+   {
+    "t": "li",
+    "text": "Amasisa"
+   },
+   {
+    "t": "link",
+    "href": "/philosophie",
+    "text": "Amasisa"
+   },
+   {
+    "t": "li",
+    "text": "Projets"
+   },
+   {
+    "t": "link",
+    "href": "/perou/",
+    "text": "Projets"
+   },
+   {
+    "t": "li",
+    "text": "Services"
+   },
+   {
+    "t": "link",
+    "href": "/creation-de-filieres/",
+    "text": "Services"
+   },
+   {
+    "t": "li",
+    "text": "Produits"
+   },
+   {
+    "t": "link",
+    "href": "/amande/",
+    "text": "Produits"
+   },
+   {
+    "t": "li",
+    "text": "News"
+   },
+   {
+    "t": "link",
+    "href": "/category/news/",
+    "text": "News"
+   },
+   {
+    "t": "li",
+    "text": "Contact"
+   },
+   {
+    "t": "link",
+    "href": "/contact/",
+    "text": "Contact"
+   },
+   {
+    "t": "h4",
+    "text": "Derniers articles"
+   },
+   {
+    "t": "img",
+    "src": "https://www.amasisa.com/wp-content/uploads/amandes.jpg",
+    "alt": ""
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/amandera-una-industria-francesa-de-almendras-ecologicas/",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://www.amasisa.com/wp-content/uploads/permaculture.jpg",
+    "alt": "permacultura"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/la-empresa-permanente/",
+    "text": ""
+   },
+   {
+    "t": "img",
+    "src": "https://www.amasisa.com/wp-content/uploads/amande.jpg",
+    "alt": "almendras"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/repensar-la-agricultura-y-pasar-a-la-accion/",
+    "text": ""
+   },
+   {
+    "t": "h4",
+    "text": "Restons connectés !"
+   },
+   {
+    "t": "link",
+    "href": "https://www.facebook.com/Forest-Finance-France-109550594134753",
+    "text": "Facebook-f"
+   },
+   {
+    "t": "link",
+    "href": "https://twitter.com/AMASISAbyFFF",
+    "text": "Twitter"
+   },
+   {
+    "t": "link",
+    "href": "https://www.instagram.com/amasisafrance/",
+    "text": "Instagram"
+   },
+   {
+    "t": "link",
+    "href": "https://www.linkedin.com/company/54324384/",
+    "text": "Linkedin"
+   },
+   {
+    "t": "link",
+    "href": "https://www.devcom-guyane.fr/",
+    "text": "DEV.COM"
+   },
+   {
+    "t": "link",
+    "href": "/mentions-legales/",
+    "text": "Mentions légales"
+   },
+   {
+    "t": "link",
+    "href": "/cookies/",
+    "text": "Cookies"
+   }
+  ],
+  "nav_source": [
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/filosofia/",
+    "text": "Amasisa"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/filosofia/",
+    "text": "Filosofía"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/nuestro-know-how/",
+    "text": "Nuestro ‘know how’"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/el-equipo/",
+    "text": "El equipo"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/peru/",
+    "text": "Proyectos"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/peru/",
+    "text": "Perú"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/francia/",
+    "text": "Francia"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/guayana-francesa/",
+    "text": "Guayana Francesa"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/creacion-de-cadenas-de-valor/",
+    "text": "Servicios"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/creacion-de-cadenas-de-valor/",
+    "text": "Creación de cadenas de valor"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/servicios-agroecologicos/",
+    "text": "Servicios agroecológicos"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/innovacion/",
+    "text": "Innovación"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/el-comercio/",
+    "text": "El comercio"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/las-almendras/",
+    "text": "Productos"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/las-almendras/",
+    "text": "Las almendras"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/la-avellana/",
+    "text": "La avellana"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/cacao/",
+    "text": "Cacao"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/category/noticias/",
+    "text": "Noticias"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/contacto/",
+    "text": "Contacto"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/filosofia/",
+    "text": "Amasisa"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/filosofia/",
+    "text": "Filosofía"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/nuestro-know-how/",
+    "text": "Nuestro ‘know how’"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/el-equipo/",
+    "text": "El equipo"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/peru/",
+    "text": "Proyectos"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/peru/",
+    "text": "Perú"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/francia/",
+    "text": "Francia"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/guayana-francesa/",
+    "text": "Guayana Francesa"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/creacion-de-cadenas-de-valor/",
+    "text": "Servicios"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/creacion-de-cadenas-de-valor/",
+    "text": "Creación de cadenas de valor"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/servicios-agroecologicos/",
+    "text": "Servicios agroecológicos"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/innovacion/",
+    "text": "Innovación"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/el-comercio/",
+    "text": "El comercio"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/las-almendras/",
+    "text": "Productos"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/las-almendras/",
+    "text": "Las almendras"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/la-avellana/",
+    "text": "La avellana"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/cacao/",
+    "text": "Cacao"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/category/noticias/",
+    "text": "Noticias"
+   },
+   {
+    "t": "link",
+    "href": "https://www.amasisa.com/es/contacto/",
+    "text": "Contacto"
+   }
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/Forest-Finance-France-109550594134753",
+   "twitter": "https://twitter.com/AMASISAbyFFF",
+   "instagram": "https://www.instagram.com/amasisafrance/",
+   "linkedin": "https://www.linkedin.com/company/54324384/"
+  }
+ },
+ "ui": {
+  "routes": {
+   "home": "",
+   "amasisa": "amasisa",
+   "projects": "proyectos",
+   "services": "servicios",
+   "cacao": "cacao-chocolates",
+   "specs": "fichas-tecnicas",
+   "nuts": "almendra-avellana",
+   "news": "noticias",
+   "contact": "contacto",
+   "legal": "aviso-legal",
+   "cookies": "cookies"
+  },
+  "nav": {
+   "amasisa": "Amasisa",
+   "projects": "Proyectos",
+   "services": "Servicios",
+   "cacao": "Cacao y chocolates",
+   "specs": "Fichas técnicas",
+   "nuts": "Almendra y avellana",
+   "news": "Noticias",
+   "contact": "Contacto",
+   "legal": "Aviso legal",
+   "cookies": "Cookies",
+   "menu": "Menú",
+   "close": "Cerrar",
+   "skip": "Ir al contenido",
+   "lang_label": "Idioma",
+   "home": "Inicio AMASISA",
+   "chapters": "Capítulos",
+   "products": "Productos",
+   "open_sub": "Abrir submenú"
+  },
+  "home": {
+   "cta_chocolate": "Descubrir nuestros chocolates",
+   "cta_cycle": "El ciclo del cacao",
+   "more": "Saber más",
+   "philosophy_tree_caption": "Erythrina amasisa, «madre de cacao»",
+   "projects_title": "Tres territorios por restaurar",
+   "projects_map_label": "Mapa de los proyectos de AMASISA: Perú, Francia y Guayana Francesa",
+   "chocolate_title": "Un chocolate por variedad",
+   "filter_all": "Todo",
+   "filter_label": "Filtrar por gama",
+   "showcase_label": "Vitrina de productos",
+   "awards_title": "Premios 2025",
+   "news_title": "Últimas noticias",
+   "news_all": "Todas las noticias",
+   "sdg_title": "Objetivos de Desarrollo Sostenible de la ONU",
+   "sdg_intro": "Nuestros proyectos contribuyen a siete de los objetivos fijados por las Naciones Unidas.",
+   "step": "Paso",
+   "of": "de",
+   "scroll_hint": "Desplazar",
+   "prev": "Productos anteriores",
+   "next": "Productos siguientes"
+  },
+  "footer": {
+   "navigation": "Navegación",
+   "latest": "Últimos artículos",
+   "connected": "¡Sigamos conectados!",
+   "peru": "Perú",
+   "france": "Francia",
+   "rights": "Todos los derechos reservados.",
+   "credits": "Sitio web"
+  },
+  "alts": {
+   "amasisa.jpg": "Parcela agroforestal de AMASISA en San Martín, Perú: cacaos jóvenes bajo árboles de sombra",
+   "Erythrina-fusca-amasisa.jpg": "Lámina botánica de Erythrina, el árbol amasisa: flores rojas, hoja y vainas",
+   "SC_5534.jpg": "Plantones jóvenes en el vivero, a contraluz",
+   "Amandiers-Aix-En-Provence.jpg": "Huerto de almendros de Amandera cerca de Aix-en-Provence",
+   "E7A7441.jpg": "Terreno minero degradado en la Guayana Francesa",
+   "P3220129.jpg": "Mazorcas de cacao maduras en el árbol, Perú",
+   "IMG_5111.jpg": "Mazorcas de cacao en el tronco de un cacaotero",
+   "armonia-tabletas-45gr.png": "Tabletas Gran Cru Armonía 45 g: Vista Alegre, Alegría, Bello Horizonte y La Florida",
+   "armonia-tabletas-18gr.png": "Cuatro tabletas Gran Cru Armonía 18 g",
+   "armonia-coffret-libro-18gr.png": "Coffret Libro Armonía, estuche blanco con el logo AMASISA",
+   "armonia-coffret-gran-cru-18gr.png": "Coffret joya Gran Cru Armonía abierto con cuatro tabletas",
+   "absoluto-tabletas-18gr.png": "Tabletas Gran Cru Absoluto 18 g en envolturas verde oscuro y blanco con dibujos dorados",
+   "absoluto-tabletas-30gr.png": "Cuatro tabletas Gran Cru Absoluto 30 g",
+   "absoluto-coffret-libro-18gr.png": "Coffret Libro Absoluto, estuche blanco con logo dorado",
+   "absoluto-coffret-chumbi-30gr.png": "Coffret Chumbi Absoluto atado con una faja tejida roja y azul",
+   "absoluto-coffret-gran-cru-18gr.png": "Coffret joya Gran Cru Absoluto abierto con su librete",
+   "derivado-manteca-cacao.png": "Trozos de manteca de cacao",
+   "derivado-polvo-cacao.png": "Bolsa kraft de polvo de cacao AMASISA",
+   "medalla-avpa-plata.png": "Medalla de plata AVPA",
+   "medalla-avpa-gourmet.png": "Medalla Gourmet AVPA París",
+   "amandes.jpg": "Almendras",
+   "permaculture.jpg": "Huerto en permacultura",
+   "amande.jpg": "Almendras",
+   "ciclo-saf-camino-fondo.png": "Ilustración del catálogo: un camino sinuoso atraviesa el sistema agroforestal, del suelo restaurado al cacao de calidad"
+  },
+  "sdg": {
+   "3": "ODS 3: Salud y bienestar",
+   "6": "ODS 6: Agua limpia y saneamiento",
+   "8": "ODS 8: Trabajo decente y crecimiento económico",
+   "10": "ODS 10: Reducción de las desigualdades",
+   "12": "ODS 12: Producción y consumo responsables",
+   "13": "ODS 13: Acción por el clima",
+   "15": "ODS 15: Vida de ecosistemas terrestres"
+  },
+  "meta": {
+   "site_name": "AMASISA",
+   "home_title": "AMASISA – Proyectos agroecológicos y cacao fino del Perú",
+   "home_description": "Desarrollamos proyectos agroecológicos en la economía social: restauramos suelos en Perú, Francia y la Guayana Francesa, y elaboramos chocolates Gran Cru con nuestro cacao fino de San Martín."
+  },
+  "wip": {
+   "text": "Esta página está en construcción. Mientras tanto, lo esencial está en la portada.",
+   "back": "Volver a la portada",
+   "sections": "En esta página",
+   "fr_only": "Por ahora este artículo solo está disponible en francés.",
+   "all_news": "Todas las noticias"
+  }
+ },
+ "_pending": [
+  "pages.peru.blocks.b017_text",
+  "pages.services_legacy (toda la página, solo existe en FR)",
+  "pages.news_index.blocks.b011_img",
+  "pages.news_index.blocks.b012_h3",
+  "pages.news_index.blocks.b013_text",
+  "pages.news_index.blocks.b014_img",
+  "pages.news_index.blocks.b015_h3",
+  "pages.news_index.blocks.b016_text",
+  "pages.news_index.blocks.b017_img",
+  "pages.news_index.blocks.b018_h3",
+  "pages.news_index.blocks.b019_text",
+  "pages.news_index.blocks.b020_img",
+  "pages.news_index.blocks.b021_h3",
+  "pages.news_index.blocks.b022_text",
+  "pages.news_index.blocks.b023_img",
+  "pages.news_index.blocks.b024_h3",
+  "pages.news_index.blocks.b025_text",
+  "pages.news_index.blocks.b026_img",
+  "pages.news_index.blocks.b027_h3",
+  "pages.news_index.blocks.b028_text",
+  "pages.news_index.blocks.b029_img",
+  "pages.news_index.blocks.b030_h3",
+  "pages.news_index.blocks.b031_text",
+  "pages.news_index.blocks.b032_img",
+  "pages.news_index.blocks.b033_h3",
+  "pages.news_index.blocks.b034_text",
+  "pages.news_index.blocks.b035_img",
+  "pages.news_index.blocks.b036_h3",
+  "pages.news_index.blocks.b037_text",
+  "pages.news_index.blocks.b038_img",
+  "pages.news_index.blocks.b039_h3",
+  "pages.news_index.blocks.b040_text",
+  "pages.news_index.blocks.b041_img",
+  "pages.news_index.blocks.b042_h3",
+  "pages.news_index.blocks.b043_text",
+  "pages.news_index.blocks.b044_img",
+  "pages.news_index.blocks.b045_h3",
+  "pages.news_index.blocks.b046_text",
+  "pages.news_index.blocks.b047_img",
+  "pages.news_index.blocks.b048_h3",
+  "pages.news_index.blocks.b049_text",
+  "pages.legal (toda la página, solo existe en FR)",
+  "pages.cookies (toda la página, solo existe en FR)",
+  "pages.partners (toda la página, solo existe en FR)",
+  "pages.press (toda la página, solo existe en FR)",
+  "pages.jobs (toda la página, solo existe en FR)",
+  "articles.amandera-leve-1me-aupres-de-partenaires-financiers-engages-pour-developper-ses-filieres-amandes-et-noisettes-bio-francaises (artículo completo, solo existe en FR)",
+  "articles.des-amandes-provencales-pour-repenser-lagriculture (artículo completo, solo existe en FR)",
+  "articles.quelle-finance-pour-lagriculture-regenerative (artículo completo, solo existe en FR)",
+  "articles.champignons-champions (artículo completo, solo existe en FR)",
+  "articles.abeilles-de-vert (artículo completo, solo existe en FR)",
+  "articles.le-commerce-equitable-nord-nord-pour-developper-lagroecologie (artículo completo, solo existe en FR)",
+  "articles.arbre-fruitier-formes-libres-et-formes-jardinees (artículo completo, solo existe en FR)",
+  "articles.une-vie-en-chocolat (artículo completo, solo existe en FR)",
+  "articles.reflexion-de-jardinier (artículo completo, solo existe en FR)",
+  "articles.repondons-a-lappel-de-la-foret (artículo completo, solo existe en FR)",
+  "articles.les-conditions-dun-agrosysteme-a-cacao-performant (artículo completo, solo existe en FR)",
+  "articles.la-vie-secrete-des-forets-tropicales (artículo completo, solo existe en FR)",
+  "articles.lagriculture-andine-nest-elle-pas-inspirante (artículo completo, solo existe en FR)"
+ ]
+}

@@ -1,0 +1,1799 @@
+{
+ "https://www.amasisa.com/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/",
+  "file": "root.html",
+  "lang": "en-US",
+  "title": "Amasisa – Developers of agroecological projects",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/",
+   "en": "https://www.amasisa.com/",
+   "es": "https://www.amasisa.com/es/",
+   "x-default": "https://www.amasisa.com/"
+  }
+ },
+ "https://www.amasisa.com/fr/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/",
+  "file": "fr.html",
+  "lang": "fr-FR",
+  "title": "Amasisa – Développeur de projets agroécologiques",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/",
+   "en": "https://www.amasisa.com/",
+   "es": "https://www.amasisa.com/es/",
+   "x-default": "https://www.amasisa.com/"
+  }
+ },
+ "https://www.amasisa.com/es/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/es/",
+  "file": "es.html",
+  "lang": "es-ES",
+  "title": "Amasisa – Desarrollamos proyectos agroecológicos",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/",
+   "en": "https://www.amasisa.com/",
+   "es": "https://www.amasisa.com/es/",
+   "x-default": "https://www.amasisa.com/"
+  }
+ },
+ "https://www.amasisa.com/fr/arbre-fruitier-formes-libres-et-formes-jardinees/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/arbre-fruitier-formes-libres-et-formes-jardinees/",
+  "file": "fr_arbre_fruitier_formes_libres_et_formes_jardinees.html",
+  "lang": "fr-FR",
+  "title": "Arbre fruitier : formes libres et formes jardinées - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/arbre-fruitier-formes-libres-et-formes-jardinees/"
+  }
+ },
+ "https://www.amasisa.com/fr/le-commerce-equitable-nord-nord-pour-developper-lagroecologie/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/le-commerce-equitable-nord-nord-pour-developper-lagroecologie/",
+  "file": "fr_le_commerce_equitable_nord_nord_pour_developper_lagroecologie.html",
+  "lang": "fr-FR",
+  "title": "Le commerce équitable Nord-Nord pour développer l’agroécologie - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/le-commerce-equitable-nord-nord-pour-developper-lagroecologie/"
+  }
+ },
+ "https://www.amasisa.com/fr/abeilles-de-vert/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/abeilles-de-vert/",
+  "file": "fr_abeilles_de_vert.html",
+  "lang": "fr-FR",
+  "title": "Abeilles de vert - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/abeilles-de-vert/"
+  }
+ },
+ "https://www.amasisa.com/fr/champignons-champions/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/champignons-champions/",
+  "file": "fr_champignons_champions.html",
+  "lang": "fr-FR",
+  "title": "Champignons, Champions - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/champignons-champions/"
+  }
+ },
+ "https://www.amasisa.com/fr/lagriculture-andine-nest-elle-pas-inspirante/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/lagriculture-andine-nest-elle-pas-inspirante/",
+  "file": "fr_lagriculture_andine_nest_elle_pas_inspirante.html",
+  "lang": "fr-FR",
+  "title": "L’agriculture andine n’est-elle pas inspirante ? - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/lagriculture-andine-nest-elle-pas-inspirante/"
+  }
+ },
+ "https://www.amasisa.com/fr/quelle-finance-pour-lagriculture-regenerative/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/quelle-finance-pour-lagriculture-regenerative/",
+  "file": "fr_quelle_finance_pour_lagriculture_regenerative.html",
+  "lang": "fr-FR",
+  "title": "Quelle finance pour l’agriculture régénérative ? - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/quelle-finance-pour-lagriculture-regenerative/"
+  }
+ },
+ "https://www.amasisa.com/fr/les-conditions-dun-agrosysteme-a-cacao-performant/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/les-conditions-dun-agrosysteme-a-cacao-performant/",
+  "file": "fr_les_conditions_dun_agrosysteme_a_cacao_performant.html",
+  "lang": "fr-FR",
+  "title": "Les conditions d’un agrosystème à cacao performant - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/les-conditions-dun-agrosysteme-a-cacao-performant/"
+  }
+ },
+ "https://www.amasisa.com/fr/une-vie-en-chocolat/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/une-vie-en-chocolat/",
+  "file": "fr_une_vie_en_chocolat.html",
+  "lang": "fr-FR",
+  "title": "Une vie en chocolat - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/une-vie-en-chocolat/"
+  }
+ },
+ "https://www.amasisa.com/fr/reflexion-de-jardinier/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/reflexion-de-jardinier/",
+  "file": "fr_reflexion_de_jardinier.html",
+  "lang": "fr-FR",
+  "title": "Réflexion de jardinier - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/reflexion-de-jardinier/"
+  }
+ },
+ "https://www.amasisa.com/fr/repondons-a-lappel-de-la-foret/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/repondons-a-lappel-de-la-foret/",
+  "file": "fr_repondons_a_lappel_de_la_foret.html",
+  "lang": "fr-FR",
+  "title": "Répondons à l’appel de la forêt - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/repondons-a-lappel-de-la-foret/"
+  }
+ },
+ "https://www.amasisa.com/fr/la-vie-secrete-des-forets-tropicales/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/la-vie-secrete-des-forets-tropicales/",
+  "file": "fr_la_vie_secrete_des_forets_tropicales.html",
+  "lang": "fr-FR",
+  "title": "La vie secrète des forêts tropicales - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/la-vie-secrete-des-forets-tropicales/"
+  }
+ },
+ "https://www.amasisa.com/rethinking-agriculture-and-acting/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/rethinking-agriculture-and-acting/",
+  "file": "rethinking_agriculture_and_acting.html",
+  "lang": "en-US",
+  "title": "Rethinking agriculture and acting - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/repenser-lagriculture-et-agir/",
+   "en": "https://www.amasisa.com/rethinking-agriculture-and-acting/",
+   "es": "https://www.amasisa.com/es/repensar-la-agricultura-y-pasar-a-la-accion/",
+   "x-default": "https://www.amasisa.com/rethinking-agriculture-and-acting/"
+  }
+ },
+ "https://www.amasisa.com/fr/des-amandes-provencales-pour-repenser-lagriculture/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/des-amandes-provencales-pour-repenser-lagriculture/",
+  "file": "fr_des_amandes_provencales_pour_repenser_lagriculture.html",
+  "lang": "fr-FR",
+  "title": "Des amandes provençales pour repenser l&#039;agriculture - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/des-amandes-provencales-pour-repenser-lagriculture/"
+  }
+ },
+ "https://www.amasisa.com/fr/amandera-leve-1me-aupres-de-partenaires-financiers-engages-pour-developper-ses-filieres-amandes-et-noisettes-bio-francaises/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/amandera-leve-1me-aupres-de-partenaires-financiers-engages-pour-developper-ses-filieres-amandes-et-noisettes-bio-francaises/",
+  "file": "fr_amandera_leve_1me_aupres_de_partenaires_financiers_engages_pour_developper_ses_filieres_amandes_et_noisettes_bio_francaises.html",
+  "lang": "fr-FR",
+  "title": "Amandera lève 1M€ auprès de partenaires financiers engagés pour développer ses filières amandes et noisettes bio françaises - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/amandera-leve-1me-aupres-de-partenaires-financiers-engages-pour-developper-ses-filieres-amandes-et-noisettes-bio-francaises/"
+  }
+ },
+ "https://www.amasisa.com/the-perma-company/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/the-perma-company/",
+  "file": "the_perma_company.html",
+  "lang": "en-US",
+  "title": "The perma-company - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/la-permaentreprise/",
+   "en": "https://www.amasisa.com/the-perma-company/",
+   "es": "https://www.amasisa.com/es/la-empresa-permanente/",
+   "x-default": "https://www.amasisa.com/the-perma-company/"
+  }
+ },
+ "https://www.amasisa.com/amandera-a-french-organic-almond-industry/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/amandera-a-french-organic-almond-industry/",
+  "file": "amandera_a_french_organic_almond_industry.html",
+  "lang": "en-US",
+  "title": "Amandera, a French organic almond industry - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/amandera-une-filiere-francaise-damandes-bio/",
+   "en": "https://www.amasisa.com/amandera-a-french-organic-almond-industry/",
+   "es": "https://www.amasisa.com/es/amandera-una-industria-francesa-de-almendras-ecologicas/",
+   "x-default": "https://www.amasisa.com/amandera-a-french-organic-almond-industry/"
+  }
+ },
+ "https://www.amasisa.com/fr/accueil-old/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/accueil-old/",
+  "file": "fr_accueil_old.html",
+  "lang": "fr-FR",
+  "title": "Free Agency Template - Jupiter X Lite",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/accueil-old/"
+  }
+ },
+ "https://www.amasisa.com/fr/philosophie-old/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/philosophie-old/",
+  "file": "fr_philosophie_old.html",
+  "lang": "fr-FR",
+  "title": "Philosophie-old - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/philosophie-old/"
+  }
+ },
+ "https://www.amasisa.com/fr/partenaires/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/partenaires/",
+  "file": "fr_partenaires.html",
+  "lang": "fr-FR",
+  "title": "Partenaires - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/partenaires/"
+  }
+ },
+ "https://www.amasisa.com/know-how/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/know-how/",
+  "file": "know_how.html",
+  "lang": "en-US",
+  "title": "Know-how - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/savoir-faire/",
+   "en": "https://www.amasisa.com/know-how/",
+   "es": "https://www.amasisa.com/es/nuestro-know-how/",
+   "x-default": "https://www.amasisa.com/know-how/"
+  }
+ },
+ "https://www.amasisa.com/fr/services/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/services/",
+  "file": "fr_services.html",
+  "lang": "fr-FR",
+  "title": "Services - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/services/"
+  }
+ },
+ "https://www.amasisa.com/philosophy/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/philosophy/",
+  "file": "philosophy.html",
+  "lang": "en-US",
+  "title": "Philosophy - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/philosophie/",
+   "en": "https://www.amasisa.com/philosophy/",
+   "es": "https://www.amasisa.com/es/filosofia/",
+   "x-default": "https://www.amasisa.com/philosophy/"
+  }
+ },
+ "https://www.amasisa.com/creation-of-value-chains/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/creation-of-value-chains/",
+  "file": "creation_of_value_chains.html",
+  "lang": "en-US",
+  "title": "Creation of value chains - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/creation-de-filieres/",
+   "en": "https://www.amasisa.com/creation-of-value-chains/",
+   "es": "https://www.amasisa.com/es/creacion-de-cadenas-de-valor/",
+   "x-default": "https://www.amasisa.com/creation-of-value-chains/"
+  }
+ },
+ "https://www.amasisa.com/agroecological-services/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/agroecological-services/",
+  "file": "agroecological_services.html",
+  "lang": "en-US",
+  "title": "Agroecological services - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/services-agroecologiques/",
+   "en": "https://www.amasisa.com/agroecological-services/",
+   "es": "https://www.amasisa.com/es/servicios-agroecologicos/",
+   "x-default": "https://www.amasisa.com/agroecological-services/"
+  }
+ },
+ "https://www.amasisa.com/innovation/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/innovation/",
+  "file": "innovation.html",
+  "lang": "en-US",
+  "title": "Innovation - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/innovation/",
+   "en": "https://www.amasisa.com/innovation/",
+   "es": "https://www.amasisa.com/es/innovacion/",
+   "x-default": "https://www.amasisa.com/innovation/"
+  }
+ },
+ "https://www.amasisa.com/trade/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/trade/",
+  "file": "trade.html",
+  "lang": "en-US",
+  "title": "Trade - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/commerce/",
+   "en": "https://www.amasisa.com/trade/",
+   "es": "https://www.amasisa.com/es/el-comercio/",
+   "x-default": "https://www.amasisa.com/trade/"
+  }
+ },
+ "https://www.amasisa.com/fr/cookies/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/cookies/",
+  "file": "fr_cookies.html",
+  "lang": "fr-FR",
+  "title": "Cookies - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/cookies/"
+  }
+ },
+ "https://www.amasisa.com/contact/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/contact/",
+  "file": "contact.html",
+  "lang": "en-US",
+  "title": "Contact - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/contact/",
+   "en": "https://www.amasisa.com/contact/",
+   "es": "https://www.amasisa.com/es/contacto/",
+   "x-default": "https://www.amasisa.com/contact/"
+  }
+ },
+ "https://www.amasisa.com/france/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/france/",
+  "file": "france.html",
+  "lang": "en-US",
+  "title": "France - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/france-metropolitaine/",
+   "en": "https://www.amasisa.com/france/",
+   "es": "https://www.amasisa.com/es/francia/",
+   "x-default": "https://www.amasisa.com/france/"
+  }
+ },
+ "https://www.amasisa.com/french-guiana/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/french-guiana/",
+  "file": "french_guiana.html",
+  "lang": "en-US",
+  "title": "French Guiana - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/guyane-francaise/",
+   "en": "https://www.amasisa.com/french-guiana/",
+   "es": "https://www.amasisa.com/es/guayana-francesa/",
+   "x-default": "https://www.amasisa.com/french-guiana/"
+  }
+ },
+ "https://www.amasisa.com/almond/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/almond/",
+  "file": "almond.html",
+  "lang": "en-US",
+  "title": "Almond - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/amande/",
+   "en": "https://www.amasisa.com/almond/",
+   "es": "https://www.amasisa.com/es/las-almendras/",
+   "x-default": "https://www.amasisa.com/almond/"
+  }
+ },
+ "https://www.amasisa.com/hazelnut/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/hazelnut/",
+  "file": "hazelnut.html",
+  "lang": "en-US",
+  "title": "Hazelnut - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/noisette/",
+   "en": "https://www.amasisa.com/hazelnut/",
+   "es": "https://www.amasisa.com/es/la-avellana/",
+   "x-default": "https://www.amasisa.com/hazelnut/"
+  }
+ },
+ "https://www.amasisa.com/cocoa/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/cocoa/",
+  "file": "cocoa.html",
+  "lang": "en-US",
+  "title": "Cocoa - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/cacao/",
+   "en": "https://www.amasisa.com/cocoa/",
+   "es": "https://www.amasisa.com/es/cacao/",
+   "x-default": "https://www.amasisa.com/cocoa/"
+  }
+ },
+ "https://www.amasisa.com/peru/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/peru/",
+  "file": "peru.html",
+  "lang": "en-US",
+  "title": "Peru - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/perou/",
+   "en": "https://www.amasisa.com/peru/",
+   "es": "https://www.amasisa.com/es/peru/",
+   "x-default": "https://www.amasisa.com/peru/"
+  }
+ },
+ "https://www.amasisa.com/fr/emploi/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/emploi/",
+  "file": "fr_emploi.html",
+  "lang": "fr-FR",
+  "title": "Emploi - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/emploi/"
+  }
+ },
+ "https://www.amasisa.com/team/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/team/",
+  "file": "team.html",
+  "lang": "en-US",
+  "title": "Team - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/equipe/",
+   "en": "https://www.amasisa.com/team/",
+   "es": "https://www.amasisa.com/es/el-equipo/",
+   "x-default": "https://www.amasisa.com/team/"
+  }
+ },
+ "https://www.amasisa.com/fr/mentions-legales/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/mentions-legales/",
+  "file": "fr_mentions_legales.html",
+  "lang": "fr-FR",
+  "title": "Mentions légales - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/mentions-legales/"
+  }
+ },
+ "https://www.amasisa.com/fr/revue-de-presse/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/revue-de-presse/",
+  "file": "fr_revue_de_presse.html",
+  "lang": "fr-FR",
+  "title": "Revue de presse - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/revue-de-presse/"
+  }
+ },
+ "https://www.amasisa.com/category/news-en/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/category/news-en/",
+  "file": "category_news_en.html",
+  "lang": "en-US",
+  "title": "Archives des News - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/category/news/",
+   "en": "https://www.amasisa.com/category/news-en/",
+   "es": "https://www.amasisa.com/es/category/noticias/",
+   "x-default": "https://www.amasisa.com/category/news-en/"
+  }
+ },
+ "https://www.amasisa.com/en/philosophy/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/philosophy/",
+  "file": "philosophy.html",
+  "lang": "en-US",
+  "title": "Philosophy - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/philosophie/",
+   "en": "https://www.amasisa.com/philosophy/",
+   "es": "https://www.amasisa.com/es/filosofia/",
+   "x-default": "https://www.amasisa.com/philosophy/"
+  }
+ },
+ "https://www.amasisa.com/en/creation-of-value-chains/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/creation-of-value-chains/",
+  "file": "creation_of_value_chains.html",
+  "lang": "en-US",
+  "title": "Creation of value chains - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/creation-de-filieres/",
+   "en": "https://www.amasisa.com/creation-of-value-chains/",
+   "es": "https://www.amasisa.com/es/creacion-de-cadenas-de-valor/",
+   "x-default": "https://www.amasisa.com/creation-of-value-chains/"
+  }
+ },
+ "https://www.amasisa.com/en/agroecological-services/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/agroecological-services/",
+  "file": "agroecological_services.html",
+  "lang": "en-US",
+  "title": "Agroecological services - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/services-agroecologiques/",
+   "en": "https://www.amasisa.com/agroecological-services/",
+   "es": "https://www.amasisa.com/es/servicios-agroecologicos/",
+   "x-default": "https://www.amasisa.com/agroecological-services/"
+  }
+ },
+ "https://www.amasisa.com/en/innovation/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/innovation/",
+  "file": "innovation.html",
+  "lang": "en-US",
+  "title": "Innovation - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/innovation/",
+   "en": "https://www.amasisa.com/innovation/",
+   "es": "https://www.amasisa.com/es/innovacion/",
+   "x-default": "https://www.amasisa.com/innovation/"
+  }
+ },
+ "https://www.amasisa.com/en/trade/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/trade/",
+  "file": "trade.html",
+  "lang": "en-US",
+  "title": "Trade - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/commerce/",
+   "en": "https://www.amasisa.com/trade/",
+   "es": "https://www.amasisa.com/es/el-comercio/",
+   "x-default": "https://www.amasisa.com/trade/"
+  }
+ },
+ "https://www.amasisa.com/2022/02/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/2022/02/",
+  "file": "2022_02.html",
+  "lang": "en-US",
+  "title": "February 2022 - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/2022/02/",
+   "en": "https://www.amasisa.com/2022/02/",
+   "es": "https://www.amasisa.com/es/2022/02/",
+   "x-default": "https://www.amasisa.com/2022/02/"
+  }
+ },
+ "https://www.amasisa.com/2021/09/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/2021/09/",
+  "file": "2021_09.html",
+  "lang": "en-US",
+  "title": "September 2021 - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/2021/09/",
+   "en": "https://www.amasisa.com/2021/09/",
+   "es": "https://www.amasisa.com/es/2021/09/",
+   "x-default": "https://www.amasisa.com/2021/09/"
+  }
+ },
+ "https://www.amasisa.com/philosophie": {
+  "status": 200,
+  "final": "https://www.amasisa.com/philosophy/",
+  "file": "philosophy.html",
+  "lang": "en-US",
+  "title": "Philosophy - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/philosophie/",
+   "en": "https://www.amasisa.com/philosophy/",
+   "es": "https://www.amasisa.com/es/filosofia/",
+   "x-default": "https://www.amasisa.com/philosophy/"
+  }
+ },
+ "https://www.amasisa.com/perou/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/peru/",
+  "file": "peru.html",
+  "lang": "en-US",
+  "title": "Peru - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/perou/",
+   "en": "https://www.amasisa.com/peru/",
+   "es": "https://www.amasisa.com/es/peru/",
+   "x-default": "https://www.amasisa.com/peru/"
+  }
+ },
+ "https://www.amasisa.com/creation-de-filieres/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/creation-of-value-chains/",
+  "file": "creation_of_value_chains.html",
+  "lang": "en-US",
+  "title": "Creation of value chains - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/creation-de-filieres/",
+   "en": "https://www.amasisa.com/creation-of-value-chains/",
+   "es": "https://www.amasisa.com/es/creacion-de-cadenas-de-valor/",
+   "x-default": "https://www.amasisa.com/creation-of-value-chains/"
+  }
+ },
+ "https://www.amasisa.com/amande/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/almond/",
+  "file": "almond.html",
+  "lang": "en-US",
+  "title": "Almond - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/amande/",
+   "en": "https://www.amasisa.com/almond/",
+   "es": "https://www.amasisa.com/es/las-almendras/",
+   "x-default": "https://www.amasisa.com/almond/"
+  }
+ },
+ "https://www.amasisa.com/category/news/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/category/news-en/",
+  "file": "category_news_en.html",
+  "lang": "en-US",
+  "title": "Archives des News - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/category/news/",
+   "en": "https://www.amasisa.com/category/news-en/",
+   "es": "https://www.amasisa.com/es/category/noticias/",
+   "x-default": "https://www.amasisa.com/category/news-en/"
+  }
+ },
+ "https://www.amasisa.com/mentions-legales/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/mentions-legales/",
+  "file": "fr_mentions_legales.html",
+  "lang": "fr-FR",
+  "title": "Mentions légales - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/mentions-legales/"
+  }
+ },
+ "https://www.amasisa.com/cookies/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/cookies/",
+  "file": "fr_cookies.html",
+  "lang": "fr-FR",
+  "title": "Cookies - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/cookies/"
+  }
+ },
+ "https://www.amasisa.com/itemDataObject.url": {
+  "status": 404,
+  "final": "https://www.amasisa.com/itemDataObject.url",
+  "file": "itemDataObject_url.html",
+  "lang": "en-US",
+  "title": "Page non trouvée - Amasisa",
+  "alts": {}
+ },
+ "https://www.amasisa.com/fr/philosophie/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/philosophie/",
+  "file": "fr_philosophie.html",
+  "lang": "fr-FR",
+  "title": "Philosophie - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/philosophie/",
+   "en": "https://www.amasisa.com/philosophy/",
+   "es": "https://www.amasisa.com/es/filosofia/",
+   "x-default": "https://www.amasisa.com/philosophy/"
+  }
+ },
+ "https://www.amasisa.com/fr/savoir-faire/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/savoir-faire/",
+  "file": "fr_savoir_faire.html",
+  "lang": "fr-FR",
+  "title": "Savoir-faire - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/savoir-faire/",
+   "en": "https://www.amasisa.com/know-how/",
+   "es": "https://www.amasisa.com/es/nuestro-know-how/",
+   "x-default": "https://www.amasisa.com/know-how/"
+  }
+ },
+ "https://www.amasisa.com/fr/equipe/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/equipe/",
+  "file": "fr_equipe.html",
+  "lang": "fr-FR",
+  "title": "Équipe - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/equipe/",
+   "en": "https://www.amasisa.com/team/",
+   "es": "https://www.amasisa.com/es/el-equipo/",
+   "x-default": "https://www.amasisa.com/team/"
+  }
+ },
+ "https://www.amasisa.com/fr/perou/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/perou/",
+  "file": "fr_perou.html",
+  "lang": "fr-FR",
+  "title": "Pérou - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/perou/",
+   "en": "https://www.amasisa.com/peru/",
+   "es": "https://www.amasisa.com/es/peru/",
+   "x-default": "https://www.amasisa.com/peru/"
+  }
+ },
+ "https://www.amasisa.com/fr/france-metropolitaine/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/france-metropolitaine/",
+  "file": "fr_france_metropolitaine.html",
+  "lang": "fr-FR",
+  "title": "France Métropolitaine - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/france-metropolitaine/",
+   "en": "https://www.amasisa.com/france/",
+   "es": "https://www.amasisa.com/es/francia/",
+   "x-default": "https://www.amasisa.com/france/"
+  }
+ },
+ "https://www.amasisa.com/fr/guyane-francaise/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/guyane-francaise/",
+  "file": "fr_guyane_francaise.html",
+  "lang": "fr-FR",
+  "title": "Guyane Française - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/guyane-francaise/",
+   "en": "https://www.amasisa.com/french-guiana/",
+   "es": "https://www.amasisa.com/es/guayana-francesa/",
+   "x-default": "https://www.amasisa.com/french-guiana/"
+  }
+ },
+ "https://www.amasisa.com/fr/creation-de-filieres/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/creation-de-filieres/",
+  "file": "fr_creation_de_filieres.html",
+  "lang": "fr-FR",
+  "title": "Création de filières - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/creation-de-filieres/",
+   "en": "https://www.amasisa.com/creation-of-value-chains/",
+   "es": "https://www.amasisa.com/es/creacion-de-cadenas-de-valor/",
+   "x-default": "https://www.amasisa.com/creation-of-value-chains/"
+  }
+ },
+ "https://www.amasisa.com/fr/services-agroecologiques/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/services-agroecologiques/",
+  "file": "fr_services_agroecologiques.html",
+  "lang": "fr-FR",
+  "title": "Services agroécologiques - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/services-agroecologiques/",
+   "en": "https://www.amasisa.com/agroecological-services/",
+   "es": "https://www.amasisa.com/es/servicios-agroecologicos/",
+   "x-default": "https://www.amasisa.com/agroecological-services/"
+  }
+ },
+ "https://www.amasisa.com/fr/innovation/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/innovation/",
+  "file": "fr_innovation.html",
+  "lang": "fr-FR",
+  "title": "Innovation - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/innovation/",
+   "en": "https://www.amasisa.com/innovation/",
+   "es": "https://www.amasisa.com/es/innovacion/",
+   "x-default": "https://www.amasisa.com/innovation/"
+  }
+ },
+ "https://www.amasisa.com/fr/commerce/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/commerce/",
+  "file": "fr_commerce.html",
+  "lang": "fr-FR",
+  "title": "Commerce - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/commerce/",
+   "en": "https://www.amasisa.com/trade/",
+   "es": "https://www.amasisa.com/es/el-comercio/",
+   "x-default": "https://www.amasisa.com/trade/"
+  }
+ },
+ "https://www.amasisa.com/fr/amande/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/amande/",
+  "file": "fr_amande.html",
+  "lang": "fr-FR",
+  "title": "Amande - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/amande/",
+   "en": "https://www.amasisa.com/almond/",
+   "es": "https://www.amasisa.com/es/las-almendras/",
+   "x-default": "https://www.amasisa.com/almond/"
+  }
+ },
+ "https://www.amasisa.com/fr/noisette/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/noisette/",
+  "file": "fr_noisette.html",
+  "lang": "fr-FR",
+  "title": "Noisette - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/noisette/",
+   "en": "https://www.amasisa.com/hazelnut/",
+   "es": "https://www.amasisa.com/es/la-avellana/",
+   "x-default": "https://www.amasisa.com/hazelnut/"
+  }
+ },
+ "https://www.amasisa.com/fr/cacao/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/cacao/",
+  "file": "fr_cacao.html",
+  "lang": "fr-FR",
+  "title": "Cacao - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/cacao/",
+   "en": "https://www.amasisa.com/cocoa/",
+   "es": "https://www.amasisa.com/es/cacao/",
+   "x-default": "https://www.amasisa.com/cocoa/"
+  }
+ },
+ "https://www.amasisa.com/fr/category/news/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/category/news/",
+  "file": "fr_category_news.html",
+  "lang": "fr-FR",
+  "title": "Archives des News - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/category/news/",
+   "en": "https://www.amasisa.com/category/news-en/",
+   "es": "https://www.amasisa.com/es/category/noticias/",
+   "x-default": "https://www.amasisa.com/category/news-en/"
+  }
+ },
+ "https://www.amasisa.com/fr/contact/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/contact/",
+  "file": "fr_contact.html",
+  "lang": "fr-FR",
+  "title": "Contact - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/contact/",
+   "en": "https://www.amasisa.com/contact/",
+   "es": "https://www.amasisa.com/es/contacto/",
+   "x-default": "https://www.amasisa.com/contact/"
+  }
+ },
+ "https://www.amasisa.com/services-agroecologiques/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/agroecological-services/",
+  "file": "agroecological_services.html",
+  "lang": "en-US",
+  "title": "Agroecological services - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/services-agroecologiques/",
+   "en": "https://www.amasisa.com/agroecological-services/",
+   "es": "https://www.amasisa.com/es/servicios-agroecologicos/",
+   "x-default": "https://www.amasisa.com/agroecological-services/"
+  }
+ },
+ "https://www.amasisa.com/commerce/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/trade/",
+  "file": "trade.html",
+  "lang": "en-US",
+  "title": "Trade - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/commerce/",
+   "en": "https://www.amasisa.com/trade/",
+   "es": "https://www.amasisa.com/es/el-comercio/",
+   "x-default": "https://www.amasisa.com/trade/"
+  }
+ },
+ "https://www.amasisa.com/fr/amandera-une-filiere-francaise-damandes-bio/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/amandera-une-filiere-francaise-damandes-bio/",
+  "file": "fr_amandera_une_filiere_francaise_damandes_bio.html",
+  "lang": "fr-FR",
+  "title": "Amandera, une filière française d&#039;amandes bio - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/amandera-une-filiere-francaise-damandes-bio/",
+   "en": "https://www.amasisa.com/amandera-a-french-organic-almond-industry/",
+   "es": "https://www.amasisa.com/es/amandera-una-industria-francesa-de-almendras-ecologicas/",
+   "x-default": "https://www.amasisa.com/amandera-a-french-organic-almond-industry/"
+  }
+ },
+ "https://www.amasisa.com/fr/2022/02/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/2022/02/",
+  "file": "fr_2022_02.html",
+  "lang": "fr-FR",
+  "title": "février 2022 - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/2022/02/",
+   "en": "https://www.amasisa.com/2022/02/",
+   "es": "https://www.amasisa.com/es/2022/02/",
+   "x-default": "https://www.amasisa.com/2022/02/"
+  }
+ },
+ "https://www.amasisa.com/fr/la-permaentreprise/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/la-permaentreprise/",
+  "file": "fr_la_permaentreprise.html",
+  "lang": "fr-FR",
+  "title": "La permaentreprise - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/la-permaentreprise/",
+   "en": "https://www.amasisa.com/the-perma-company/",
+   "es": "https://www.amasisa.com/es/la-empresa-permanente/",
+   "x-default": "https://www.amasisa.com/the-perma-company/"
+  }
+ },
+ "https://www.amasisa.com/fr/repenser-lagriculture-et-agir/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/repenser-lagriculture-et-agir/",
+  "file": "fr_repenser_lagriculture_et_agir.html",
+  "lang": "fr-FR",
+  "title": "Repenser l’agriculture et agir - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/repenser-lagriculture-et-agir/",
+   "en": "https://www.amasisa.com/rethinking-agriculture-and-acting/",
+   "es": "https://www.amasisa.com/es/repensar-la-agricultura-y-pasar-a-la-accion/",
+   "x-default": "https://www.amasisa.com/rethinking-agriculture-and-acting/"
+  }
+ },
+ "https://www.amasisa.com/fr/2021/09/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/2021/09/",
+  "file": "fr_2021_09.html",
+  "lang": "fr-FR",
+  "title": "septembre 2021 - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/2021/09/",
+   "en": "https://www.amasisa.com/2021/09/",
+   "es": "https://www.amasisa.com/es/2021/09/",
+   "x-default": "https://www.amasisa.com/2021/09/"
+  }
+ },
+ "https://www.amasisa.com/es/filosofia/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/es/filosofia/",
+  "file": "es_filosofia.html",
+  "lang": "es-ES",
+  "title": "Filosofía - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/philosophie/",
+   "en": "https://www.amasisa.com/philosophy/",
+   "es": "https://www.amasisa.com/es/filosofia/",
+   "x-default": "https://www.amasisa.com/philosophy/"
+  }
+ },
+ "https://www.amasisa.com/es/nuestro-know-how/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/es/nuestro-know-how/",
+  "file": "es_nuestro_know_how.html",
+  "lang": "es-ES",
+  "title": "Nuestro ‘know how’ - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/savoir-faire/",
+   "en": "https://www.amasisa.com/know-how/",
+   "es": "https://www.amasisa.com/es/nuestro-know-how/",
+   "x-default": "https://www.amasisa.com/know-how/"
+  }
+ },
+ "https://www.amasisa.com/es/el-equipo/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/es/el-equipo/",
+  "file": "es_el_equipo.html",
+  "lang": "es-ES",
+  "title": "El equipo - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/equipe/",
+   "en": "https://www.amasisa.com/team/",
+   "es": "https://www.amasisa.com/es/el-equipo/",
+   "x-default": "https://www.amasisa.com/team/"
+  }
+ },
+ "https://www.amasisa.com/es/peru/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/es/peru/",
+  "file": "es_peru.html",
+  "lang": "es-ES",
+  "title": "Perú - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/perou/",
+   "en": "https://www.amasisa.com/peru/",
+   "es": "https://www.amasisa.com/es/peru/",
+   "x-default": "https://www.amasisa.com/peru/"
+  }
+ },
+ "https://www.amasisa.com/es/francia/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/es/francia/",
+  "file": "es_francia.html",
+  "lang": "es-ES",
+  "title": "Francia - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/france-metropolitaine/",
+   "en": "https://www.amasisa.com/france/",
+   "es": "https://www.amasisa.com/es/francia/",
+   "x-default": "https://www.amasisa.com/france/"
+  }
+ },
+ "https://www.amasisa.com/es/guayana-francesa/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/es/guayana-francesa/",
+  "file": "es_guayana_francesa.html",
+  "lang": "es-ES",
+  "title": "Guayana Francesa - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/guyane-francaise/",
+   "en": "https://www.amasisa.com/french-guiana/",
+   "es": "https://www.amasisa.com/es/guayana-francesa/",
+   "x-default": "https://www.amasisa.com/french-guiana/"
+  }
+ },
+ "https://www.amasisa.com/es/creacion-de-cadenas-de-valor/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/es/creacion-de-cadenas-de-valor/",
+  "file": "es_creacion_de_cadenas_de_valor.html",
+  "lang": "es-ES",
+  "title": "Creación de cadenas de valor - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/creation-de-filieres/",
+   "en": "https://www.amasisa.com/creation-of-value-chains/",
+   "es": "https://www.amasisa.com/es/creacion-de-cadenas-de-valor/",
+   "x-default": "https://www.amasisa.com/creation-of-value-chains/"
+  }
+ },
+ "https://www.amasisa.com/es/servicios-agroecologicos/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/es/servicios-agroecologicos/",
+  "file": "es_servicios_agroecologicos.html",
+  "lang": "es-ES",
+  "title": "Servicios agroecológicos - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/services-agroecologiques/",
+   "en": "https://www.amasisa.com/agroecological-services/",
+   "es": "https://www.amasisa.com/es/servicios-agroecologicos/",
+   "x-default": "https://www.amasisa.com/agroecological-services/"
+  }
+ },
+ "https://www.amasisa.com/es/innovacion/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/es/innovacion/",
+  "file": "es_innovacion.html",
+  "lang": "es-ES",
+  "title": "Innovación - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/innovation/",
+   "en": "https://www.amasisa.com/innovation/",
+   "es": "https://www.amasisa.com/es/innovacion/",
+   "x-default": "https://www.amasisa.com/innovation/"
+  }
+ },
+ "https://www.amasisa.com/es/el-comercio/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/es/el-comercio/",
+  "file": "es_el_comercio.html",
+  "lang": "es-ES",
+  "title": "El comercio - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/commerce/",
+   "en": "https://www.amasisa.com/trade/",
+   "es": "https://www.amasisa.com/es/el-comercio/",
+   "x-default": "https://www.amasisa.com/trade/"
+  }
+ },
+ "https://www.amasisa.com/es/las-almendras/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/es/las-almendras/",
+  "file": "es_las_almendras.html",
+  "lang": "es-ES",
+  "title": "Las almendras - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/amande/",
+   "en": "https://www.amasisa.com/almond/",
+   "es": "https://www.amasisa.com/es/las-almendras/",
+   "x-default": "https://www.amasisa.com/almond/"
+  }
+ },
+ "https://www.amasisa.com/es/la-avellana/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/es/la-avellana/",
+  "file": "es_la_avellana.html",
+  "lang": "es-ES",
+  "title": "La avellana - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/noisette/",
+   "en": "https://www.amasisa.com/hazelnut/",
+   "es": "https://www.amasisa.com/es/la-avellana/",
+   "x-default": "https://www.amasisa.com/hazelnut/"
+  }
+ },
+ "https://www.amasisa.com/es/cacao/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/es/cacao/",
+  "file": "es_cacao.html",
+  "lang": "es-ES",
+  "title": "Cacao - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/cacao/",
+   "en": "https://www.amasisa.com/cocoa/",
+   "es": "https://www.amasisa.com/es/cacao/",
+   "x-default": "https://www.amasisa.com/cocoa/"
+  }
+ },
+ "https://www.amasisa.com/es/category/noticias/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/es/category/noticias/",
+  "file": "es_category_noticias.html",
+  "lang": "es-ES",
+  "title": "Archives des Noticias - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/category/news/",
+   "en": "https://www.amasisa.com/category/news-en/",
+   "es": "https://www.amasisa.com/es/category/noticias/",
+   "x-default": "https://www.amasisa.com/category/news-en/"
+  }
+ },
+ "https://www.amasisa.com/es/contacto/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/es/contacto/",
+  "file": "es_contacto.html",
+  "lang": "es-ES",
+  "title": "Contacto - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/contact/",
+   "en": "https://www.amasisa.com/contact/",
+   "es": "https://www.amasisa.com/es/contacto/",
+   "x-default": "https://www.amasisa.com/contact/"
+  }
+ },
+ "https://www.amasisa.com/es/amandera-una-industria-francesa-de-almendras-ecologicas/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/es/amandera-una-industria-francesa-de-almendras-ecologicas/",
+  "file": "es_amandera_una_industria_francesa_de_almendras_ecologicas.html",
+  "lang": "es-ES",
+  "title": "Amandera, una industria francesa de almendras ecológicas - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/amandera-une-filiere-francaise-damandes-bio/",
+   "en": "https://www.amasisa.com/amandera-a-french-organic-almond-industry/",
+   "es": "https://www.amasisa.com/es/amandera-una-industria-francesa-de-almendras-ecologicas/",
+   "x-default": "https://www.amasisa.com/amandera-a-french-organic-almond-industry/"
+  }
+ },
+ "https://www.amasisa.com/es/2022/02/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/es/2022/02/",
+  "file": "es_2022_02.html",
+  "lang": "es-ES",
+  "title": "febrero 2022 - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/2022/02/",
+   "en": "https://www.amasisa.com/2022/02/",
+   "es": "https://www.amasisa.com/es/2022/02/",
+   "x-default": "https://www.amasisa.com/2022/02/"
+  }
+ },
+ "https://www.amasisa.com/es/la-empresa-permanente/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/es/la-empresa-permanente/",
+  "file": "es_la_empresa_permanente.html",
+  "lang": "es-ES",
+  "title": "La empresa permanente - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/la-permaentreprise/",
+   "en": "https://www.amasisa.com/the-perma-company/",
+   "es": "https://www.amasisa.com/es/la-empresa-permanente/",
+   "x-default": "https://www.amasisa.com/the-perma-company/"
+  }
+ },
+ "https://www.amasisa.com/es/repensar-la-agricultura-y-pasar-a-la-accion/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/es/repensar-la-agricultura-y-pasar-a-la-accion/",
+  "file": "es_repensar_la_agricultura_y_pasar_a_la_accion.html",
+  "lang": "es-ES",
+  "title": "Repensar la agricultura y pasar a la acción - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/repenser-lagriculture-et-agir/",
+   "en": "https://www.amasisa.com/rethinking-agriculture-and-acting/",
+   "es": "https://www.amasisa.com/es/repensar-la-agricultura-y-pasar-a-la-accion/",
+   "x-default": "https://www.amasisa.com/rethinking-agriculture-and-acting/"
+  }
+ },
+ "https://www.amasisa.com/es/2021/09/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/es/2021/09/",
+  "file": "es_2021_09.html",
+  "lang": "es-ES",
+  "title": "septiembre 2021 - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/2021/09/",
+   "en": "https://www.amasisa.com/2021/09/",
+   "es": "https://www.amasisa.com/es/2021/09/",
+   "x-default": "https://www.amasisa.com/2021/09/"
+  }
+ },
+ "https://www.amasisa.com/arbre-fruitier-formes-libres-et-formes-jardinees/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/arbre-fruitier-formes-libres-et-formes-jardinees/",
+  "file": "fr_arbre_fruitier_formes_libres_et_formes_jardinees.html",
+  "lang": "fr-FR",
+  "title": "Arbre fruitier : formes libres et formes jardinées - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/arbre-fruitier-formes-libres-et-formes-jardinees/"
+  }
+ },
+ "https://www.amasisa.com/le-commerce-equitable-nord-nord-pour-developper-lagroecologie/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/le-commerce-equitable-nord-nord-pour-developper-lagroecologie/",
+  "file": "fr_le_commerce_equitable_nord_nord_pour_developper_lagroecologie.html",
+  "lang": "fr-FR",
+  "title": "Le commerce équitable Nord-Nord pour développer l’agroécologie - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/le-commerce-equitable-nord-nord-pour-developper-lagroecologie/"
+  }
+ },
+ "https://www.amasisa.com/abeilles-de-vert/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/abeilles-de-vert/",
+  "file": "fr_abeilles_de_vert.html",
+  "lang": "fr-FR",
+  "title": "Abeilles de vert - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/abeilles-de-vert/"
+  }
+ },
+ "https://www.amasisa.com/champignons-champions/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/champignons-champions/",
+  "file": "fr_champignons_champions.html",
+  "lang": "fr-FR",
+  "title": "Champignons, Champions - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/champignons-champions/"
+  }
+ },
+ "https://www.amasisa.com/lagriculture-andine-nest-elle-pas-inspirante/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/lagriculture-andine-nest-elle-pas-inspirante/",
+  "file": "fr_lagriculture_andine_nest_elle_pas_inspirante.html",
+  "lang": "fr-FR",
+  "title": "L’agriculture andine n’est-elle pas inspirante ? - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/lagriculture-andine-nest-elle-pas-inspirante/"
+  }
+ },
+ "https://www.amasisa.com/quelle-finance-pour-lagriculture-regenerative/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/quelle-finance-pour-lagriculture-regenerative/",
+  "file": "fr_quelle_finance_pour_lagriculture_regenerative.html",
+  "lang": "fr-FR",
+  "title": "Quelle finance pour l’agriculture régénérative ? - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/quelle-finance-pour-lagriculture-regenerative/"
+  }
+ },
+ "https://www.amasisa.com/les-conditions-dun-agrosysteme-a-cacao-performant/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/les-conditions-dun-agrosysteme-a-cacao-performant/",
+  "file": "fr_les_conditions_dun_agrosysteme_a_cacao_performant.html",
+  "lang": "fr-FR",
+  "title": "Les conditions d’un agrosystème à cacao performant - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/les-conditions-dun-agrosysteme-a-cacao-performant/"
+  }
+ },
+ "https://www.amasisa.com/une-vie-en-chocolat/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/une-vie-en-chocolat/",
+  "file": "fr_une_vie_en_chocolat.html",
+  "lang": "fr-FR",
+  "title": "Une vie en chocolat - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/une-vie-en-chocolat/"
+  }
+ },
+ "https://www.amasisa.com/reflexion-de-jardinier/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/reflexion-de-jardinier/",
+  "file": "fr_reflexion_de_jardinier.html",
+  "lang": "fr-FR",
+  "title": "Réflexion de jardinier - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/reflexion-de-jardinier/"
+  }
+ },
+ "https://www.amasisa.com/repondons-a-lappel-de-la-foret/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/repondons-a-lappel-de-la-foret/",
+  "file": "fr_repondons_a_lappel_de_la_foret.html",
+  "lang": "fr-FR",
+  "title": "Répondons à l’appel de la forêt - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/repondons-a-lappel-de-la-foret/"
+  }
+ },
+ "https://www.amasisa.com/la-vie-secrete-des-forets-tropicales/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/la-vie-secrete-des-forets-tropicales/",
+  "file": "fr_la_vie_secrete_des_forets_tropicales.html",
+  "lang": "fr-FR",
+  "title": "La vie secrète des forêts tropicales - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/la-vie-secrete-des-forets-tropicales/"
+  }
+ },
+ "https://www.amasisa.com/des-amandes-provencales-pour-repenser-lagriculture/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/des-amandes-provencales-pour-repenser-lagriculture/",
+  "file": "fr_des_amandes_provencales_pour_repenser_lagriculture.html",
+  "lang": "fr-FR",
+  "title": "Des amandes provençales pour repenser l&#039;agriculture - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/des-amandes-provencales-pour-repenser-lagriculture/"
+  }
+ },
+ "https://www.amasisa.com/amandera-leve-1me-aupres-de-partenaires-financiers-engages-pour-developper-ses-filieres-amandes-et-noisettes-bio-francaises/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/amandera-leve-1me-aupres-de-partenaires-financiers-engages-pour-developper-ses-filieres-amandes-et-noisettes-bio-francaises/",
+  "file": "fr_amandera_leve_1me_aupres_de_partenaires_financiers_engages_pour_developper_ses_filieres_amandes_et_noisettes_bio_francaises.html",
+  "lang": "fr-FR",
+  "title": "Amandera lève 1M€ auprès de partenaires financiers engagés pour développer ses filières amandes et noisettes bio françaises - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/amandera-leve-1me-aupres-de-partenaires-financiers-engages-pour-developper-ses-filieres-amandes-et-noisettes-bio-francaises/"
+  }
+ },
+ "https://www.amasisa.com/accueil-old/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/accueil-old/",
+  "file": "fr_accueil_old.html",
+  "lang": "fr-FR",
+  "title": "Free Agency Template - Jupiter X Lite",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/accueil-old/"
+  }
+ },
+ "https://www.amasisa.com/philosophie-old/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/philosophie-old/",
+  "file": "fr_philosophie_old.html",
+  "lang": "fr-FR",
+  "title": "Philosophie-old - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/philosophie-old/"
+  }
+ },
+ "https://www.amasisa.com/partenaires/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/partenaires/",
+  "file": "fr_partenaires.html",
+  "lang": "fr-FR",
+  "title": "Partenaires - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/partenaires/"
+  }
+ },
+ "https://www.amasisa.com/en/know-how/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/know-how/",
+  "file": "know_how.html",
+  "lang": "en-US",
+  "title": "Know-how - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/savoir-faire/",
+   "en": "https://www.amasisa.com/know-how/",
+   "es": "https://www.amasisa.com/es/nuestro-know-how/",
+   "x-default": "https://www.amasisa.com/know-how/"
+  }
+ },
+ "https://www.amasisa.com/services/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/services/",
+  "file": "fr_services.html",
+  "lang": "fr-FR",
+  "title": "Services - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/services/"
+  }
+ },
+ "https://www.amasisa.com/en/contact/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/contact/",
+  "file": "contact.html",
+  "lang": "en-US",
+  "title": "Contact - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/contact/",
+   "en": "https://www.amasisa.com/contact/",
+   "es": "https://www.amasisa.com/es/contacto/",
+   "x-default": "https://www.amasisa.com/contact/"
+  }
+ },
+ "https://www.amasisa.com/en/france/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/france/",
+  "file": "france.html",
+  "lang": "en-US",
+  "title": "France - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/france-metropolitaine/",
+   "en": "https://www.amasisa.com/france/",
+   "es": "https://www.amasisa.com/es/francia/",
+   "x-default": "https://www.amasisa.com/france/"
+  }
+ },
+ "https://www.amasisa.com/en/french-guiana/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/french-guiana/",
+  "file": "french_guiana.html",
+  "lang": "en-US",
+  "title": "French Guiana - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/guyane-francaise/",
+   "en": "https://www.amasisa.com/french-guiana/",
+   "es": "https://www.amasisa.com/es/guayana-francesa/",
+   "x-default": "https://www.amasisa.com/french-guiana/"
+  }
+ },
+ "https://www.amasisa.com/en/almond/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/almond/",
+  "file": "almond.html",
+  "lang": "en-US",
+  "title": "Almond - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/amande/",
+   "en": "https://www.amasisa.com/almond/",
+   "es": "https://www.amasisa.com/es/las-almendras/",
+   "x-default": "https://www.amasisa.com/almond/"
+  }
+ },
+ "https://www.amasisa.com/en/hazelnut/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/hazelnut/",
+  "file": "hazelnut.html",
+  "lang": "en-US",
+  "title": "Hazelnut - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/noisette/",
+   "en": "https://www.amasisa.com/hazelnut/",
+   "es": "https://www.amasisa.com/es/la-avellana/",
+   "x-default": "https://www.amasisa.com/hazelnut/"
+  }
+ },
+ "https://www.amasisa.com/en/cocoa/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/cocoa/",
+  "file": "cocoa.html",
+  "lang": "en-US",
+  "title": "Cocoa - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/cacao/",
+   "en": "https://www.amasisa.com/cocoa/",
+   "es": "https://www.amasisa.com/es/cacao/",
+   "x-default": "https://www.amasisa.com/cocoa/"
+  }
+ },
+ "https://www.amasisa.com/emploi/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/emploi/",
+  "file": "fr_emploi.html",
+  "lang": "fr-FR",
+  "title": "Emploi - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/emploi/"
+  }
+ },
+ "https://www.amasisa.com/en/team/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/team/",
+  "file": "team.html",
+  "lang": "en-US",
+  "title": "Team - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/equipe/",
+   "en": "https://www.amasisa.com/team/",
+   "es": "https://www.amasisa.com/es/el-equipo/",
+   "x-default": "https://www.amasisa.com/team/"
+  }
+ },
+ "https://www.amasisa.com/revue-de-presse/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/revue-de-presse/",
+  "file": "fr_revue_de_presse.html",
+  "lang": "fr-FR",
+  "title": "Revue de presse - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/revue-de-presse/"
+  }
+ },
+ "https://www.amasisa.com/en/category/news-en/": {
+  "status": 404,
+  "final": "https://www.amasisa.com/en/category/news-en/",
+  "file": "en_category_news_en.html",
+  "lang": "en-US",
+  "title": "Page non trouvée - Amasisa",
+  "alts": {}
+ },
+ "https://www.amasisa.com/philosophie/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/philosophy/",
+  "file": "philosophy.html",
+  "lang": "en-US",
+  "title": "Philosophy - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/philosophie/",
+   "en": "https://www.amasisa.com/philosophy/",
+   "es": "https://www.amasisa.com/es/filosofia/",
+   "x-default": "https://www.amasisa.com/philosophy/"
+  }
+ },
+ "https://www.amasisa.com/savoir-faire/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/know-how/",
+  "file": "know_how.html",
+  "lang": "en-US",
+  "title": "Know-how - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/savoir-faire/",
+   "en": "https://www.amasisa.com/know-how/",
+   "es": "https://www.amasisa.com/es/nuestro-know-how/",
+   "x-default": "https://www.amasisa.com/know-how/"
+  }
+ },
+ "https://www.amasisa.com/equipe/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/team/",
+  "file": "team.html",
+  "lang": "en-US",
+  "title": "Team - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/equipe/",
+   "en": "https://www.amasisa.com/team/",
+   "es": "https://www.amasisa.com/es/el-equipo/",
+   "x-default": "https://www.amasisa.com/team/"
+  }
+ },
+ "https://www.amasisa.com/france-metropolitaine/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/france/",
+  "file": "france.html",
+  "lang": "en-US",
+  "title": "France - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/france-metropolitaine/",
+   "en": "https://www.amasisa.com/france/",
+   "es": "https://www.amasisa.com/es/francia/",
+   "x-default": "https://www.amasisa.com/france/"
+  }
+ },
+ "https://www.amasisa.com/guyane-francaise/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/french-guiana/",
+  "file": "french_guiana.html",
+  "lang": "en-US",
+  "title": "French Guiana - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/guyane-francaise/",
+   "en": "https://www.amasisa.com/french-guiana/",
+   "es": "https://www.amasisa.com/es/guayana-francesa/",
+   "x-default": "https://www.amasisa.com/french-guiana/"
+  }
+ },
+ "https://www.amasisa.com/noisette/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/hazelnut/",
+  "file": "hazelnut.html",
+  "lang": "en-US",
+  "title": "Hazelnut - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/noisette/",
+   "en": "https://www.amasisa.com/hazelnut/",
+   "es": "https://www.amasisa.com/es/la-avellana/",
+   "x-default": "https://www.amasisa.com/hazelnut/"
+  }
+ },
+ "https://www.amasisa.com/cacao/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/cocoa/",
+  "file": "cocoa.html",
+  "lang": "en-US",
+  "title": "Cocoa - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/cacao/",
+   "en": "https://www.amasisa.com/cocoa/",
+   "es": "https://www.amasisa.com/es/cacao/",
+   "x-default": "https://www.amasisa.com/cocoa/"
+  }
+ },
+ "https://www.amasisa.com/category/news/page/2/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/category/news-en/",
+  "file": "category_news_en.html",
+  "lang": "en-US",
+  "title": "Archives des News - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/category/news/",
+   "en": "https://www.amasisa.com/category/news-en/",
+   "es": "https://www.amasisa.com/es/category/noticias/",
+   "x-default": "https://www.amasisa.com/category/news-en/"
+  }
+ },
+ "https://www.amasisa.com/fr/2021/08/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/2021/08/",
+  "file": "fr_2021_08.html",
+  "lang": "fr-FR",
+  "title": "août 2021 - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/2021/08/"
+  }
+ },
+ "https://www.amasisa.com/fr/2020/10/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/2020/10/",
+  "file": "fr_2020_10.html",
+  "lang": "fr-FR",
+  "title": "octobre 2020 - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/2020/10/"
+  }
+ },
+ "https://www.amasisa.com/fr/2020/09/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/2020/09/",
+  "file": "fr_2020_09.html",
+  "lang": "fr-FR",
+  "title": "septembre 2020 - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/2020/09/"
+  }
+ },
+ "https://www.amasisa.com/fr/2020/08/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/2020/08/",
+  "file": "fr_2020_08.html",
+  "lang": "fr-FR",
+  "title": "août 2020 - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/2020/08/"
+  }
+ },
+ "https://www.amasisa.com/fr/2019/08/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/2019/08/",
+  "file": "fr_2019_08.html",
+  "lang": "fr-FR",
+  "title": "août 2019 - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/2019/08/"
+  }
+ },
+ "https://www.amasisa.com/fr/2019/04/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/2019/04/",
+  "file": "fr_2019_04.html",
+  "lang": "fr-FR",
+  "title": "avril 2019 - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/2019/04/"
+  }
+ },
+ "https://www.amasisa.com/fr/2018/11/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/2018/11/",
+  "file": "fr_2018_11.html",
+  "lang": "fr-FR",
+  "title": "novembre 2018 - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/2018/11/"
+  }
+ },
+ "https://www.amasisa.com/fr/2018/05/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/2018/05/",
+  "file": "fr_2018_05.html",
+  "lang": "fr-FR",
+  "title": "mai 2018 - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/2018/05/"
+  }
+ },
+ "https://www.amasisa.com/fr/2017/09/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/2017/09/",
+  "file": "fr_2017_09.html",
+  "lang": "fr-FR",
+  "title": "septembre 2017 - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/2017/09/"
+  }
+ },
+ "https://www.amasisa.com/fr/2017/04/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/fr/2017/04/",
+  "file": "fr_2017_04.html",
+  "lang": "fr-FR",
+  "title": "avril 2017 - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/2017/04/"
+  }
+ },
+ "https://www.amasisa.com/amandera-une-filiere-francaise-damandes-bio/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/amandera-a-french-organic-almond-industry/",
+  "file": "amandera_a_french_organic_almond_industry.html",
+  "lang": "en-US",
+  "title": "Amandera, a French organic almond industry - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/amandera-une-filiere-francaise-damandes-bio/",
+   "en": "https://www.amasisa.com/amandera-a-french-organic-almond-industry/",
+   "es": "https://www.amasisa.com/es/amandera-una-industria-francesa-de-almendras-ecologicas/",
+   "x-default": "https://www.amasisa.com/amandera-a-french-organic-almond-industry/"
+  }
+ },
+ "https://www.amasisa.com/la-permaentreprise/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/the-perma-company/",
+  "file": "the_perma_company.html",
+  "lang": "en-US",
+  "title": "The perma-company - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/la-permaentreprise/",
+   "en": "https://www.amasisa.com/the-perma-company/",
+   "es": "https://www.amasisa.com/es/la-empresa-permanente/",
+   "x-default": "https://www.amasisa.com/the-perma-company/"
+  }
+ },
+ "https://www.amasisa.com/repenser-lagriculture-et-agir/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/rethinking-agriculture-and-acting/",
+  "file": "rethinking_agriculture_and_acting.html",
+  "lang": "en-US",
+  "title": "Rethinking agriculture and acting - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/repenser-lagriculture-et-agir/",
+   "en": "https://www.amasisa.com/rethinking-agriculture-and-acting/",
+   "es": "https://www.amasisa.com/es/repensar-la-agricultura-y-pasar-a-la-accion/",
+   "x-default": "https://www.amasisa.com/rethinking-agriculture-and-acting/"
+  }
+ },
+ "https://www.amasisa.com/amandera-una-industria-francesa-de-almendras-ecologicas/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/amandera-a-french-organic-almond-industry/",
+  "file": "amandera_a_french_organic_almond_industry.html",
+  "lang": "en-US",
+  "title": "Amandera, a French organic almond industry - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/amandera-une-filiere-francaise-damandes-bio/",
+   "en": "https://www.amasisa.com/amandera-a-french-organic-almond-industry/",
+   "es": "https://www.amasisa.com/es/amandera-una-industria-francesa-de-almendras-ecologicas/",
+   "x-default": "https://www.amasisa.com/amandera-a-french-organic-almond-industry/"
+  }
+ },
+ "https://www.amasisa.com/la-empresa-permanente/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/the-perma-company/",
+  "file": "the_perma_company.html",
+  "lang": "en-US",
+  "title": "The perma-company - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/la-permaentreprise/",
+   "en": "https://www.amasisa.com/the-perma-company/",
+   "es": "https://www.amasisa.com/es/la-empresa-permanente/",
+   "x-default": "https://www.amasisa.com/the-perma-company/"
+  }
+ },
+ "https://www.amasisa.com/repensar-la-agricultura-y-pasar-a-la-accion/": {
+  "status": 200,
+  "final": "https://www.amasisa.com/rethinking-agriculture-and-acting/",
+  "file": "rethinking_agriculture_and_acting.html",
+  "lang": "en-US",
+  "title": "Rethinking agriculture and acting - Amasisa",
+  "alts": {
+   "fr": "https://www.amasisa.com/fr/repenser-lagriculture-et-agir/",
+   "en": "https://www.amasisa.com/rethinking-agriculture-and-acting/",
+   "es": "https://www.amasisa.com/es/repensar-la-agricultura-y-pasar-a-la-accion/",
+   "x-default": "https://www.amasisa.com/rethinking-agriculture-and-acting/"
+  }
+ }
+}

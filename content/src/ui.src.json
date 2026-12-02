@@ -1,0 +1,504 @@
+{
+  "_about": "Cadenas de interfaz y rutas. 'official' = texto ya existente en la web oficial de ese idioma; el resto es nuevo y se lista en traducciones-nuevas.md para validación.",
+  "routes": {
+    "home": {
+      "fr": "",
+      "en": "",
+      "es": ""
+    },
+    "amasisa": {
+      "fr": "amasisa",
+      "en": "amasisa",
+      "es": "amasisa"
+    },
+    "projects": {
+      "fr": "projets",
+      "en": "projects",
+      "es": "proyectos"
+    },
+    "services": {
+      "fr": "services",
+      "en": "services",
+      "es": "servicios"
+    },
+    "cacao": {
+      "fr": "cacao-chocolats",
+      "en": "cacao-chocolate",
+      "es": "cacao-chocolates"
+    },
+    "specs": {
+      "fr": "fiches-techniques",
+      "en": "technical-sheets",
+      "es": "fichas-tecnicas"
+    },
+    "nuts": {
+      "fr": "amande-noisette",
+      "en": "almond-hazelnut",
+      "es": "almendra-avellana"
+    },
+    "news": {
+      "fr": "actualites",
+      "en": "news",
+      "es": "noticias"
+    },
+    "contact": {
+      "fr": "contact",
+      "en": "contact",
+      "es": "contacto"
+    },
+    "legal": {
+      "fr": "mentions-legales",
+      "en": "legal-notice",
+      "es": "aviso-legal"
+    },
+    "cookies": {
+      "fr": "cookies",
+      "en": "cookies",
+      "es": "cookies"
+    }
+  },
+  "nav": {
+    "amasisa": {
+      "fr": "Amasisa",
+      "en": "Amasisa",
+      "es": "Amasisa",
+      "official": true
+    },
+    "projects": {
+      "fr": "Projets",
+      "en": "Projects",
+      "es": "Proyectos",
+      "official": true
+    },
+    "services": {
+      "fr": "Services",
+      "en": "Services",
+      "es": "Servicios",
+      "official": true
+    },
+    "cacao": {
+      "fr": "Cacao & chocolats",
+      "en": "Cacao & chocolate",
+      "es": "Cacao y chocolates"
+    },
+    "specs": {
+      "fr": "Fiches techniques",
+      "en": "Technical sheets",
+      "es": "Fichas técnicas"
+    },
+    "nuts": {
+      "fr": "Amande & noisette",
+      "en": "Almond & hazelnut",
+      "es": "Almendra y avellana"
+    },
+    "news": {
+      "fr": "Actualités",
+      "en": "News",
+      "es": "Noticias"
+    },
+    "contact": {
+      "fr": "Contact",
+      "en": "Contact",
+      "es": "Contacto",
+      "official": true
+    },
+    "legal": {
+      "fr": "Mentions légales",
+      "en": "Legal notice",
+      "es": "Aviso legal"
+    },
+    "cookies": {
+      "fr": "Cookies",
+      "en": "Cookies",
+      "es": "Cookies"
+    },
+    "menu": {
+      "fr": "Menu",
+      "en": "Menu",
+      "es": "Menú"
+    },
+    "close": {
+      "fr": "Fermer",
+      "en": "Close",
+      "es": "Cerrar"
+    },
+    "skip": {
+      "fr": "Aller au contenu",
+      "en": "Skip to content",
+      "es": "Ir al contenido"
+    },
+    "lang_label": {
+      "fr": "Langue",
+      "en": "Language",
+      "es": "Idioma"
+    },
+    "home": {
+      "fr": "Accueil AMASISA",
+      "en": "AMASISA home",
+      "es": "Inicio AMASISA"
+    },
+    "chapters": {
+      "fr": "Chapitres",
+      "en": "Chapters",
+      "es": "Capítulos"
+    },
+    "products": {
+      "fr": "Produits",
+      "en": "Products",
+      "es": "Productos",
+      "official": true
+    },
+    "open_sub": {
+      "fr": "Ouvrir le sous-menu",
+      "en": "Open submenu",
+      "es": "Abrir submenú"
+    }
+  },
+  "home": {
+    "cta_chocolate": {
+      "fr": "Découvrir nos chocolats",
+      "en": "Discover our chocolate",
+      "es": "Descubrir nuestros chocolates"
+    },
+    "cta_cycle": {
+      "fr": "Le cycle du cacao",
+      "en": "The cacao cycle",
+      "es": "El ciclo del cacao"
+    },
+    "more": {
+      "fr": "En savoir plus",
+      "en": "Learn more",
+      "es": "Saber más",
+      "official": true
+    },
+    "philosophy_tree_caption": {
+      "fr": "Erythrina amasisa, « madre de cacao »",
+      "en": "Erythrina amasisa, “madre de cacao”",
+      "es": "Erythrina amasisa, «madre de cacao»"
+    },
+    "projects_title": {
+      "fr": "Trois territoires à restaurer",
+      "en": "Three landscapes to restore",
+      "es": "Tres territorios por restaurar"
+    },
+    "projects_map_label": {
+      "fr": "Carte des projets AMASISA : Pérou, France et Guyane française",
+      "en": "Map of AMASISA projects: Peru, France and French Guiana",
+      "es": "Mapa de los proyectos de AMASISA: Perú, Francia y Guayana Francesa"
+    },
+    "chocolate_title": {
+      "fr": "Un chocolat par variété",
+      "en": "One chocolate per variety",
+      "es": "Un chocolate por variedad"
+    },
+    "filter_all": {
+      "fr": "Tout",
+      "en": "All",
+      "es": "Todo"
+    },
+    "filter_label": {
+      "fr": "Filtrer par gamme",
+      "en": "Filter by range",
+      "es": "Filtrar por gama"
+    },
+    "showcase_label": {
+      "fr": "Vitrine des produits",
+      "en": "Product showcase",
+      "es": "Vitrina de productos"
+    },
+    "awards_title": {
+      "fr": "Distinctions 2025",
+      "en": "2025 awards",
+      "es": "Premios 2025"
+    },
+    "news_title": {
+      "fr": "Dernières Actualités",
+      "en": "Latest News",
+      "es": "Últimas noticias",
+      "official": true
+    },
+    "news_all": {
+      "fr": "Toutes les actualités",
+      "en": "All news",
+      "es": "Todas las noticias"
+    },
+    "sdg_title": {
+      "fr": "Objectifs de développement durable de l’ONU",
+      "en": "UN Sustainable Development Goals",
+      "es": "Objetivos de Desarrollo Sostenible de la ONU"
+    },
+    "sdg_intro": {
+      "fr": "Nos projets contribuent à sept des objectifs fixés par les Nations unies.",
+      "en": "Our projects contribute to seven of the goals set by the United Nations.",
+      "es": "Nuestros proyectos contribuyen a siete de los objetivos fijados por las Naciones Unidas."
+    },
+    "step": {
+      "fr": "Étape",
+      "en": "Step",
+      "es": "Paso"
+    },
+    "of": {
+      "fr": "sur",
+      "en": "of",
+      "es": "de"
+    },
+    "scroll_hint": {
+      "fr": "Faire défiler",
+      "en": "Scroll",
+      "es": "Desplazar"
+    },
+    "prev": {
+      "fr": "Produits précédents",
+      "en": "Previous products",
+      "es": "Productos anteriores"
+    },
+    "next": {
+      "fr": "Produits suivants",
+      "en": "Next products",
+      "es": "Productos siguientes"
+    }
+  },
+  "footer": {
+    "navigation": {
+      "fr": "Navigation",
+      "en": "Navigation",
+      "es": "Navegación",
+      "official_fr": true
+    },
+    "latest": {
+      "fr": "Derniers articles",
+      "en": "Latest articles",
+      "es": "Últimos artículos",
+      "official_fr": true
+    },
+    "connected": {
+      "fr": "Restons connectés !",
+      "en": "Let’s stay in touch!",
+      "es": "¡Sigamos conectados!",
+      "official_fr": true
+    },
+    "peru": {
+      "fr": "Pérou",
+      "en": "Peru",
+      "es": "Perú"
+    },
+    "france": {
+      "fr": "France",
+      "en": "France",
+      "es": "Francia"
+    },
+    "rights": {
+      "fr": "Tous droits réservés.",
+      "en": "All rights reserved.",
+      "es": "Todos los derechos reservados."
+    },
+    "credits": {
+      "fr": "Site",
+      "en": "Website",
+      "es": "Sitio web"
+    }
+  },
+  "alts": {
+    "amasisa.jpg": {
+      "fr": "Parcelle agroforestière d’AMASISA à San Martín, Pérou : jeunes cacaoyers sous les arbres d’ombrage",
+      "en": "AMASISA agroforestry plot in San Martín, Peru: young cacao trees under shade trees",
+      "es": "Parcela agroforestal de AMASISA en San Martín, Perú: cacaos jóvenes bajo árboles de sombra"
+    },
+    "Erythrina-fusca-amasisa.jpg": {
+      "fr": "Planche botanique d’Erythrina, l’arbre amasisa : fleurs rouges, feuille et gousses",
+      "en": "Botanical plate of Erythrina, the amasisa tree: red flowers, leaf and pods",
+      "es": "Lámina botánica de Erythrina, el árbol amasisa: flores rojas, hoja y vainas"
+    },
+    "SC_5534.jpg": {
+      "fr": "Jeunes plants en pépinière, à contre-jour",
+      "en": "Young seedlings in the nursery, backlit",
+      "es": "Plantones jóvenes en el vivero, a contraluz"
+    },
+    "Amandiers-Aix-En-Provence.jpg": {
+      "fr": "Verger d’amandiers d’Amandera près d’Aix-en-Provence",
+      "en": "Amandera almond orchard near Aix-en-Provence",
+      "es": "Huerto de almendros de Amandera cerca de Aix-en-Provence"
+    },
+    "E7A7441.jpg": {
+      "fr": "Terrain d’orpaillage dégradé en Guyane française",
+      "en": "Degraded gold-mining land in French Guiana",
+      "es": "Terreno minero degradado en la Guayana Francesa"
+    },
+    "P3220129.jpg": {
+      "fr": "Cabosses de cacao mûres sur l’arbre, Pérou",
+      "en": "Ripe cacao pods on the tree, Peru",
+      "es": "Mazorcas de cacao maduras en el árbol, Perú"
+    },
+    "IMG_5111.jpg": {
+      "fr": "Cabosses de cacao sur le tronc d’un cacaoyer",
+      "en": "Cacao pods on the trunk of a cacao tree",
+      "es": "Mazorcas de cacao en el tronco de un cacaotero"
+    },
+    "armonia-tabletas-45gr.png": {
+      "fr": "Tablettes Gran Cru Armonía 45 g : Vista Alegre, Alegría, Bello Horizonte et La Florida",
+      "en": "Gran Cru Armonía 45 g bars: Vista Alegre, Alegría, Bello Horizonte and La Florida",
+      "es": "Tabletas Gran Cru Armonía 45 g: Vista Alegre, Alegría, Bello Horizonte y La Florida"
+    },
+    "armonia-tabletas-18gr.png": {
+      "fr": "Quatre tablettes Gran Cru Armonía 18 g",
+      "en": "Four Gran Cru Armonía 18 g bars",
+      "es": "Cuatro tabletas Gran Cru Armonía 18 g"
+    },
+    "armonia-coffret-libro-18gr.png": {
+      "fr": "Coffret Livre Armonía, étui blanc au logo AMASISA",
+      "en": "Armonía Book gift box, white case with the AMASISA logo",
+      "es": "Coffret Libro Armonía, estuche blanco con el logo AMASISA"
+    },
+    "armonia-coffret-gran-cru-18gr.png": {
+      "fr": "Coffret écrin Gran Cru Armonía ouvert, quatre tablettes",
+      "en": "Open Armonía Gran Cru jewel box with four bars",
+      "es": "Coffret joya Gran Cru Armonía abierto con cuatro tabletas"
+    },
+    "absoluto-tabletas-18gr.png": {
+      "fr": "Tablettes Gran Cru Absoluto 18 g, étuis vert foncé et blanc à motifs dorés",
+      "en": "Gran Cru Absoluto 18 g bars in dark green and white wrappers with gold line art",
+      "es": "Tabletas Gran Cru Absoluto 18 g en envolturas verde oscuro y blanco con dibujos dorados"
+    },
+    "absoluto-tabletas-30gr.png": {
+      "fr": "Quatre tablettes Gran Cru Absoluto 30 g",
+      "en": "Four Gran Cru Absoluto 30 g bars",
+      "es": "Cuatro tabletas Gran Cru Absoluto 30 g"
+    },
+    "absoluto-coffret-libro-18gr.png": {
+      "fr": "Coffret Livre Absoluto, étui blanc au logo doré",
+      "en": "Absoluto Book gift box, white case with gold logo",
+      "es": "Coffret Libro Absoluto, estuche blanco con logo dorado"
+    },
+    "absoluto-coffret-chumbi-30gr.png": {
+      "fr": "Coffret Chumbi Absoluto noué d’une ceinture tissée rouge et bleue",
+      "en": "Absoluto Chumbi gift set tied with a red and blue woven belt",
+      "es": "Coffret Chumbi Absoluto atado con una faja tejida roja y azul"
+    },
+    "absoluto-coffret-gran-cru-18gr.png": {
+      "fr": "Coffret écrin Gran Cru Absoluto ouvert avec son livret",
+      "en": "Open Absoluto Gran Cru jewel box with its booklet",
+      "es": "Coffret joya Gran Cru Absoluto abierto con su librete"
+    },
+    "derivado-manteca-cacao.png": {
+      "fr": "Morceaux de beurre de cacao",
+      "en": "Pieces of cocoa butter",
+      "es": "Trozos de manteca de cacao"
+    },
+    "derivado-polvo-cacao.png": {
+      "fr": "Sachet kraft de poudre de cacao AMASISA",
+      "en": "Kraft bag of AMASISA cocoa powder",
+      "es": "Bolsa kraft de polvo de cacao AMASISA"
+    },
+    "medalla-avpa-plata.png": {
+      "fr": "Médaille d’argent AVPA",
+      "en": "AVPA silver medal",
+      "es": "Medalla de plata AVPA"
+    },
+    "medalla-avpa-gourmet.png": {
+      "fr": "Médaille Gourmet AVPA Paris",
+      "en": "AVPA Paris Gourmet medal",
+      "es": "Medalla Gourmet AVPA París"
+    },
+    "amandes.jpg": {
+      "fr": "Amandes",
+      "en": "Almonds",
+      "es": "Almendras"
+    },
+    "permaculture.jpg": {
+      "fr": "Jardin en permaculture",
+      "en": "Permaculture garden",
+      "es": "Huerto en permacultura"
+    },
+    "amande.jpg": {
+      "fr": "Amandes",
+      "en": "Almonds",
+      "es": "Almendras"
+    },
+    "ciclo-saf-camino-fondo.png": {
+      "fr": "Illustration du catalogue : un chemin sinueux traverse le système agroforestier, des sols restaurés jusqu’au cacao de qualité",
+      "en": "Catalogue illustration: a winding path crosses the agroforestry system, from restored soil to high-quality cacao",
+      "es": "Ilustración del catálogo: un camino sinuoso atraviesa el sistema agroforestal, del suelo restaurado al cacao de calidad"
+    }
+  },
+  "sdg": {
+    "3": {
+      "fr": "ODD 3 : Bonne santé et bien-être",
+      "en": "SDG 3: Good health and well-being",
+      "es": "ODS 3: Salud y bienestar"
+    },
+    "6": {
+      "fr": "ODD 6 : Eau propre et assainissement",
+      "en": "SDG 6: Clean water and sanitation",
+      "es": "ODS 6: Agua limpia y saneamiento"
+    },
+    "8": {
+      "fr": "ODD 8 : Travail décent et croissance économique",
+      "en": "SDG 8: Decent work and economic growth",
+      "es": "ODS 8: Trabajo decente y crecimiento económico"
+    },
+    "10": {
+      "fr": "ODD 10 : Inégalités réduites",
+      "en": "SDG 10: Reduced inequalities",
+      "es": "ODS 10: Reducción de las desigualdades"
+    },
+    "12": {
+      "fr": "ODD 12 : Consommation et production responsables",
+      "en": "SDG 12: Responsible consumption and production",
+      "es": "ODS 12: Producción y consumo responsables"
+    },
+    "13": {
+      "fr": "ODD 13 : Mesures relatives à la lutte contre les changements climatiques",
+      "en": "SDG 13: Climate action",
+      "es": "ODS 13: Acción por el clima"
+    },
+    "15": {
+      "fr": "ODD 15 : Vie terrestre",
+      "en": "SDG 15: Life on land",
+      "es": "ODS 15: Vida de ecosistemas terrestres"
+    }
+  },
+  "meta": {
+    "site_name": {
+      "fr": "AMASISA",
+      "en": "AMASISA",
+      "es": "AMASISA"
+    },
+    "home_title": {
+      "fr": "AMASISA – Développeur de projets agroécologiques et cacao fin du Pérou",
+      "en": "AMASISA – Agroecological projects and fine Peruvian cacao",
+      "es": "AMASISA – Proyectos agroecológicos y cacao fino del Perú"
+    },
+    "home_description": {
+      "fr": "Développeur de projets agroécologiques, acteur de l’économie sociale et solidaire : restauration des sols au Pérou, en France et en Guyane, et chocolats Gran Cru issus de notre cacao fin de San Martín.",
+      "en": "Developer of agroecological projects in the social economy: restoring soils in Peru, France and French Guiana, and Gran Cru chocolate made from our fine San Martín cacao.",
+      "es": "Desarrollamos proyectos agroecológicos en la economía social: restauramos suelos en Perú, Francia y la Guayana Francesa, y elaboramos chocolates Gran Cru con nuestro cacao fino de San Martín."
+    }
+  },
+  "wip": {
+    "text": {
+      "fr": "Cette page est en cours de construction. En attendant, l’essentiel se trouve sur la page d’accueil.",
+      "en": "This page is under construction. In the meantime, the essentials are on the home page.",
+      "es": "Esta página está en construcción. Mientras tanto, lo esencial está en la portada."
+    },
+    "back": {
+      "fr": "Retour à l’accueil",
+      "en": "Back to home",
+      "es": "Volver a la portada"
+    },
+    "sections": {
+      "fr": "Dans cette page",
+      "en": "On this page",
+      "es": "En esta página"
+    },
+    "fr_only": {
+      "fr": "Article en français.",
+      "en": "This article is currently available in French only.",
+      "es": "Por ahora este artículo solo está disponible en francés."
+    },
+    "all_news": {
+      "fr": "Toutes les actualités",
+      "en": "All news",
+      "es": "Todas las noticias"
+    }
+  }
+}
